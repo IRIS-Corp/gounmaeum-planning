@@ -1,0 +1,235 @@
+/* ==========================================================================
+   IRIS 디자인 시스템 v1.0.6 — 토큰 (2026-11-29)
+   - 이 파일이 값의 유일한 출처입니다. 부품과 화면은 이 변수만 씁니다.
+   - IRIS 자체 토큰입니다. 모든 값은 IRIS가 정하고, 바깥 디자인 시스템 값 · 불러오기는 없습니다.
+   - 출처 표기: 부품 동작 일부는 Wanted Montage(montage-web, MIT License) 기반 — LICENSE-montage.txt
+   - [확정] 표시 = 2026-11-29 확정한 결정(문서 0절)
+   ========================================================================== */
+
+:root {
+  /* ── 1. 기본 색 (primitive) ───────────────────────────────────────────── */
+  --iris-white: #FFFFFF;
+  --iris-ink-900: #171719;              /* rgb(23,23,25)  기본 글자 */
+  --iris-ink-700: #37383C;              /* rgb(55,56,60)  보조 글자 바탕색(알파로 씀) */
+  --iris-gray-500: #70737C;             /* rgb(112,115,124) 선 · 채움 바탕색(알파로 씀) */
+  --iris-gray-600: #46474C;             /* rgb(70,71,76)  캘린더 '부고' 점 */
+  --iris-gray-50:  #FAFAFB;             /* rgb(250,250,251) 줄 마우스 올림 */
+  --iris-gray-75:  #F7F7F8;             /* rgb(247,247,248) 고른 줄 · 정보 상자 · 파일 칸 */
+  --iris-gray-100: #F4F4F5;             /* rgb(244,244,245) 페이지 바탕 · 꺼진 버튼 */
+  --iris-gray-150: #EAEBED;             /* rgb(234,235,237) 메뉴 숫자 배지 */
+  --iris-blue-500: #005EEB;             /* rgb(0,94,235)  주 색 */
+  --iris-red-600: #C11717;              /* rgb(193,23,23) 실패 · 위험 */
+  --iris-orange-700: #A85000;           /* rgb(168,80,0)  승인 필요 글자 */
+  --iris-orange-400: #FF9200;           /* rgb(255,146,0) 승인 필요 바탕(알파로 씀) */
+  --iris-pink-100: #FDE2EA;             /* rgb(253,226,234) 축하 리본 미리보기 */
+
+  /* ── 2. 의미 색 (semantic) ────────────────────────────────────────────── */
+  /* 글자 */
+  --color-text-primary: var(--iris-ink-900);
+  --color-text-secondary: rgba(55, 56, 60, .74);   /* 설명 · 이름표 · 표 머리 · 꺼진 탭 (흰 바탕 대비 5.3:1) */
+  --color-text-placeholder: rgba(55, 56, 60, .61); /* 입력칸 안내 글 · 메뉴 구역 이름 */
+  --color-text-disabled: rgba(55, 56, 60, .28);    /* 꺼진 버튼 글자 · 지난달 날짜 · 빈 상태 아이콘 */
+  --color-text-on-primary: var(--iris-white);
+  --color-text-accent: var(--iris-blue-500);
+  --color-text-danger: var(--iris-red-600);
+  --color-text-warning: var(--iris-orange-700);
+
+  /* 바탕 */
+  --color-bg-page: var(--iris-gray-100);
+  --color-bg-surface: var(--iris-white);           /* 카드 · 창 · 층 · 위쪽 줄 · 메뉴 */
+  --color-bg-subtle: var(--iris-gray-75);          /* 정보 상자 · 파일 칸 · 시작하기 단계 칸 */
+  --color-bg-row-hover: var(--iris-gray-50);
+  --color-bg-row-selected: var(--iris-gray-75);
+  --color-bg-disabled: var(--iris-gray-100);
+  --color-bg-dim: rgba(23, 23, 25, .40);           /* 창 · 아래 시트 뒤 */
+
+  /* 채움 (회색 알파) */
+  --color-fill-neutral: rgba(112, 115, 124, .08);  /* 회색 배지 · 세그먼트 통 */
+  --color-fill-nav-selected: rgba(112, 115, 124, .10); /* [확정] 고른 메뉴 · 지금 쪽 번호 */
+  --color-fill-assistive: rgba(112, 115, 124, .12);/* Solid Assistive 버튼 */
+  --color-fill-hover-layer: rgba(112, 115, 124, .05); /* 투명 부품 마우스 올림(글자 버튼 · 쪽 번호) */
+  --color-fill-tile: var(--iris-gray-100);         /* v1.0.19a 줄 앞 아이콘 상자 바탕(v3.9 gray-surface #F4F4F5) */
+
+  /* 선 */
+  --color-line-divider: rgba(112, 115, 124, .12);  /* 표 · 목록 줄 사이 */
+  --color-line-default: rgba(112, 115, 124, .16);  /* 구역 선 · 위쪽 줄 아래 · 띠 위 · 층 테두리 */
+  --color-line-control: rgba(112, 115, 124, .28);  /* 입력칸 · 흰 버튼 · 칩 꺼짐 · 체크 · 라디오 꺼짐 */
+  --color-line-strong: var(--iris-ink-900);        /* 고른 탭 밑줄 2px */
+  --color-line-focus: var(--iris-blue-500);
+  --color-focus-ring: rgba(0, 94, 235, .12);       /* 입력칸 포커스 바깥 4px */
+
+  /* 동작 */
+  --color-action-primary: var(--iris-blue-500);
+  --color-action-negative-bg: rgba(193, 23, 23, .08);
+  --color-action-negative-text: var(--iris-red-600);
+
+  /* 고름(선택 부품) */
+  --color-avatar-bg: rgba(0, 94, 235, .10);   /* v1.0.8 프로필 동그라미 (v3.9) */
+  --color-selected-bg: rgba(0, 94, 235, .08);
+  --color-selected-bg-strong: rgba(0, 94, 235, .10); /* v1.0.8 상태 칩 고름 (v3.9) */      /* [확정] 칩 · 고르기 카드 · 기간 띠 — 한 값 */
+  --color-selected-line: var(--iris-blue-500);     /* 1.5px(고르기 카드 · 라디오) / 1px(칩) */
+
+  /* 상태 (배지 · 글자) — 3가지만 */
+  --color-status-danger-bg: rgba(193, 23, 23, .08);
+  --color-status-danger-soft: rgba(193, 23, 23, .06); /* v1.0.8 '처리할 일' 상자 (v3.9) */
+  --color-status-danger-text: var(--iris-red-600);     /* 송금 실패 · 한도 도달 · 반려 사유 */
+  --color-status-warning-bg: rgba(255, 146, 0, .12);
+  --color-status-warning-text: var(--iris-orange-700);
+  --color-status-positive: #00BF40;  /* v1.0.8m5 완료 창 체크 아이콘(v3.9 status-positive) — 배지에는 안 씀 */
+  --color-status-warning-badge: var(--iris-orange-700);   /* v1.0.18ae UXB7: #B85C00(4.16) → #A85000 · 연주황 위 4.99 */ /* v1.0.8m 거래처 화환 발송 승인 대기 배지 글자 (v3.9 rgb(184,92,0)) */ /* 승인 대기 · 조치 필요 */
+  --color-status-warning-line: rgba(168, 80, 0, .2);   /* v1.0.8k 크게 보기 '처리할 일' 줄 사이 (v3.9) */
+  --color-status-neutral-bg: rgba(112, 115, 124, .08);
+  --color-bg-inverse: #171719;                      /* v1.0.8t 로그인 그림 바탕(v3.9 inverse-background) */
+  --color-overlay-auth: linear-gradient(90deg, rgba(0, 0, 0, .72) 0%, rgba(0, 0, 0, .42) 55%, rgba(0, 0, 0, .18) 100%); /* v1.0.8t v3.9 로그인 그림 어둡게 */
+  --color-text-on-inverse: #FFFFFF;
+  --color-text-on-inverse-muted: rgba(255, 255, 255, .6);
+  --letter-spacing-eyebrow: .88px;  --letter-spacing-auth-head: -.84px;
+  --color-line-today: rgba(112, 115, 124, .52);      /* v1.0.15i v3.9 기간 고르기 달력 오늘 둘레 1px */
+  --color-line-subtle: rgba(112, 115, 124, .16);     /* v1.0.8v v3.9 설정 옆 패널 · 고르기 상자 테두리 */
+  --color-status-warning-dot: #FF9200;               /* v1.0.8v v3.9 탭 '설정 필요' 점(cautionary) */
+  --text-tab-large: 700 17px/24px var(--font-family-sans);  /* v1.0.8w v3.9 Tab size=large(headline2 bold) · 설정 탭 */
+  --color-status-success-bg: rgba(0, 150, 50, .08);   /* v1.0.8t v3.9 ContentBadge green 8% · 완료만 */
+  --color-status-success-text: rgb(0, 122, 41);       /* v1.0.8t v3.9 --irx-st-ok */
+  --color-status-neutral-text: rgba(55, 56, 60, .74);  /* 나머지 모든 상태 */
+
+  /* 안내 상자 (4가지) */
+  --color-notice-info-bg: rgba(0, 94, 235, .08);
+  --color-notice-danger-bg: rgba(193, 23, 23, .08);
+  --color-notice-warning-bg: rgba(255, 146, 0, .10);
+  --color-notice-neutral-bg: var(--iris-gray-75);
+
+  /* 보조 */
+  --color-calendar-obit-dot: var(--iris-gray-600);  /* 부고 점 */
+  --color-calendar-event-dot: var(--iris-blue-500); /* 경사 점 */
+  --color-ribbon-celebrate: var(--iris-pink-100);
+
+  /* ── 3. 글자 ──────────────────────────────────────────────────────────── */
+  --font-family-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-family-serif: "Noto Serif KR", "Nanum Myeongjo", serif; /* 부고장 내용에만 */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;   /* 펼친 메뉴 이름에만 */
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* 크기/줄 높이 — 이 12단계만 씁니다 (12 미만 0) */
+  --text-display:      700 28px/38px var(--font-family-sans); /* 큰 숫자 · 로그인 제목 */
+  --text-title-1:      700 24px/32px var(--font-family-sans); /* 화면 제목 · 완료 제목 */
+  --text-title-2:      700 20px/28px var(--font-family-sans); /* 상세 제목 · 창 제목 */
+  --text-title-3:      700 18px/26px var(--font-family-sans); /* 카드 제목 · 요약 머리 · 모바일 위 줄 */
+  --text-title-3-semibold: 600 18px/26px var(--font-family-sans); /* v1.0.8l 필터 층 제목 (v3.9) */
+  --text-label-medium: 500 14px/20px var(--font-family-sans); /* v1.0.8l 필터 층 칩 (v3.9) */
+  --text-heading:      700 16px/24px var(--font-family-sans); /* 구역 제목 · 달력 월 */
+  --text-body-strong:  600 16px/24px var(--font-family-sans); /* 줄 제목 · 폼 이름표 · Large 버튼 · 탭 */
+  --text-body:         400 16px/24px var(--font-family-sans); /* 값 · 본문 · 입력 글자 */
+  --text-nav:          500 16px/24px var(--font-family-sans); /* [확정] 펼친 메뉴 이름(고르면 600) */
+  --text-label-strong: 600 14px/20px var(--font-family-sans); /* Medium·Small 버튼 · 글자 링크 · 표 머리 · 칩 */
+  --text-label:        400 14px/20px var(--font-family-sans); /* 설명 · 보조 · 값 줄 이름표 · 날짜 */
+  --text-label-emphasis: 700 14px/20px var(--font-family-sans); /* v1.0.1 · D-day 7일 안(검정) */
+  --letter-spacing-display: -0.02em;   /* v1.0.8 v3.9 측정: 28 → -0.56 */
+  --letter-spacing-title-1: -0.023em;  /* 24 → -0.552 */
+  --letter-spacing-title-3: -0.012em;  /* 18 → -0.216 */
+  --letter-spacing-body: -0.012em;     /* 16 → -0.192 */
+  --letter-spacing-label: -0.008em;    /* 14 → -0.112 */
+  --letter-spacing-caption: -0.004em;  /* 12 → -0.048 */
+  --letter-spacing-strong: 0;          /* v1.0.8l 16/600 목록 제목 · 카드 머리 (v3.9 normal) */
+  --letter-spacing-badge: 0.0252em;    /* v1.0.8l 배지 12 → 0.302 (홈 · 크게 보기) */
+  --letter-spacing-bell: 0.0311em;     /* v1.0.8l 종 숫자 12 → 0.373 */
+  --letter-spacing-text-btn: 0.0145em; /* v1.0.8l Text 버튼 14 → 0.203 */
+  --letter-spacing-popover-title: -0.0107em; /* v1.0.8l 필터 층 제목 18 → -0.192 */
+  --letter-spacing-chip: 0.0096em;    /* v1.0.8l 경조사 등록 칩 16 → 0.154 · 14 → 0.134 */
+  --letter-spacing-title-detail: -0.0194em; /* v1.0.8k 경조사 크게 보기 제목 24 → -0.466 (v3.9) */
+  --text-count:        600 12px/20px var(--font-family-sans); /* v1.0.8 숫자 배지 20 */
+  --text-caption:      600 12px/16px var(--font-family-sans); /* 배지 · 접힌 메뉴 이름 · 요일 · 구역 이름 */
+
+  /* v1.0.17a A2-2 역할별 글자(부품 · 화면 클래스는 이 이름을 씀 · 값은 위 단계 그대로) */
+  --text-role-page-title:   var(--text-title-1);      /* 24/700/32 페이지 제목 */
+  --text-role-panel-title:  var(--text-title-2);      /* 20/700/28 창 · 패널 제목 */
+  --text-role-card-title:   var(--text-title-3);      /* 18/700/26 카드 제목 */
+  --text-role-section:      var(--text-heading);      /* 16/700/24 칸 제목 */
+  --text-role-row-title:    var(--text-body-strong);  /* 16/600/24 줄 · 표 제목 */
+  --text-role-table-head:   var(--text-label-strong); /* 14/600/20 표 머리 */
+  --text-role-body:         var(--text-body);         /* 16/400/24 본문 · 값 */
+  --text-role-label:        var(--text-label);        /* 14/400/20 이름표 · 보조 */
+  --text-role-badge:        var(--text-caption);      /* 12/600/16 배지 */
+  --text-role-btn-l:        var(--text-body-strong);  /* 16/600/24 버튼 L */
+  --text-role-btn-m:        var(--text-label-strong); /* 14/600/20 버튼 M · S */
+  --text-role-tab:          var(--text-body-strong);  /* 16/600/24 탭(고름은 색 · 밑줄만) */
+  --text-role-chip:         var(--text-label-medium); /* 14/500/20 칩(고름 600) */
+  --text-role-empty-title:  var(--text-body-strong);  /* 16/600/24 빈 상태 제목 */
+  --text-role-empty-desc:   var(--text-label);        /* 14/400/20 빈 상태 설명 */
+  --text-role-toast:        var(--text-label);        /* 14/400/20 토스트 */
+
+  /* ── 4. 여백 (4 단위 + 2·6) ──────────────────────────────────────────── */
+  --space-2: 2px;  --space-4: 4px;  --space-6: 6px;  --space-8: 8px;
+  --space-12: 12px; --space-16: 16px; --space-20: 20px; --space-24: 24px;
+  --space-32: 32px; --space-40: 40px; --space-48: 48px; --space-64: 64px; --space-80: 80px;
+
+  /* ── 5. 모서리 (높이 사다리) ──────────────────────────────────────────── */
+  --radius-xxs: 2px;   /* v1.0.8 진행 막대 칸 */
+  --radius-badge-s: 4px; /* v1.0.10r 작은 배지 20(v3.9 '기본' 칩) */
+  --radius-xs: 5px;    /* 체크박스 */
+  --radius-sm: 6px;    /* 배지 · XSmall 버튼(28) */
+  --radius-md: 8px;    /* Small 버튼(32) · 칩 · 쪽 번호 · 목록 줄 올림 바탕 · 세그먼트 칸 */
+  --radius-lg: 10px;   /* Medium 버튼(40) · 찾기칸 · 카드 안 상자 · 떠 있는 층 · 고르기 카드 · 세그먼트 통 · 메뉴 줄 */
+  --radius-xl: 12px;   /* Large 버튼(48) · 입력칸(48) · 카드 · 상세 패널 · 창 */
+  --radius-2xl: 16px;  /* 모바일 아래 시트 위 모서리만 */
+  --radius-full: 9999px;
+
+  /* ── 6. 높이 ──────────────────────────────────────────────────────────── */
+  --size-control-l: 48px;  /* Large 버튼 · 입력칸 */
+  --size-control-m: 40px;  /* Medium 버튼 · 찾기칸 · 세그먼트 통 · 메뉴 줄 · 아이콘 버튼 M */
+  --size-control-s: 32px;  /* Small 버튼 · 칩 · 쪽 번호 · 아이콘 버튼 S · 세그먼트 칸 · 누르는 상자 */
+  --size-control-xs: 28px; /* XSmall 버튼 */
+  --size-badge: 24px;
+  --size-check: 20px;      /* 체크박스 · 라디오 (누르는 상자 32, 모바일 44) */
+  --size-touch-mobile: 44px;
+  --size-count: 20px;
+  --size-seg-item: 92px;
+  --size-chief-rel: 140px;     /* v1.0.8i 상주 관계 칸 (v3.9) */       /* v1.0.8 카드 머리 세그먼트 칸 (v3.9) */          /* v1.0.8 메뉴 · 종 숫자 배지 (v3.9) */
+  --size-rail-item: 56px;      /* v1.0.8 오른쪽 아이콘 줄 칸 */
+  --size-cal-cell: 44px;       /* v1.0.8 캘린더 날짜 칸 36 + 점 줄 */
+  --size-stat: 96px;           /* v1.0.8 홈 요약 칸 */
+  --size-line-tile: 40px;      /* v1.0.19a 줄 앞 아이콘 상자(v3.9 lineTile 40 · 모바일 내 신청 줄) */
+  --layout-topbar-search: 280px; /* v1.0.8 위쪽 줄 찾기칸 */
+  --layout-cf-side: 360px;  --layout-cf-key: 112px;  --layout-cf-outkey: 96px;  --layout-cf-amt: 88px;  --layout-cf-badge: 72px; /* v1.0.8k 경조사 크게 보기 (v3.9) */
+
+  /* ── 7. 그림자 · 테두리 ─────────────────────────────────────────────── */
+  --shadow-none: none;                                   /* 카드 · 패널: 그림자 · 테두리 없음 */
+  --shadow-floating: 0 8px 24px rgba(23, 23, 25, .12);   /* 떠 있는 층 · 창 · 떠 있는 캘린더 */
+  --shadow-knob: 0 1px 2px rgba(23, 23, 25, .24);        /* 스위치 손잡이 */
+  /* 테두리는 레이아웃이 안 흔들리게 안쪽 그림자로 그립니다 */
+  --border-control: inset 0 0 0 1px var(--color-line-control);
+  --border-selected: inset 0 0 0 1.5px var(--color-selected-line);
+  --border-focus: inset 0 0 0 1px var(--color-line-focus), 0 0 0 4px var(--color-focus-ring);
+
+  /* ── 8. 움직임 · 쌓임 ────────────────────────────────────────────────── */
+  --motion-fast: 120ms ease;     /* 투명도 */
+  --motion-base: 150ms ease;     /* 색 · 바탕 */
+  --motion-slow: 220ms cubic-bezier(.2, 0, 0, 1); /* 폭(메뉴 접기 · 패널) */
+  --motion-tooltip-delay: 300ms; /* 툴팁 뜨기 전 기다림 · v1.0.4 */
+  --z-sticky: 30;     /* 진행 표시 · 아래 고정 띠 · 표 머리 */
+  --z-header: 40;
+  --z-drawer: 900;    /* 떠 있는 캘린더 칸 */
+  --z-popover: 1000;  /* 필터 · 기간 · 메뉴 · 알림 · 프로필 층 */
+  --z-modal: 1300;    /* 창 · 아래 시트 */
+  --z-toast: 1400;
+
+  /* ── 9. 화면 틀 ──────────────────────────────────────────────────────── */
+  --layout-snb: 240px;           --layout-snb-collapsed: 72px;
+  --layout-topbar: 64px;         --layout-subbar-tabs: 48px;  --layout-subbar-stepper: 56px;
+  --layout-rail: 84px;           --layout-calendar: 412px;    /* 아이콘 줄 포함 */
+  --layout-main-padding: 24px;   --layout-card-gap: 24px;   /* v1.0.18u PC1: 페이지 카드 사이 하나(P07) */
+  --layout-detail-panel: 440px;  /* 임직원 · 거래처 · 조직. 경조사 · 화환은 목록:상세 = 4:6 */
+  --layout-form: 720px;          --layout-summary: 400px;     --layout-form-gap: 24px;  /* 합 1144, 가운데 */
+  --layout-bottombar: 80px;
+  --layout-bottombar-inset: calc(var(--layout-main-padding) + var(--space-32));   /* v1.0.17r F3 카드형 띠 안쪽 = 본문 여백 24 + 설정 카드 안쪽 32 → 띠 글 · 버튼 끝 = 카드 안 글 끝 */
+  --layout-modal-s: 480px;  --layout-modal-m: 560px; /* v1.0.8h v3.9 medium 창 */       --layout-modal-l: 640px;     /* [확정] 560 없앰 */
+  --modal-pad-x: var(--space-24);   /* v1.0.17x M02 창 안 좌우 기준선 하나(제목 · 본문 · 버튼 줄 · 닫기 ✕ 아이콘 끝) */
+  --layout-popover-filter: 360px; --layout-popover-period: 640px; --layout-popover-notice: 400px; --layout-popover-profile: 280px;
+  /* 모바일 (≤768, 기준 390×844) */
+  --layout-auth-column: 480px;  --layout-auth-top: 120px;  --layout-auth-top-mobile: 40px; /* v1.0.2 */   /* v1.0.1 로그인 칸 · 위 시작 */
+  --layout-m-frame: 390px;      --layout-m-frame-h: 844px;  /* v1.0.1 모바일 미리보기 틀 */
+  --layout-m-topbar: 56px;       --layout-m-tabbar: 56px;     --layout-m-padding: 20px;  --layout-m-card-gap: 12px;
+}
+
+/* 나눔 기준: 모바일 ≤768 · 캘린더 밀어내기 ≥1280(미만은 떠 있는 층) · 기준 확인 폭 1600×1000 */

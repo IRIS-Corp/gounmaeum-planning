@@ -1,0 +1,670 @@
+{
+  "color.primitive": {
+    "white": {
+      "$value": "#FFFFFF",
+      "$type": "color"
+    },
+    "ink-900": {
+      "$value": "#171719",
+      "$type": "color"
+    },
+    "ink-700": {
+      "$value": "#37383C",
+      "$type": "color"
+    },
+    "gray-500": {
+      "$value": "#70737C",
+      "$type": "color"
+    },
+    "gray-600": {
+      "$value": "#46474C",
+      "$type": "color"
+    },
+    "gray-50": {
+      "$value": "#FAFAFB",
+      "$type": "color"
+    },
+    "gray-75": {
+      "$value": "#F7F7F8",
+      "$type": "color"
+    },
+    "gray-100": {
+      "$value": "#F4F4F5",
+      "$type": "color"
+    },
+    "gray-150": {
+      "$value": "#EAEBED",
+      "$type": "color"
+    },
+    "blue-500": {
+      "$value": "#005EEB",
+      "$type": "color"
+    },
+    "red-600": {
+      "$value": "#C11717",
+      "$type": "color"
+    },
+    "orange-700": {
+      "$value": "#A85000",
+      "$type": "color"
+    },
+    "orange-400": {
+      "$value": "#FF9200",
+      "$type": "color"
+    },
+    "pink-100": {
+      "$value": "#FDE2EA",
+      "$type": "color"
+    }
+  },
+  "color": {
+    "text-primary": {
+      "$value": "#171719",
+      "$type": "color"
+    },
+    "text-secondary": {
+      "$value": "rgba(55, 56, 60, .74)",
+      "$type": "color"
+    },
+    "text-placeholder": {
+      "$value": "rgba(55, 56, 60, .61)",
+      "$type": "color"
+    },
+    "text-disabled": {
+      "$value": "rgba(55, 56, 60, .28)",
+      "$type": "color"
+    },
+    "text-on-primary": {
+      "$value": "#FFFFFF",
+      "$type": "color"
+    },
+    "text-accent": {
+      "$value": "#005EEB",
+      "$type": "color"
+    },
+    "text-danger": {
+      "$value": "#C11717",
+      "$type": "color"
+    },
+    "text-warning": {
+      "$value": "#A85000",
+      "$type": "color"
+    },
+    "bg-page": {
+      "$value": "#F4F4F5",
+      "$type": "color"
+    },
+    "bg-surface": {
+      "$value": "#FFFFFF",
+      "$type": "color"
+    },
+    "bg-subtle": {
+      "$value": "#F7F7F8",
+      "$type": "color"
+    },
+    "bg-row-hover": {
+      "$value": "#FAFAFB",
+      "$type": "color"
+    },
+    "bg-row-selected": {
+      "$value": "#F7F7F8",
+      "$type": "color"
+    },
+    "bg-disabled": {
+      "$value": "#F4F4F5",
+      "$type": "color"
+    },
+    "bg-dim": {
+      "$value": "rgba(23, 23, 25, .40)",
+      "$type": "color"
+    },
+    "fill-neutral": {
+      "$value": "rgba(112, 115, 124, .08)",
+      "$type": "color"
+    },
+    "fill-nav-selected": {
+      "$value": "rgba(112, 115, 124, .10)",
+      "$type": "color"
+    },
+    "fill-assistive": {
+      "$value": "rgba(112, 115, 124, .12)",
+      "$type": "color"
+    },
+    "fill-hover-layer": {
+      "$value": "rgba(112, 115, 124, .05)",
+      "$type": "color"
+    },
+    "line-divider": {
+      "$value": "rgba(112, 115, 124, .12)",
+      "$type": "color"
+    },
+    "line-default": {
+      "$value": "rgba(112, 115, 124, .16)",
+      "$type": "color"
+    },
+    "line-control": {
+      "$value": "rgba(112, 115, 124, .28)",
+      "$type": "color"
+    },
+    "line-strong": {
+      "$value": "#171719",
+      "$type": "color"
+    },
+    "line-focus": {
+      "$value": "#005EEB",
+      "$type": "color"
+    },
+    "focus-ring": {
+      "$value": "rgba(0, 94, 235, .12)",
+      "$type": "color"
+    },
+    "action-primary": {
+      "$value": "#005EEB",
+      "$type": "color"
+    },
+    "action-negative-bg": {
+      "$value": "rgba(193, 23, 23, .08)",
+      "$type": "color"
+    },
+    "action-negative-text": {
+      "$value": "#C11717",
+      "$type": "color"
+    },
+    "selected-bg": {
+      "$value": "rgba(0, 94, 235, .08)",
+      "$type": "color"
+    },
+    "selected-line": {
+      "$value": "#005EEB",
+      "$type": "color"
+    },
+    "status-danger-bg": {
+      "$value": "rgba(193, 23, 23, .08)",
+      "$type": "color"
+    },
+    "status-danger-text": {
+      "$value": "#C11717",
+      "$type": "color"
+    },
+    "status-warning-bg": {
+      "$value": "rgba(255, 146, 0, .12)",
+      "$type": "color"
+    },
+    "status-warning-text": {
+      "$value": "#A85000",
+      "$type": "color"
+    },
+    "status-neutral-bg": {
+      "$value": "rgba(112, 115, 124, .08)",
+      "$type": "color"
+    },
+    "status-neutral-text": {
+      "$value": "rgba(55, 56, 60, .74)",
+      "$type": "color"
+    },
+    "notice-info-bg": {
+      "$value": "rgba(0, 94, 235, .08)",
+      "$type": "color"
+    },
+    "notice-danger-bg": {
+      "$value": "rgba(193, 23, 23, .08)",
+      "$type": "color"
+    },
+    "notice-warning-bg": {
+      "$value": "rgba(255, 146, 0, .10)",
+      "$type": "color"
+    },
+    "notice-neutral-bg": {
+      "$value": "#F7F7F8",
+      "$type": "color"
+    },
+    "calendar-obit-dot": {
+      "$value": "#46474C",
+      "$type": "color"
+    },
+    "calendar-event-dot": {
+      "$value": "#005EEB",
+      "$type": "color"
+    },
+    "ribbon-celebrate": {
+      "$value": "#FDE2EA",
+      "$type": "color"
+    },
+    "status-success-bg": {
+      "$value": "rgba(0, 150, 50, .08)",
+      "$type": "color",
+      "$description": "v1.0.8t v3.9 완료 배지"
+    },
+    "status-success-text": {
+      "$value": "#007A29",
+      "$type": "color",
+      "$description": "v1.0.8t v3.9 --irx-st-ok"
+    }
+  },
+  "font": {
+    "family-sans": {
+      "$value": "\"Pretendard Variable\", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif"
+    },
+    "family-serif": {
+      "$value": "\"Noto Serif KR\", \"Nanum Myeongjo\", serif"
+    },
+    "weight-regular": {
+      "$value": "400"
+    },
+    "weight-medium": {
+      "$value": "500"
+    },
+    "weight-semibold": {
+      "$value": "600"
+    },
+    "weight-bold": {
+      "$value": "700"
+    }
+  },
+  "typography": {
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 700,
+        "fontSize": "28px",
+        "lineHeight": "38px"
+      }
+    },
+    "title-1": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 700,
+        "fontSize": "24px",
+        "lineHeight": "32px"
+      }
+    },
+    "title-2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 700,
+        "fontSize": "20px",
+        "lineHeight": "28px"
+      }
+    },
+    "title-3": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 700,
+        "fontSize": "18px",
+        "lineHeight": "26px"
+      }
+    },
+    "heading": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 700,
+        "fontSize": "16px",
+        "lineHeight": "24px"
+      }
+    },
+    "body-strong": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 600,
+        "fontSize": "16px",
+        "lineHeight": "24px"
+      }
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 400,
+        "fontSize": "16px",
+        "lineHeight": "24px"
+      }
+    },
+    "nav": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 500,
+        "fontSize": "16px",
+        "lineHeight": "24px"
+      }
+    },
+    "label-strong": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 600,
+        "fontSize": "14px",
+        "lineHeight": "20px"
+      }
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 400,
+        "fontSize": "14px",
+        "lineHeight": "20px"
+      }
+    },
+    "label-emphasis": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 700,
+        "fontSize": "14px",
+        "lineHeight": "20px"
+      }
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Pretendard",
+        "fontWeight": 600,
+        "fontSize": "12px",
+        "lineHeight": "16px"
+      }
+    }
+  },
+  "space": {
+    "2": {
+      "$value": "2px",
+      "$type": "dimension"
+    },
+    "4": {
+      "$value": "4px",
+      "$type": "dimension"
+    },
+    "6": {
+      "$value": "6px",
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "12": {
+      "$value": "12px",
+      "$type": "dimension"
+    },
+    "16": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "20": {
+      "$value": "20px",
+      "$type": "dimension"
+    },
+    "24": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "32": {
+      "$value": "32px",
+      "$type": "dimension"
+    },
+    "40": {
+      "$value": "40px",
+      "$type": "dimension"
+    },
+    "48": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "64": {
+      "$value": "64px",
+      "$type": "dimension"
+    },
+    "80": {
+      "$value": "80px",
+      "$type": "dimension"
+    }
+  },
+  "radius": {
+    "xs": {
+      "$value": "5px",
+      "$type": "dimension"
+    },
+    "sm": {
+      "$value": "6px",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "10px",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "12px",
+      "$type": "dimension"
+    },
+    "2xl": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "full": {
+      "$value": "9999px",
+      "$type": "dimension"
+    }
+  },
+  "size": {
+    "control-l": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "control-m": {
+      "$value": "40px",
+      "$type": "dimension"
+    },
+    "control-s": {
+      "$value": "32px",
+      "$type": "dimension"
+    },
+    "control-xs": {
+      "$value": "28px",
+      "$type": "dimension"
+    },
+    "badge": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "check": {
+      "$value": "20px",
+      "$type": "dimension"
+    },
+    "touch-mobile": {
+      "$value": "44px",
+      "$type": "dimension"
+    }
+  },
+  "shadow": {
+    "none": {
+      "$value": "none"
+    },
+    "floating": {
+      "$value": "0 8px 24px rgba(23, 23, 25, .12)"
+    },
+    "knob": {
+      "$value": "0 1px 2px rgba(23, 23, 25, .24)"
+    }
+  },
+  "border": {
+    "control": {
+      "$value": "inset 0 0 0 1px rgba(112, 115, 124, .28)"
+    },
+    "selected": {
+      "$value": "inset 0 0 0 1.5px #005EEB"
+    },
+    "focus": {
+      "$value": "inset 0 0 0 1px #005EEB, 0 0 0 4px rgba(0, 94, 235, .12)"
+    }
+  },
+  "motion": {
+    "fast": {
+      "$value": "120ms ease"
+    },
+    "base": {
+      "$value": "150ms ease"
+    },
+    "slow": {
+      "$value": "220ms cubic-bezier(.2, 0, 0, 1)"
+    },
+    "tooltip-delay": {
+      "$value": "300ms",
+      "$type": "duration"
+    }
+  },
+  "zIndex": {
+    "sticky": {
+      "$value": "30",
+      "$type": "number"
+    },
+    "header": {
+      "$value": "40",
+      "$type": "number"
+    },
+    "drawer": {
+      "$value": "900",
+      "$type": "number"
+    },
+    "popover": {
+      "$value": "1000",
+      "$type": "number"
+    },
+    "modal": {
+      "$value": "1300",
+      "$type": "number"
+    },
+    "toast": {
+      "$value": "1400",
+      "$type": "number"
+    }
+  },
+  "layout": {
+    "snb": {
+      "$value": "240px",
+      "$type": "dimension"
+    },
+    "snb-collapsed": {
+      "$value": "72px",
+      "$type": "dimension"
+    },
+    "topbar": {
+      "$value": "64px",
+      "$type": "dimension"
+    },
+    "subbar-tabs": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "subbar-stepper": {
+      "$value": "56px",
+      "$type": "dimension"
+    },
+    "rail": {
+      "$value": "84px",
+      "$type": "dimension"
+    },
+    "calendar": {
+      "$value": "412px",
+      "$type": "dimension"
+    },
+    "main-padding": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "card-gap": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "detail-panel": {
+      "$value": "440px",
+      "$type": "dimension"
+    },
+    "form": {
+      "$value": "720px",
+      "$type": "dimension"
+    },
+    "summary": {
+      "$value": "400px",
+      "$type": "dimension"
+    },
+    "form-gap": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "bottombar": {
+      "$value": "80px",
+      "$type": "dimension"
+    },
+    "modal-s": {
+      "$value": "480px",
+      "$type": "dimension"
+    },
+    "modal-l": {
+      "$value": "640px",
+      "$type": "dimension"
+    },
+    "popover-filter": {
+      "$value": "360px",
+      "$type": "dimension"
+    },
+    "popover-period": {
+      "$value": "640px",
+      "$type": "dimension"
+    },
+    "popover-notice": {
+      "$value": "400px",
+      "$type": "dimension"
+    },
+    "popover-profile": {
+      "$value": "280px",
+      "$type": "dimension"
+    },
+    "auth-column": {
+      "$value": "480px",
+      "$type": "dimension"
+    },
+    "auth-top": {
+      "$value": "120px",
+      "$type": "dimension"
+    },
+    "auth-top-mobile": {
+      "$value": "40px",
+      "$type": "dimension"
+    },
+    "m-frame": {
+      "$value": "390px",
+      "$type": "dimension"
+    },
+    "m-frame-h": {
+      "$value": "844px",
+      "$type": "dimension"
+    },
+    "m-topbar": {
+      "$value": "56px",
+      "$type": "dimension"
+    },
+    "m-tabbar": {
+      "$value": "56px",
+      "$type": "dimension"
+    },
+    "m-padding": {
+      "$value": "20px",
+      "$type": "dimension"
+    },
+    "m-card-gap": {
+      "$value": "12px",
+      "$type": "dimension"
+    }
+  },
+  "$description": "IRIS 디자인 시스템 v1.0.1 토큰 (2026-11-29). iris-tokens.css와 같은 값."
+}

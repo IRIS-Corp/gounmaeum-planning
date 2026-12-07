@@ -1,0 +1,3802 @@
+{
+  "meta": {
+    "name": "IRIS DS tokens",
+    "version": "v0.4.0-ds",
+    "source": "Claude Design 스냅샷 12/2 v1.0.16t · iris-tokens.css",
+    "note": "추가용 파일. 기존 iris-tokens.css는 바꾸지 않음. Dark 모드는 비워 둠(null).",
+    "updated": "2026-12-04 (v1.0.18f)"
+  },
+  "collections": [
+    {
+      "name": "Atomic",
+      "hidden": true,
+      "hiddenFromPublishing": true,
+      "modes": [
+        "Default"
+      ],
+      "variables": [
+        {
+          "name": "Atomic/Common/100",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-common-100"
+          }
+        },
+        {
+          "name": "Atomic/Common/0",
+          "type": "COLOR",
+          "value": "#000000",
+          "figmaColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-common-0"
+          }
+        },
+        {
+          "name": "Atomic/Gray/10",
+          "type": "COLOR",
+          "value": "#171719",
+          "figmaColor": {
+            "r": 0.0902,
+            "g": 0.0902,
+            "b": 0.098,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-10"
+          }
+        },
+        {
+          "name": "Atomic/Gray/20",
+          "type": "COLOR",
+          "value": "#37383C",
+          "figmaColor": {
+            "r": 0.2157,
+            "g": 0.2196,
+            "b": 0.2353,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-20"
+          }
+        },
+        {
+          "name": "Atomic/Gray/30",
+          "type": "COLOR",
+          "value": "#46474C",
+          "figmaColor": {
+            "r": 0.2745,
+            "g": 0.2784,
+            "b": 0.298,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-30"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50",
+          "type": "COLOR",
+          "value": "#70737C",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50"
+          }
+        },
+        {
+          "name": "Atomic/Gray/90",
+          "type": "COLOR",
+          "value": "#EAEBED",
+          "figmaColor": {
+            "r": 0.9176,
+            "g": 0.9216,
+            "b": 0.9294,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-90"
+          }
+        },
+        {
+          "name": "Atomic/Gray/96",
+          "type": "COLOR",
+          "value": "#F4F4F5",
+          "figmaColor": {
+            "r": 0.9569,
+            "g": 0.9569,
+            "b": 0.9608,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-96"
+          }
+        },
+        {
+          "name": "Atomic/Gray/97",
+          "type": "COLOR",
+          "value": "#F7F7F8",
+          "figmaColor": {
+            "r": 0.9686,
+            "g": 0.9686,
+            "b": 0.9725,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-97"
+          }
+        },
+        {
+          "name": "Atomic/Gray/98",
+          "type": "COLOR",
+          "value": "#FAFAFB",
+          "figmaColor": {
+            "r": 0.9804,
+            "g": 0.9804,
+            "b": 0.9843,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-98"
+          }
+        },
+        {
+          "name": "Atomic/Blue/50",
+          "type": "COLOR",
+          "value": "#005EEB",
+          "figmaColor": {
+            "r": 0,
+            "g": 0.3686,
+            "b": 0.9216,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-blue-50"
+          }
+        },
+        {
+          "name": "Atomic/Red/40",
+          "type": "COLOR",
+          "value": "#C11717",
+          "figmaColor": {
+            "r": 0.7569,
+            "g": 0.0902,
+            "b": 0.0902,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-red-40"
+          }
+        },
+        {
+          "name": "Atomic/Orange/30",
+          "type": "COLOR",
+          "value": "#A85000",
+          "figmaColor": {
+            "r": 0.6588,
+            "g": 0.3137,
+            "b": 0,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-orange-30"
+          }
+        },
+        {
+          "name": "Atomic/Orange/50",
+          "type": "COLOR",
+          "value": "#FF9200",
+          "figmaColor": {
+            "r": 1,
+            "g": 0.5725,
+            "b": 0,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-orange-50"
+          }
+        },
+        {
+          "name": "Atomic/Orange/40",
+          "type": "COLOR",
+          "value": "#B85C00",
+          "figmaColor": {
+            "r": 0.7216,
+            "g": 0.3608,
+            "b": 0,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-orange-40"
+          }
+        },
+        {
+          "name": "Atomic/Pink/90",
+          "type": "COLOR",
+          "value": "#FDE2EA",
+          "figmaColor": {
+            "r": 0.9922,
+            "g": 0.8863,
+            "b": 0.9176,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-pink-90"
+          }
+        },
+        {
+          "name": "Atomic/Green/40",
+          "type": "COLOR",
+          "value": "#00BF40",
+          "figmaColor": {
+            "r": 0,
+            "g": 0.749,
+            "b": 0.251,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-green-40"
+          }
+        },
+        {
+          "name": "Atomic/Green/20",
+          "type": "COLOR",
+          "value": "rgb(0, 122, 41)",
+          "figmaColor": {
+            "r": 0,
+            "g": 0.4784,
+            "b": 0.1608,
+            "a": 1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-green-20"
+          }
+        },
+        {
+          "name": "Atomic/Common/100-a60",
+          "type": "COLOR",
+          "value": "rgba(255, 255, 255, .6)",
+          "figmaColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 0.6
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-common-100-a60"
+          }
+        },
+        {
+          "name": "Atomic/Gray/10-a40",
+          "type": "COLOR",
+          "value": "rgba(23, 23, 25, .40)",
+          "figmaColor": {
+            "r": 0.0902,
+            "g": 0.0902,
+            "b": 0.098,
+            "a": 0.4
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-10-a40"
+          }
+        },
+        {
+          "name": "Atomic/Gray/20-a74",
+          "type": "COLOR",
+          "value": "rgba(55, 56, 60, .74)",
+          "figmaColor": {
+            "r": 0.2157,
+            "g": 0.2196,
+            "b": 0.2353,
+            "a": 0.74
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-20-a74"
+          }
+        },
+        {
+          "name": "Atomic/Gray/20-a61",
+          "type": "COLOR",
+          "value": "rgba(55, 56, 60, .61)",
+          "figmaColor": {
+            "r": 0.2157,
+            "g": 0.2196,
+            "b": 0.2353,
+            "a": 0.61
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-20-a61"
+          }
+        },
+        {
+          "name": "Atomic/Gray/20-a28",
+          "type": "COLOR",
+          "value": "rgba(55, 56, 60, .28)",
+          "figmaColor": {
+            "r": 0.2157,
+            "g": 0.2196,
+            "b": 0.2353,
+            "a": 0.28
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-20-a28"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50-a05",
+          "type": "COLOR",
+          "value": "rgba(112, 115, 124, .05)",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 0.05
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50-a05"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50-a08",
+          "type": "COLOR",
+          "value": "rgba(112, 115, 124, .08)",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 0.08
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50-a08"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50-a10",
+          "type": "COLOR",
+          "value": "rgba(112, 115, 124, .10)",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 0.1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50-a10"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50-a12",
+          "type": "COLOR",
+          "value": "rgba(112, 115, 124, .12)",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 0.12
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50-a12"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50-a16",
+          "type": "COLOR",
+          "value": "rgba(112, 115, 124, .16)",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 0.16
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50-a16"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50-a28",
+          "type": "COLOR",
+          "value": "rgba(112, 115, 124, .28)",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 0.28
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50-a28"
+          }
+        },
+        {
+          "name": "Atomic/Gray/50-a52",
+          "type": "COLOR",
+          "value": "rgba(112, 115, 124, .52)",
+          "figmaColor": {
+            "r": 0.4392,
+            "g": 0.451,
+            "b": 0.4863,
+            "a": 0.52
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-gray-50-a52"
+          }
+        },
+        {
+          "name": "Atomic/Blue/50-a08",
+          "type": "COLOR",
+          "value": "rgba(0, 94, 235, .08)",
+          "figmaColor": {
+            "r": 0,
+            "g": 0.3686,
+            "b": 0.9216,
+            "a": 0.08
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-blue-50-a08"
+          }
+        },
+        {
+          "name": "Atomic/Blue/50-a10",
+          "type": "COLOR",
+          "value": "rgba(0, 94, 235, .10)",
+          "figmaColor": {
+            "r": 0,
+            "g": 0.3686,
+            "b": 0.9216,
+            "a": 0.1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-blue-50-a10"
+          }
+        },
+        {
+          "name": "Atomic/Blue/50-a12",
+          "type": "COLOR",
+          "value": "rgba(0, 94, 235, .12)",
+          "figmaColor": {
+            "r": 0,
+            "g": 0.3686,
+            "b": 0.9216,
+            "a": 0.12
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-blue-50-a12"
+          }
+        },
+        {
+          "name": "Atomic/Red/40-a06",
+          "type": "COLOR",
+          "value": "rgba(193, 23, 23, .06)",
+          "figmaColor": {
+            "r": 0.7569,
+            "g": 0.0902,
+            "b": 0.0902,
+            "a": 0.06
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-red-40-a06"
+          }
+        },
+        {
+          "name": "Atomic/Red/40-a08",
+          "type": "COLOR",
+          "value": "rgba(193, 23, 23, .08)",
+          "figmaColor": {
+            "r": 0.7569,
+            "g": 0.0902,
+            "b": 0.0902,
+            "a": 0.08
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-red-40-a08"
+          }
+        },
+        {
+          "name": "Atomic/Orange/50-a10",
+          "type": "COLOR",
+          "value": "rgba(255, 146, 0, .10)",
+          "figmaColor": {
+            "r": 1,
+            "g": 0.5725,
+            "b": 0,
+            "a": 0.1
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-orange-50-a10"
+          }
+        },
+        {
+          "name": "Atomic/Orange/50-a12",
+          "type": "COLOR",
+          "value": "rgba(255, 146, 0, .12)",
+          "figmaColor": {
+            "r": 1,
+            "g": 0.5725,
+            "b": 0,
+            "a": 0.12
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-orange-50-a12"
+          }
+        },
+        {
+          "name": "Atomic/Orange/30-a20",
+          "type": "COLOR",
+          "value": "rgba(168, 80, 0, .2)",
+          "figmaColor": {
+            "r": 0.6588,
+            "g": 0.3137,
+            "b": 0,
+            "a": 0.2
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-orange-30-a20"
+          }
+        },
+        {
+          "name": "Atomic/Green/30-a08",
+          "type": "COLOR",
+          "value": "rgba(0, 150, 50, .08)",
+          "figmaColor": {
+            "r": 0,
+            "g": 0.5882,
+            "b": 0.1961,
+            "a": 0.08
+          },
+          "scopes": [],
+          "hiddenFromPublishing": true,
+          "codeSyntax": {
+            "WEB": "--atomic-green-30-a08"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Semantic",
+      "hidden": false,
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "Foreground/Neutral/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/10}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/10}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-neutral-primary"
+          },
+          "replaces": [
+            "--color-text-primary"
+          ]
+        },
+        {
+          "name": "Foreground/Neutral/Secondary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/20-a74}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/20-a74}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-neutral-secondary"
+          },
+          "replaces": [
+            "--color-text-secondary",
+            "--color-status-neutral-text"
+          ]
+        },
+        {
+          "name": "Foreground/Neutral/Tertiary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/20-a61}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/20-a61}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-neutral-tertiary"
+          },
+          "replaces": [
+            "--color-text-placeholder"
+          ]
+        },
+        {
+          "name": "Foreground/Neutral/Inverse",
+          "type": "COLOR",
+          "value": "{Atomic/Common/100}",
+          "valuesByMode": {
+            "Light": "{Atomic/Common/100}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-neutral-inverse"
+          },
+          "replaces": [
+            "--color-text-on-primary",
+            "--color-text-on-inverse"
+          ]
+        },
+        {
+          "name": "Foreground/Disable/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/20-a28}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/20-a28}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-disable-primary"
+          },
+          "replaces": [
+            "--color-text-disabled"
+          ]
+        },
+        {
+          "name": "Foreground/Inactive/Inverse",
+          "type": "COLOR",
+          "value": "{Atomic/Common/100-a60}",
+          "valuesByMode": {
+            "Light": "{Atomic/Common/100-a60}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-inactive-inverse"
+          },
+          "replaces": [
+            "--color-text-on-inverse-muted"
+          ]
+        },
+        {
+          "name": "Foreground/Brand/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Blue/50}",
+          "valuesByMode": {
+            "Light": "{Atomic/Blue/50}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-brand-primary"
+          },
+          "replaces": [
+            "--color-text-accent"
+          ]
+        },
+        {
+          "name": "Foreground/Negative/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Red/40}",
+          "valuesByMode": {
+            "Light": "{Atomic/Red/40}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-negative-primary"
+          },
+          "replaces": [
+            "--color-text-danger",
+            "--color-status-danger-text",
+            "--color-action-negative-text"
+          ]
+        },
+        {
+          "name": "Foreground/Cautionary/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Orange/30}",
+          "valuesByMode": {
+            "Light": "{Atomic/Orange/30}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-cautionary-primary"
+          },
+          "replaces": [
+            "--color-text-warning",
+            "--color-status-warning-text"
+          ]
+        },
+        {
+          "name": "Foreground/Cautionary/Strong",
+          "type": "COLOR",
+          "value": "{Atomic/Orange/30}",
+          "valuesByMode": {
+            "Light": "{Atomic/Orange/30}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-cautionary-strong"
+          },
+          "replaces": [
+            "--color-status-warning-badge"
+          ]
+        },
+        {
+          "name": "Foreground/Positive/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Green/40}",
+          "valuesByMode": {
+            "Light": "{Atomic/Green/40}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-positive-primary"
+          },
+          "replaces": [
+            "--color-status-positive"
+          ]
+        },
+        {
+          "name": "Foreground/Positive/Strong",
+          "type": "COLOR",
+          "value": "{Atomic/Green/20}",
+          "valuesByMode": {
+            "Light": "{Atomic/Green/20}",
+            "Dark": null
+          },
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--foreground-positive-strong"
+          },
+          "replaces": [
+            "--color-status-success-text"
+          ]
+        },
+        {
+          "name": "Surface/Neutral/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Common/100}",
+          "valuesByMode": {
+            "Light": "{Atomic/Common/100}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-neutral-primary"
+          },
+          "replaces": [
+            "--color-bg-surface"
+          ]
+        },
+        {
+          "name": "Surface/Neutral/Secondary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/97}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/97}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-neutral-secondary"
+          },
+          "replaces": [
+            "--color-bg-subtle",
+            "--color-notice-neutral-bg"
+          ]
+        },
+        {
+          "name": "Surface/Neutral/Tertiary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/97}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/97}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-neutral-tertiary"
+          },
+          "replaces": [
+            "--color-bg-row-selected"
+          ]
+        },
+        {
+          "name": "Surface/Neutral/Subtle",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/98}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/98}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-neutral-subtle"
+          },
+          "replaces": [
+            "--color-bg-row-hover"
+          ]
+        },
+        {
+          "name": "Surface/Neutral/Strong",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/30}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/30}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-neutral-strong"
+          },
+          "replaces": [
+            "--color-calendar-obit-dot"
+          ]
+        },
+        {
+          "name": "Surface/Disable/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/96}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/96}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-disable-primary"
+          },
+          "replaces": [
+            "--color-bg-disabled"
+          ]
+        },
+        {
+          "name": "Surface/Inactive/Subtle",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a05}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a05}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-inactive-subtle"
+          },
+          "replaces": [
+            "--color-fill-hover-layer"
+          ]
+        },
+        {
+          "name": "Surface/Inactive/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a08}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a08}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-inactive-primary"
+          },
+          "replaces": [
+            "--color-fill-neutral",
+            "--color-status-neutral-bg"
+          ]
+        },
+        {
+          "name": "Surface/Inactive/Secondary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a10}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a10}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-inactive-secondary"
+          },
+          "replaces": [
+            "--color-fill-nav-selected"
+          ]
+        },
+        {
+          "name": "Surface/Inactive/Tertiary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a12}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a12}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-inactive-tertiary"
+          },
+          "replaces": [
+            "--color-fill-assistive"
+          ]
+        },
+        {
+          "name": "Surface/Brand/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Blue/50}",
+          "valuesByMode": {
+            "Light": "{Atomic/Blue/50}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-brand-primary"
+          },
+          "replaces": [
+            "--color-action-primary",
+            "--color-calendar-event-dot"
+          ]
+        },
+        {
+          "name": "Surface/Brand/Secondary",
+          "type": "COLOR",
+          "value": "{Atomic/Blue/50-a08}",
+          "valuesByMode": {
+            "Light": "{Atomic/Blue/50-a08}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-brand-secondary"
+          },
+          "replaces": [
+            "--color-selected-bg",
+            "--color-notice-info-bg"
+          ]
+        },
+        {
+          "name": "Surface/Brand/Tertiary",
+          "type": "COLOR",
+          "value": "{Atomic/Blue/50-a10}",
+          "valuesByMode": {
+            "Light": "{Atomic/Blue/50-a10}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-brand-tertiary"
+          },
+          "replaces": [
+            "--color-selected-bg-strong",
+            "--color-avatar-bg"
+          ]
+        },
+        {
+          "name": "Surface/Negative/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Red/40-a08}",
+          "valuesByMode": {
+            "Light": "{Atomic/Red/40-a08}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-negative-primary"
+          },
+          "replaces": [
+            "--color-status-danger-bg",
+            "--color-action-negative-bg",
+            "--color-notice-danger-bg"
+          ]
+        },
+        {
+          "name": "Surface/Negative/Subtle",
+          "type": "COLOR",
+          "value": "{Atomic/Red/40-a06}",
+          "valuesByMode": {
+            "Light": "{Atomic/Red/40-a06}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-negative-subtle"
+          },
+          "replaces": [
+            "--color-status-danger-soft"
+          ]
+        },
+        {
+          "name": "Surface/Cautionary/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Orange/50-a12}",
+          "valuesByMode": {
+            "Light": "{Atomic/Orange/50-a12}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-cautionary-primary"
+          },
+          "replaces": [
+            "--color-status-warning-bg"
+          ]
+        },
+        {
+          "name": "Surface/Cautionary/Subtle",
+          "type": "COLOR",
+          "value": "{Atomic/Orange/50-a10}",
+          "valuesByMode": {
+            "Light": "{Atomic/Orange/50-a10}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-cautionary-subtle"
+          },
+          "replaces": [
+            "--color-notice-warning-bg"
+          ]
+        },
+        {
+          "name": "Surface/Cautionary/Secondary",
+          "type": "COLOR",
+          "value": "{Atomic/Orange/50}",
+          "valuesByMode": {
+            "Light": "{Atomic/Orange/50}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-cautionary-secondary"
+          },
+          "replaces": [
+            "--color-status-warning-dot"
+          ]
+        },
+        {
+          "name": "Surface/Positive/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Green/30-a08}",
+          "valuesByMode": {
+            "Light": "{Atomic/Green/30-a08}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-positive-primary"
+          },
+          "replaces": [
+            "--color-status-success-bg"
+          ]
+        },
+        {
+          "name": "Surface/Accent/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Pink/90}",
+          "valuesByMode": {
+            "Light": "{Atomic/Pink/90}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-accent-primary"
+          },
+          "replaces": [
+            "--color-ribbon-celebrate"
+          ]
+        },
+        {
+          "name": "Background/Neutral/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/96}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/96}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--background-neutral-primary"
+          },
+          "replaces": [
+            "--color-bg-page"
+          ]
+        },
+        {
+          "name": "Background/Neutral/Inverse",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/10}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/10}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--background-neutral-inverse"
+          },
+          "replaces": [
+            "--color-bg-inverse"
+          ]
+        },
+        {
+          "name": "Static/Neutral/Secondary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/10-a40}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/10-a40}",
+            "Dark": null
+          },
+          "scopes": [
+            "ALL_FILLS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--static-neutral-secondary"
+          },
+          "replaces": [
+            "--color-bg-dim"
+          ]
+        },
+        {
+          "name": "Line/Neutral/Strong",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/10}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/10}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-neutral-strong"
+          },
+          "replaces": [
+            "--color-line-strong"
+          ]
+        },
+        {
+          "name": "Line/Neutral/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a52}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a52}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-neutral-primary"
+          },
+          "replaces": [
+            "--color-line-today"
+          ]
+        },
+        {
+          "name": "Line/Neutral/Secondary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a28}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a28}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-neutral-secondary"
+          },
+          "replaces": [
+            "--color-line-control"
+          ]
+        },
+        {
+          "name": "Line/Neutral/Tertiary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a16}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a16}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-neutral-tertiary"
+          },
+          "replaces": [
+            "--color-line-default",
+            "--color-line-subtle"
+          ]
+        },
+        {
+          "name": "Line/Neutral/Quaternary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/50-a12}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/50-a12}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-neutral-quaternary"
+          },
+          "replaces": [
+            "--color-line-divider"
+          ]
+        },
+        {
+          "name": "Line/Brand/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Blue/50}",
+          "valuesByMode": {
+            "Light": "{Atomic/Blue/50}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-brand-primary"
+          },
+          "replaces": [
+            "--color-selected-line"
+          ]
+        },
+        {
+          "name": "Line/Brand/Focus",
+          "type": "COLOR",
+          "value": "{Atomic/Blue/50}",
+          "valuesByMode": {
+            "Light": "{Atomic/Blue/50}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-brand-focus"
+          },
+          "replaces": [
+            "--color-line-focus"
+          ]
+        },
+        {
+          "name": "Line/Brand/Subtle",
+          "type": "COLOR",
+          "value": "{Atomic/Blue/50-a12}",
+          "valuesByMode": {
+            "Light": "{Atomic/Blue/50-a12}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-brand-subtle"
+          },
+          "replaces": [
+            "--color-focus-ring"
+          ]
+        },
+        {
+          "name": "Line/Cautionary/Primary",
+          "type": "COLOR",
+          "value": "{Atomic/Orange/30-a20}",
+          "valuesByMode": {
+            "Light": "{Atomic/Orange/30-a20}",
+            "Dark": null
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--line-cautionary-primary"
+          },
+          "replaces": [
+            "--color-status-warning-line"
+          ]
+        },
+        {
+          "name": "Surface/Neutral/Quaternary",
+          "type": "COLOR",
+          "value": "{Atomic/Gray/96}",
+          "valuesByMode": {
+            "Light": "{Atomic/Gray/96}",
+            "Dark": null
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--surface-neutral-quaternary"
+          },
+          "replaces": [
+            "--color-fill-tile"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Number",
+      "hidden": false,
+      "modes": [
+        "Default"
+      ],
+      "variables": [
+        {
+          "name": "Typography/Letter-spacing/Eyebrow",
+          "type": "STRING",
+          "value": ".88px",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-eyebrow"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Auth-Head",
+          "type": "STRING",
+          "value": "-.84px",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-auth-head"
+          }
+        },
+        {
+          "name": "Typography/Style/Tab-Large",
+          "type": "STRING",
+          "value": "700 17px/24px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-tab-large"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Tab-Large/Weight",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Tab-Large/Size",
+          "type": "FLOAT",
+          "value": 17,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Tab-Large/Line-height",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Family/Sans",
+          "type": "STRING",
+          "value": "\"Pretendard Variable\", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+          "scopes": [
+            "FONT_FAMILY"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--font-family-sans"
+          }
+        },
+        {
+          "name": "Typography/Family/Serif",
+          "type": "STRING",
+          "value": "\"Noto Serif KR\", \"Nanum Myeongjo\", serif",
+          "scopes": [
+            "FONT_FAMILY"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--font-family-serif"
+          }
+        },
+        {
+          "name": "Typography/Weight/Regular",
+          "type": "FLOAT",
+          "value": 400,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--font-weight-regular"
+          }
+        },
+        {
+          "name": "Typography/Weight/Medium",
+          "type": "FLOAT",
+          "value": 500,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--font-weight-medium"
+          }
+        },
+        {
+          "name": "Typography/Weight/Semibold",
+          "type": "FLOAT",
+          "value": 600,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--font-weight-semibold"
+          }
+        },
+        {
+          "name": "Typography/Weight/Bold",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--font-weight-bold"
+          }
+        },
+        {
+          "name": "Typography/Style/Display",
+          "type": "STRING",
+          "value": "700 28px/38px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-display"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Display/Weight",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Display/Size",
+          "type": "FLOAT",
+          "value": 28,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Display/Line-height",
+          "type": "FLOAT",
+          "value": 38,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-1",
+          "type": "STRING",
+          "value": "700 24px/32px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-title-1"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Title-1/Weight",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-1/Size",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-1/Line-height",
+          "type": "FLOAT",
+          "value": 32,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-2",
+          "type": "STRING",
+          "value": "700 20px/28px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-title-2"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Title-2/Weight",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-2/Size",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-2/Line-height",
+          "type": "FLOAT",
+          "value": 28,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-3",
+          "type": "STRING",
+          "value": "700 18px/26px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-title-3"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Title-3/Weight",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-3/Size",
+          "type": "FLOAT",
+          "value": 18,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-3/Line-height",
+          "type": "FLOAT",
+          "value": 26,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-3-Semibold",
+          "type": "STRING",
+          "value": "600 18px/26px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-title-3-semibold"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Title-3-Semibold/Weight",
+          "type": "FLOAT",
+          "value": 600,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-3-Semibold/Size",
+          "type": "FLOAT",
+          "value": 18,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Title-3-Semibold/Line-height",
+          "type": "FLOAT",
+          "value": 26,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Medium",
+          "type": "STRING",
+          "value": "500 14px/20px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-label-medium"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Label-Medium/Weight",
+          "type": "FLOAT",
+          "value": 500,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Medium/Size",
+          "type": "FLOAT",
+          "value": 14,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Medium/Line-height",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Heading",
+          "type": "STRING",
+          "value": "700 16px/24px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-heading"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Heading/Weight",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Heading/Size",
+          "type": "FLOAT",
+          "value": 16,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Heading/Line-height",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Body-Strong",
+          "type": "STRING",
+          "value": "600 16px/24px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-body-strong"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Body-Strong/Weight",
+          "type": "FLOAT",
+          "value": 600,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Body-Strong/Size",
+          "type": "FLOAT",
+          "value": 16,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Body-Strong/Line-height",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Body",
+          "type": "STRING",
+          "value": "400 16px/24px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-body"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Body/Weight",
+          "type": "FLOAT",
+          "value": 400,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Body/Size",
+          "type": "FLOAT",
+          "value": 16,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Body/Line-height",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Nav",
+          "type": "STRING",
+          "value": "500 16px/24px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-nav"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Nav/Weight",
+          "type": "FLOAT",
+          "value": 500,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Nav/Size",
+          "type": "FLOAT",
+          "value": 16,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Nav/Line-height",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Strong",
+          "type": "STRING",
+          "value": "600 14px/20px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-label-strong"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Label-Strong/Weight",
+          "type": "FLOAT",
+          "value": 600,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Strong/Size",
+          "type": "FLOAT",
+          "value": 14,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Strong/Line-height",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label",
+          "type": "STRING",
+          "value": "400 14px/20px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-label"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Label/Weight",
+          "type": "FLOAT",
+          "value": 400,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label/Size",
+          "type": "FLOAT",
+          "value": 14,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label/Line-height",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Emphasis",
+          "type": "STRING",
+          "value": "700 14px/20px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-label-emphasis"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Label-Emphasis/Weight",
+          "type": "FLOAT",
+          "value": 700,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Emphasis/Size",
+          "type": "FLOAT",
+          "value": 14,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Label-Emphasis/Line-height",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Display",
+          "type": "STRING",
+          "value": "-0.02em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-display"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Title-1",
+          "type": "STRING",
+          "value": "-0.023em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-title-1"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Title-3",
+          "type": "STRING",
+          "value": "-0.012em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-title-3"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Body",
+          "type": "STRING",
+          "value": "-0.012em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-body"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Label",
+          "type": "STRING",
+          "value": "-0.008em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-label"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Caption",
+          "type": "STRING",
+          "value": "-0.004em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-caption"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Strong",
+          "type": "STRING",
+          "value": "0",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-strong"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Badge",
+          "type": "STRING",
+          "value": "0.0252em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-badge"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Bell",
+          "type": "STRING",
+          "value": "0.0311em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-bell"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Text-Btn",
+          "type": "STRING",
+          "value": "0.0145em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-text-btn"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Popover-Title",
+          "type": "STRING",
+          "value": "-0.0107em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-popover-title"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Chip",
+          "type": "STRING",
+          "value": "0.0096em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-chip"
+          }
+        },
+        {
+          "name": "Typography/Letter-spacing/Title-Detail",
+          "type": "STRING",
+          "value": "-0.0194em",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--letter-spacing-title-detail"
+          }
+        },
+        {
+          "name": "Typography/Style/Count",
+          "type": "STRING",
+          "value": "600 12px/20px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-count"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Count/Weight",
+          "type": "FLOAT",
+          "value": 600,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Count/Size",
+          "type": "FLOAT",
+          "value": 12,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Count/Line-height",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Caption",
+          "type": "STRING",
+          "value": "600 12px/16px var(--font-family-sans)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-caption"
+          },
+          "note": "줄임 표기 그대로. 아래 3개는 Figma 텍스트 스타일용 분해값"
+        },
+        {
+          "name": "Typography/Style/Caption/Weight",
+          "type": "FLOAT",
+          "value": 600,
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Caption/Size",
+          "type": "FLOAT",
+          "value": 12,
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Typography/Style/Caption/Line-height",
+          "type": "FLOAT",
+          "value": 16,
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": null
+          }
+        },
+        {
+          "name": "Space/2",
+          "type": "FLOAT",
+          "value": 2,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-2"
+          }
+        },
+        {
+          "name": "Space/4",
+          "type": "FLOAT",
+          "value": 4,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-4"
+          }
+        },
+        {
+          "name": "Space/6",
+          "type": "FLOAT",
+          "value": 6,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-6"
+          }
+        },
+        {
+          "name": "Space/8",
+          "type": "FLOAT",
+          "value": 8,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-8"
+          }
+        },
+        {
+          "name": "Space/12",
+          "type": "FLOAT",
+          "value": 12,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-12"
+          }
+        },
+        {
+          "name": "Space/16",
+          "type": "FLOAT",
+          "value": 16,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-16"
+          }
+        },
+        {
+          "name": "Space/20",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-20"
+          }
+        },
+        {
+          "name": "Space/24",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-24"
+          }
+        },
+        {
+          "name": "Space/32",
+          "type": "FLOAT",
+          "value": 32,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-32"
+          }
+        },
+        {
+          "name": "Space/40",
+          "type": "FLOAT",
+          "value": 40,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-40"
+          }
+        },
+        {
+          "name": "Space/48",
+          "type": "FLOAT",
+          "value": 48,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-48"
+          }
+        },
+        {
+          "name": "Space/64",
+          "type": "FLOAT",
+          "value": 64,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-64"
+          }
+        },
+        {
+          "name": "Space/80",
+          "type": "FLOAT",
+          "value": 80,
+          "scopes": [
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--space-80"
+          }
+        },
+        {
+          "name": "Radius/Xxs",
+          "type": "FLOAT",
+          "value": 2,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-xxs"
+          }
+        },
+        {
+          "name": "Radius/Badge-S",
+          "type": "FLOAT",
+          "value": 4,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-badge-s"
+          }
+        },
+        {
+          "name": "Radius/Xs",
+          "type": "FLOAT",
+          "value": 5,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-xs"
+          }
+        },
+        {
+          "name": "Radius/Sm",
+          "type": "FLOAT",
+          "value": 6,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-sm"
+          }
+        },
+        {
+          "name": "Radius/Md",
+          "type": "FLOAT",
+          "value": 8,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-md"
+          }
+        },
+        {
+          "name": "Radius/Lg",
+          "type": "FLOAT",
+          "value": 10,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-lg"
+          }
+        },
+        {
+          "name": "Radius/Xl",
+          "type": "FLOAT",
+          "value": 12,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-xl"
+          }
+        },
+        {
+          "name": "Radius/2xl",
+          "type": "FLOAT",
+          "value": 16,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-2xl"
+          }
+        },
+        {
+          "name": "Radius/Full",
+          "type": "FLOAT",
+          "value": 9999,
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--radius-full"
+          }
+        },
+        {
+          "name": "Size/Control-L",
+          "type": "FLOAT",
+          "value": 48,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-control-l"
+          }
+        },
+        {
+          "name": "Size/Control-M",
+          "type": "FLOAT",
+          "value": 40,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-control-m"
+          }
+        },
+        {
+          "name": "Size/Control-S",
+          "type": "FLOAT",
+          "value": 32,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-control-s"
+          }
+        },
+        {
+          "name": "Size/Control-Xs",
+          "type": "FLOAT",
+          "value": 28,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-control-xs"
+          }
+        },
+        {
+          "name": "Size/Badge",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-badge"
+          }
+        },
+        {
+          "name": "Size/Check",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-check"
+          }
+        },
+        {
+          "name": "Size/Touch-Mobile",
+          "type": "FLOAT",
+          "value": 44,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-touch-mobile"
+          }
+        },
+        {
+          "name": "Size/Count",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-count"
+          }
+        },
+        {
+          "name": "Size/Seg-Item",
+          "type": "FLOAT",
+          "value": 92,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-seg-item"
+          }
+        },
+        {
+          "name": "Size/Chief-Rel",
+          "type": "FLOAT",
+          "value": 140,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-chief-rel"
+          }
+        },
+        {
+          "name": "Size/Rail-Item",
+          "type": "FLOAT",
+          "value": 56,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-rail-item"
+          }
+        },
+        {
+          "name": "Size/Cal-Cell",
+          "type": "FLOAT",
+          "value": 44,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-cal-cell"
+          }
+        },
+        {
+          "name": "Size/Stat",
+          "type": "FLOAT",
+          "value": 96,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-stat"
+          }
+        },
+        {
+          "name": "Layout/Topbar-Search",
+          "type": "FLOAT",
+          "value": 280,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-topbar-search"
+          }
+        },
+        {
+          "name": "Layout/Cf-Side",
+          "type": "FLOAT",
+          "value": 360,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-cf-side"
+          }
+        },
+        {
+          "name": "Layout/Cf-Key",
+          "type": "FLOAT",
+          "value": 112,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-cf-key"
+          }
+        },
+        {
+          "name": "Layout/Cf-Outkey",
+          "type": "FLOAT",
+          "value": 96,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-cf-outkey"
+          }
+        },
+        {
+          "name": "Layout/Cf-Amt",
+          "type": "FLOAT",
+          "value": 88,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-cf-amt"
+          }
+        },
+        {
+          "name": "Layout/Cf-Badge",
+          "type": "FLOAT",
+          "value": 72,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-cf-badge"
+          }
+        },
+        {
+          "name": "Effect/Shadow-None",
+          "type": "STRING",
+          "value": "none",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--shadow-none"
+          },
+          "note": "합성 값. Figma Effect 스타일 후보"
+        },
+        {
+          "name": "Effect/Shadow-Floating",
+          "type": "STRING",
+          "value": "0 8px 24px rgba(23, 23, 25, .12)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--shadow-floating"
+          },
+          "note": "합성 값. Figma Effect 스타일 후보"
+        },
+        {
+          "name": "Effect/Shadow-Knob",
+          "type": "STRING",
+          "value": "0 1px 2px rgba(23, 23, 25, .24)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--shadow-knob"
+          },
+          "note": "합성 값. Figma Effect 스타일 후보"
+        },
+        {
+          "name": "Effect/Border-Control",
+          "type": "STRING",
+          "value": "inset 0 0 0 1px var(--color-line-control)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--border-control"
+          },
+          "note": "합성 값. Figma Effect 스타일 후보"
+        },
+        {
+          "name": "Effect/Border-Selected",
+          "type": "STRING",
+          "value": "inset 0 0 0 1.5px var(--color-selected-line)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--border-selected"
+          },
+          "note": "합성 값. Figma Effect 스타일 후보"
+        },
+        {
+          "name": "Effect/Border-Focus",
+          "type": "STRING",
+          "value": "inset 0 0 0 1px var(--color-line-focus), 0 0 0 4px var(--color-focus-ring)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--border-focus"
+          },
+          "note": "합성 값. Figma Effect 스타일 후보"
+        },
+        {
+          "name": "Motion/Fast",
+          "type": "STRING",
+          "value": "120ms ease",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--motion-fast"
+          }
+        },
+        {
+          "name": "Motion/Base",
+          "type": "STRING",
+          "value": "150ms ease",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--motion-base"
+          }
+        },
+        {
+          "name": "Motion/Slow",
+          "type": "STRING",
+          "value": "220ms cubic-bezier(.2, 0, 0, 1)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--motion-slow"
+          }
+        },
+        {
+          "name": "Motion/Tooltip-Delay",
+          "type": "STRING",
+          "value": "300ms",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--motion-tooltip-delay"
+          }
+        },
+        {
+          "name": "Z-index/Sticky",
+          "type": "FLOAT",
+          "value": 30,
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--z-sticky"
+          }
+        },
+        {
+          "name": "Z-index/Header",
+          "type": "FLOAT",
+          "value": 40,
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--z-header"
+          }
+        },
+        {
+          "name": "Z-index/Drawer",
+          "type": "FLOAT",
+          "value": 900,
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--z-drawer"
+          }
+        },
+        {
+          "name": "Z-index/Popover",
+          "type": "FLOAT",
+          "value": 1000,
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--z-popover"
+          }
+        },
+        {
+          "name": "Z-index/Modal",
+          "type": "FLOAT",
+          "value": 1300,
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--z-modal"
+          }
+        },
+        {
+          "name": "Z-index/Toast",
+          "type": "FLOAT",
+          "value": 1400,
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--z-toast"
+          }
+        },
+        {
+          "name": "Layout/Snb",
+          "type": "FLOAT",
+          "value": 240,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-snb"
+          }
+        },
+        {
+          "name": "Layout/Snb-Collapsed",
+          "type": "FLOAT",
+          "value": 72,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-snb-collapsed"
+          }
+        },
+        {
+          "name": "Layout/Topbar",
+          "type": "FLOAT",
+          "value": 64,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-topbar"
+          }
+        },
+        {
+          "name": "Layout/Subbar-Tabs",
+          "type": "FLOAT",
+          "value": 48,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-subbar-tabs"
+          }
+        },
+        {
+          "name": "Layout/Subbar-Stepper",
+          "type": "FLOAT",
+          "value": 56,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-subbar-stepper"
+          }
+        },
+        {
+          "name": "Layout/Rail",
+          "type": "FLOAT",
+          "value": 84,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-rail"
+          }
+        },
+        {
+          "name": "Layout/Calendar",
+          "type": "FLOAT",
+          "value": 412,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-calendar"
+          }
+        },
+        {
+          "name": "Layout/Main-Padding",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-main-padding"
+          }
+        },
+        {
+          "name": "Layout/Card-Gap",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-card-gap"
+          }
+        },
+        {
+          "name": "Layout/Detail-Panel",
+          "type": "FLOAT",
+          "value": 440,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-detail-panel"
+          }
+        },
+        {
+          "name": "Layout/Form",
+          "type": "FLOAT",
+          "value": 720,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-form"
+          }
+        },
+        {
+          "name": "Layout/Summary",
+          "type": "FLOAT",
+          "value": 400,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-summary"
+          }
+        },
+        {
+          "name": "Layout/Form-Gap",
+          "type": "FLOAT",
+          "value": 24,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-form-gap"
+          }
+        },
+        {
+          "name": "Layout/Bottombar",
+          "type": "FLOAT",
+          "value": 80,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-bottombar"
+          }
+        },
+        {
+          "name": "Layout/Modal-S",
+          "type": "FLOAT",
+          "value": 480,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-modal-s"
+          }
+        },
+        {
+          "name": "Layout/Modal-M",
+          "type": "FLOAT",
+          "value": 560,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-modal-m"
+          }
+        },
+        {
+          "name": "Layout/Modal-L",
+          "type": "FLOAT",
+          "value": 640,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-modal-l"
+          }
+        },
+        {
+          "name": "Layout/Popover-Filter",
+          "type": "FLOAT",
+          "value": 360,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-popover-filter"
+          }
+        },
+        {
+          "name": "Layout/Popover-Period",
+          "type": "FLOAT",
+          "value": 640,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-popover-period"
+          }
+        },
+        {
+          "name": "Layout/Popover-Notice",
+          "type": "FLOAT",
+          "value": 400,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-popover-notice"
+          }
+        },
+        {
+          "name": "Layout/Popover-Profile",
+          "type": "FLOAT",
+          "value": 280,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-popover-profile"
+          }
+        },
+        {
+          "name": "Layout/Auth-Column",
+          "type": "FLOAT",
+          "value": 480,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-auth-column"
+          }
+        },
+        {
+          "name": "Layout/Auth-Top",
+          "type": "FLOAT",
+          "value": 120,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-auth-top"
+          }
+        },
+        {
+          "name": "Layout/Auth-Top-Mobile",
+          "type": "FLOAT",
+          "value": 40,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-auth-top-mobile"
+          }
+        },
+        {
+          "name": "Layout/M-Frame",
+          "type": "FLOAT",
+          "value": 390,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-m-frame"
+          }
+        },
+        {
+          "name": "Layout/M-Frame-H",
+          "type": "FLOAT",
+          "value": 844,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-m-frame-h"
+          }
+        },
+        {
+          "name": "Layout/M-Topbar",
+          "type": "FLOAT",
+          "value": 56,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-m-topbar"
+          }
+        },
+        {
+          "name": "Layout/M-Tabbar",
+          "type": "FLOAT",
+          "value": 56,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-m-tabbar"
+          }
+        },
+        {
+          "name": "Layout/M-Padding",
+          "type": "FLOAT",
+          "value": 20,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-m-padding"
+          }
+        },
+        {
+          "name": "Layout/M-Card-Gap",
+          "type": "FLOAT",
+          "value": 12,
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-m-card-gap"
+          }
+        },
+        {
+          "name": "Effect/Gradient-auth-overlay",
+          "type": "STRING",
+          "value": "linear-gradient(90deg, rgba(0, 0, 0, .72) 0%, rgba(0, 0, 0, .42) 55%, rgba(0, 0, 0, .18) 100%)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--color-overlay-auth"
+          },
+          "note": "그라데이션은 Figma COLOR 변수 불가 → Number 컬렉션 문자열"
+        },
+        {
+          "name": "Typography/Role/Page-Title",
+          "type": "STRING",
+          "value": "var(--text-title-1)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-page-title"
+          },
+          "description": "24/700/32 페이지 제목 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Title-1}"
+        },
+        {
+          "name": "Typography/Role/Panel-Title",
+          "type": "STRING",
+          "value": "var(--text-title-2)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-panel-title"
+          },
+          "description": "20/700/28 창 · 패널 제목 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Title-2}"
+        },
+        {
+          "name": "Typography/Role/Card-Title",
+          "type": "STRING",
+          "value": "var(--text-title-3)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-card-title"
+          },
+          "description": "18/700/26 카드 제목 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Title-3}"
+        },
+        {
+          "name": "Typography/Role/Section",
+          "type": "STRING",
+          "value": "var(--text-heading)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-section"
+          },
+          "description": "16/700/24 칸 제목 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Heading}"
+        },
+        {
+          "name": "Typography/Role/Row-Title",
+          "type": "STRING",
+          "value": "var(--text-body-strong)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-row-title"
+          },
+          "description": "16/600/24 줄 · 표 제목 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Body-Strong}"
+        },
+        {
+          "name": "Typography/Role/Table-Head",
+          "type": "STRING",
+          "value": "var(--text-label-strong)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-table-head"
+          },
+          "description": "14/600/20 표 머리 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Label-Strong}"
+        },
+        {
+          "name": "Typography/Role/Body",
+          "type": "STRING",
+          "value": "var(--text-body)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-body"
+          },
+          "description": "16/400/24 본문 · 값 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Body}"
+        },
+        {
+          "name": "Typography/Role/Label",
+          "type": "STRING",
+          "value": "var(--text-label)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-label"
+          },
+          "description": "14/400/20 이름표 · 보조 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Label}"
+        },
+        {
+          "name": "Typography/Role/Badge",
+          "type": "STRING",
+          "value": "var(--text-caption)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-badge"
+          },
+          "description": "12/600/16 배지 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Caption}"
+        },
+        {
+          "name": "Typography/Role/Btn-L",
+          "type": "STRING",
+          "value": "var(--text-body-strong)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-btn-l"
+          },
+          "description": "16/600/24 버튼 L · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Body-Strong}"
+        },
+        {
+          "name": "Typography/Role/Btn-M",
+          "type": "STRING",
+          "value": "var(--text-label-strong)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-btn-m"
+          },
+          "description": "14/600/20 버튼 M · S · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Label-Strong}"
+        },
+        {
+          "name": "Typography/Role/Tab",
+          "type": "STRING",
+          "value": "var(--text-body-strong)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-tab"
+          },
+          "description": "16/600/24 탭(고름은 색 · 밑줄만) · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Body-Strong}"
+        },
+        {
+          "name": "Typography/Role/Chip",
+          "type": "STRING",
+          "value": "var(--text-label-medium)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-chip"
+          },
+          "description": "14/500/20 칩(고름 600) · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Label-Medium}"
+        },
+        {
+          "name": "Typography/Role/Empty-Title",
+          "type": "STRING",
+          "value": "var(--text-body-strong)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-empty-title"
+          },
+          "description": "16/600/24 빈 상태 제목 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Body-Strong}"
+        },
+        {
+          "name": "Typography/Role/Empty-Desc",
+          "type": "STRING",
+          "value": "var(--text-label)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-empty-desc"
+          },
+          "description": "14/400/20 빈 상태 설명 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Label}"
+        },
+        {
+          "name": "Typography/Role/Toast",
+          "type": "STRING",
+          "value": "var(--text-label)",
+          "scopes": [],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--text-role-toast"
+          },
+          "description": "14/400/20 토스트 · v1.0.17a 역할 글자(값은 기존 단계를 가리킴)",
+          "aliasOf": "{Typography/Style/Label}"
+        },
+        {
+          "name": "Layout/Modal/Pad-X",
+          "type": "STRING",
+          "value": "var(--space-24)",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--modal-pad-x"
+          },
+          "description": "창 안 좌우 기준선 하나(제목 · 본문 · 버튼 줄 · ✕ 아이콘 끝) · v1.0.17x",
+          "aliasOf": "{Space/24}"
+        },
+        {
+          "name": "Layout/Bottombar/Inset",
+          "type": "STRING",
+          "value": "calc(var(--layout-main-padding) + var(--space-32))",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--layout-bottombar-inset"
+          },
+          "description": "카드형 아래 띠 안쪽 = 본문 여백 24 + 카드 안쪽 32 = 56 · v1.0.17r"
+        },
+        {
+          "name": "Size/Line-Tile",
+          "type": "FLOAT",
+          "value": 40,
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "hiddenFromPublishing": false,
+          "codeSyntax": {
+            "WEB": "--size-line-tile"
+          }
+        }
+      ]
+    }
+  ]
+}

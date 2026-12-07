@@ -1,0 +1,112 @@
+/* ==========================================================================
+   IRIS 디자인 시스템 v0.4.0-ds — 새 이름 토큰 (Atomic · Semantic) — 추가용 파일
+   - 기준: Claude Design 스냅샷 12/2 (v1.0.16t)의 iris-tokens.css. 값은 한 개도 새로 만들지 않았습니다.
+   - 이 파일은 iris-tokens.css 뒤에 불러옵니다. 불러와도 화면은 바뀌지 않습니다
+     (새 이름이 옛 변수를 가리키기만 함. 옛 파일 · 부품 · 화면은 그대로).
+   - 이름 규칙: Atomic = --atomic-{색}-{명도 0~100} (알파는 -a{퍼센트}), 흰색 Common/100 · 검정 Common/0.
+                Semantic = --{용도}-{역할}-{변형} (소문자 · 하이픈). 라이트 모드만. 다크는 빈 자리.
+   - [v0.4.1 예정] 방향이 뒤집힙니다: 이 파일이 값의 출처가 되고(Atomic → Semantic),
+     옛 이름(--color-* · --iris-*)은 새 이름을 가리키는 호환 줄로 바뀝니다. 그때 부품 · 화면 이름도 같이 바꿉니다.
+   - 숫자 토큰(--space-* · --radius-* · --size-* · --text-* …)은 한 층이라 이름을 바꾸지 않았습니다.
+   - 옛 이름 → 새 이름 표: docs/tokens-결정기록.md (b)
+   ========================================================================== */
+
+:root {
+  /* ── Atomic (색 이름 + 명도). 화면에서 직접 쓰지 않습니다. 같은 값의 옛 기본 색이 있으면 그걸 가리킵니다 ── */
+  --atomic-common-100: var(--iris-white);
+  --atomic-common-0: #000000;
+  --atomic-gray-10: var(--iris-ink-900);
+  --atomic-gray-20: var(--iris-ink-700);
+  --atomic-gray-30: var(--iris-gray-600);
+  --atomic-gray-50: var(--iris-gray-500);
+  --atomic-gray-90: var(--iris-gray-150);
+  --atomic-gray-96: var(--iris-gray-100);
+  --atomic-gray-97: var(--iris-gray-75);
+  --atomic-gray-98: var(--iris-gray-50);
+  --atomic-blue-50: var(--iris-blue-500);
+  --atomic-red-40: var(--iris-red-600);
+  --atomic-orange-30: var(--iris-orange-700);
+  --atomic-orange-50: var(--iris-orange-400);
+  --atomic-orange-40: #B85C00;
+  --atomic-pink-90: var(--iris-pink-100);
+  --atomic-green-40: #00BF40;
+  --atomic-green-20: rgb(0, 122, 41);
+  --atomic-common-100-a60: rgba(255, 255, 255, .6);
+  --atomic-gray-10-a40: rgba(23, 23, 25, .40);
+  --atomic-gray-20-a74: rgba(55, 56, 60, .74);
+  --atomic-gray-20-a61: rgba(55, 56, 60, .61);
+  --atomic-gray-20-a28: rgba(55, 56, 60, .28);
+  --atomic-gray-50-a05: rgba(112, 115, 124, .05);
+  --atomic-gray-50-a08: rgba(112, 115, 124, .08);
+  --atomic-gray-50-a10: rgba(112, 115, 124, .10);
+  --atomic-gray-50-a12: rgba(112, 115, 124, .12);
+  --atomic-gray-50-a16: rgba(112, 115, 124, .16);
+  --atomic-gray-50-a28: rgba(112, 115, 124, .28);
+  --atomic-gray-50-a52: rgba(112, 115, 124, .52);
+  --atomic-blue-50-a08: rgba(0, 94, 235, .08);
+  --atomic-blue-50-a10: rgba(0, 94, 235, .10);
+  --atomic-blue-50-a12: rgba(0, 94, 235, .12);
+  --atomic-red-40-a06: rgba(193, 23, 23, .06);
+  --atomic-red-40-a08: rgba(193, 23, 23, .08);
+  --atomic-orange-50-a10: rgba(255, 146, 0, .10);
+  --atomic-orange-50-a12: rgba(255, 146, 0, .12);
+  --atomic-orange-30-a20: rgba(168, 80, 0, .2);
+  --atomic-green-30-a08: rgba(0, 150, 50, .08);
+
+  /* ── Semantic (용도-역할-변형). 지금은 옛 이름을 가리킵니다. 오른쪽 주석 = 같은 곳에 합친 옛 이름 / 대응 Atomic ── */
+
+  /* Foreground */
+  --foreground-neutral-primary: var(--color-text-primary);         /* Gray/10 */
+  --foreground-neutral-secondary: var(--color-text-secondary);     /* Gray/20-a74 · 합침: --color-status-neutral-text */
+  --foreground-neutral-tertiary: var(--color-text-placeholder);    /* Gray/20-a61 */
+  --foreground-neutral-inverse: var(--color-text-on-primary);      /* Common/100 · 합침: --color-text-on-inverse */
+  --foreground-disable-primary: var(--color-text-disabled);        /* Gray/20-a28 */
+  --foreground-inactive-inverse: var(--color-text-on-inverse-muted); /* Common/100-a60 */
+  --foreground-brand-primary: var(--color-text-accent);            /* Blue/50 */
+  --foreground-negative-primary: var(--color-text-danger);         /* Red/40 · 합침: --color-status-danger-text, --color-action-negative-text */
+  --foreground-cautionary-primary: var(--color-text-warning);      /* Orange/30 · 합침: --color-status-warning-text */
+  --foreground-cautionary-strong: var(--color-status-warning-badge); /* Orange/40 */
+  --foreground-positive-primary: var(--color-status-positive);     /* Green/40 */
+  --foreground-positive-strong: var(--color-status-success-text);  /* Green/20 */
+
+  /* Surface */
+  --surface-neutral-primary: var(--color-bg-surface);              /* Common/100 */
+  --surface-neutral-secondary: var(--color-bg-subtle);             /* Gray/97 · 합침: --color-notice-neutral-bg */
+  --surface-neutral-tertiary: var(--color-bg-row-selected);        /* Gray/97 */
+  --surface-neutral-subtle: var(--color-bg-row-hover);             /* Gray/98 */
+  --surface-neutral-strong: var(--color-calendar-obit-dot);        /* Gray/30 */
+  --surface-disable-primary: var(--color-bg-disabled);             /* Gray/96 */
+  --surface-inactive-subtle: var(--color-fill-hover-layer);        /* Gray/50-a05 */
+  --surface-inactive-primary: var(--color-fill-neutral);           /* Gray/50-a08 · 합침: --color-status-neutral-bg */
+  --surface-inactive-secondary: var(--color-fill-nav-selected);    /* Gray/50-a10 */
+  --surface-inactive-tertiary: var(--color-fill-assistive);        /* Gray/50-a12 */
+  --surface-brand-primary: var(--color-action-primary);            /* Blue/50 · 합침: --color-calendar-event-dot */
+  --surface-brand-secondary: var(--color-selected-bg);             /* Blue/50-a08 · 합침: --color-notice-info-bg */
+  --surface-brand-tertiary: var(--color-selected-bg-strong);       /* Blue/50-a10 · 합침: --color-avatar-bg */
+  --surface-negative-primary: var(--color-status-danger-bg);       /* Red/40-a08 · 합침: --color-action-negative-bg, --color-notice-danger-bg */
+  --surface-negative-subtle: var(--color-status-danger-soft);      /* Red/40-a06 */
+  --surface-neutral-quaternary: var(--color-fill-tile);              /* Gray/96 · v1.0.19a 줄 앞 아이콘 상자 */
+  --surface-cautionary-primary: var(--color-status-warning-bg);    /* Orange/50-a12 */
+  --surface-cautionary-subtle: var(--color-notice-warning-bg);     /* Orange/50-a10 */
+  --surface-cautionary-secondary: var(--color-status-warning-dot); /* Orange/50 */
+  --surface-positive-primary: var(--color-status-success-bg);      /* Green/30-a08 */
+  --surface-accent-primary: var(--color-ribbon-celebrate);         /* Pink/90 */
+
+  /* Background */
+  --background-neutral-primary: var(--color-bg-page);              /* Gray/96 */
+  --background-neutral-inverse: var(--color-bg-inverse);           /* Gray/10 */
+
+  /* Static */
+  --static-neutral-secondary: var(--color-bg-dim);                 /* Gray/10-a40 */
+
+  /* Line */
+  --line-neutral-strong: var(--color-line-strong);                 /* Gray/10 */
+  --line-neutral-primary: var(--color-line-today);                 /* Gray/50-a52 */
+  --line-neutral-secondary: var(--color-line-control);             /* Gray/50-a28 */
+  --line-neutral-tertiary: var(--color-line-default);              /* Gray/50-a16 · 합침: --color-line-subtle */
+  --line-neutral-quaternary: var(--color-line-divider);            /* Gray/50-a12 */
+  --line-brand-primary: var(--color-selected-line);                /* Blue/50 */
+  --line-brand-focus: var(--color-line-focus);                     /* Blue/50 */
+  --line-brand-subtle: var(--color-focus-ring);                    /* Blue/50-a12 */
+  --line-cautionary-primary: var(--color-status-warning-line);     /* Orange/30-a20 */
+}
