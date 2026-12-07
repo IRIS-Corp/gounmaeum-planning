@@ -137,7 +137,7 @@
 
 ## 쓰인 화면
 
-[로그인](../../iris-screens/pc-00-login.html) · [로그인 · 새 기기 확인(대표)](../../iris-screens/pc-00-login-device.html) · [로그인 · 오류(등록 안 된 번호)](../../iris-screens/pc-00-login-error.html) · [부고장 초안 수정 창](../../iris-screens/pc-03-obit-edit.html) · [경조사 등록 · 확인 창](../../iris-screens/pc-03-reg-confirm.html) · [경조사 등록 1단계 · 빈 칸](../../iris-screens/pc-03-reg1.html) · [경조사 등록 1단계 · 다 채움(부고)](../../iris-screens/pc-03-reg1-filled.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../iris-screens/pc-03-reg1-place.html) · [경조사 등록 1단계 · 결혼](../../iris-screens/pc-03-reg1-wedding.html) · [경조사 등록 2단계 · 보낼 것 · 결제](../../iris-screens/pc-03-reg2.html) · [임직원 등록 창](../../iris-screens/pc-06-employee-add.html) · [임직원 상세](../../iris-screens/pc-06-employee-detail.html) · [임직원 목록](../../iris-screens/pc-06-employees.html)
+[로그인](../../prototype/screens/pc-00-login.html) · [로그인 · 새 기기 확인(대표)](../../prototype/screens/pc-00-login-device.html) · [로그인 · 오류(등록 안 된 번호)](../../prototype/screens/pc-00-login-error.html) · [부고장 초안 수정 창](../../prototype/screens/pc-03-obit-edit.html) · [경조사 등록 · 확인 창](../../prototype/screens/pc-03-reg-confirm.html) · [경조사 등록 1단계 · 빈 칸](../../prototype/screens/pc-03-reg1.html) · [경조사 등록 1단계 · 다 채움(부고)](../../prototype/screens/pc-03-reg1-filled.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../prototype/screens/pc-03-reg1-place.html) · [경조사 등록 1단계 · 결혼](../../prototype/screens/pc-03-reg1-wedding.html) · [경조사 등록 2단계 · 보낼 것 · 결제](../../prototype/screens/pc-03-reg2.html) · [임직원 등록 창](../../prototype/screens/pc-06-employee-add.html) · [임직원 상세](../../prototype/screens/pc-06-employee-detail.html) · [임직원 목록](../../prototype/screens/pc-06-employees.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

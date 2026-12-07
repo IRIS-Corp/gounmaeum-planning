@@ -66,7 +66,7 @@
 
 ## 쓰인 화면
 
-[경조사 등록 · 완료](../../iris-screens/pc-03-reg-done.html)
+[경조사 등록 · 완료](../../prototype/screens/pc-03-reg-done.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

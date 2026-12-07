@@ -15,7 +15,7 @@
 | `IRIS_디자인시스템_v1.0.md` | 디자인 시스템 문서(변경 기록 포함 · 큼) |
 | `LICENSE-montage.txt` | 일부 부품 동작의 출처(Wanted Montage, MIT) |
 
-- **부품 시트(모양 한눈에)**: [`../prototype-dev/iris-ds-v1/iris-ds-sheet.html`](../prototype-dev/iris-ds-v1/iris-ds-sheet.html) — 실행 파일이 있는 `prototype-dev/`에서 열어요.
+- **부품 시트(모양 한눈에)**: [`../iris-ds/iris-ds-sheet.html`](../iris-ds/iris-ds-sheet.html) — 실행 파일이 있는 `prototype/`에서 열어요.
 - **AI용 정리**: [`../ai/components/index.md`](../ai/components/index.md) · [`../ai/tokens.md`](../ai/tokens.md)
 - 판단 기준: [`../DESIGN.md`](../DESIGN.md)
-- `prototype-dev/iris-ds-v1/`은 시안을 돌리는 사본(토큰 · 부품 CSS · 부품 js · 시트)이에요. 고칠 때는 두 곳을 같이 고쳐요.
+- `iris-ds/`은 시안을 돌리는 사본(토큰 · 부품 CSS · 부품 js · 시트)이에요. 고칠 때는 두 곳을 같이 고쳐요.

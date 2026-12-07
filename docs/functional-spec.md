@@ -1,6 +1,6 @@
 # IRIS 콘솔 기능정의서 v0.4.0
 
-> 근거: `prototype-dev/iris-console-v0.4.0.html`(화면 · 스크립트) · `iris-ds/components/*.js` · `iris-v4/data.js`(견본 자료) · `iris-ds/IRIS_디자인시스템_v1.0.md`.
+> 근거: `prototype/iris-console-v0.4.0.html`(화면 · 스크립트) · `iris-ds/components/*.js` · `iris-v4/data.js`(견본 자료) · `iris-ds/IRIS_디자인시스템_v1.0.md`.
 > 옛 문서에서 옮기지 않고 코드에서 읽어 썼어요. v0.4.0 고침(DOC1b, 12/7)에서 1600 화면을 직접 눌러 확인한 값으로 채웠어요. 정책 결정이 필요한 것은 11장에 모았어요.
 
 ---
@@ -10,7 +10,7 @@
 | 항목 | 값 |
 |---|---|
 | 문서 버전 | v0.4.0 |
-| 기준 화면 | `prototype-dev/iris-console-v0.4.0.html` · 디자인 시스템 v1.0.20j |
+| 기준 화면 | `prototype/iris-console-v0.4.0.html` · 디자인 시스템 v1.0.20j |
 | 작성일 | 2026-12-07 |
 | 기준 화면 크기 | PC 1600 × 1000 · 모바일 390(폰 틀) |
 | 위치 | 이 문서가 **기능 기준**이에요. 옛 문서(`docs/functional-spec.md` · `functional-spec-v2.md` · `prd.md` · 'IRIS 기능 명세서' 페이지 · 개발자 온보딩)는 참고용이에요. 서로 다르면 이 문서를 따라요. |

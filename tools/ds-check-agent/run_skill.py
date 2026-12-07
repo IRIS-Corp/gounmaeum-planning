@@ -6,7 +6,7 @@
 
 사용 예
   export ANTHROPIC_API_KEY=...            # Console에서 만든 키 (절대 저장소에 커밋하지 말 것)
-  python tools/ds-check-agent/run_skill.py ds-check "prototype-dev/iris-console-v0.4.0.html"
+  python tools/ds-check-agent/run_skill.py ds-check "prototype/iris-console-v0.4.0.html"
   python tools/ds-check-agent/run_skill.py edge-cases "임직원 경조사 · 부고 · 경사를 등록하고 승인하는 화면"
 선택 환경 변수
   IRIS_AGENT_MODEL   쓸 모델 이름(비우면 SDK 기본값). 비용을 줄이려면 가벼운 모델 이름을 넣는다.

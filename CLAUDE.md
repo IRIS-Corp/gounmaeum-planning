@@ -26,8 +26,8 @@
 Read → Plan → Build → Evaluate → Fix
 - Evaluate는 **실제 렌더링(1600×1000 스크린샷, 모바일은 390)** 으로 해요. 토큰 이름이 맞다고 통과시키지 않아요.
 - 검사: `node tools/check-tokens.js` · `python3 tools/check-overrides.py`(1~6 모두 0).
-- Skill: `/ds-check`(디자인 시스템 준수) · `/edge-cases`(예외 상태) · `/page-draft`(새 화면 초안) · `/handoff`(핸드오프 문서). 자세한 건 `claude-skills/README.md`.
-- 원본(`prototype-dev/iris-console-v0.4.0.html`)이나 부품을 바꾸면 `iris-screens/`와 `ai/`를 다시 만들어요(`AGENTS.md`의 명령).
+- Skill: `/ds-check`(디자인 시스템 준수) · `/edge-cases`(예외 상태) · `/page-draft`(새 화면 초안) · `/handoff`(핸드오프 문서). 자세한 건 `.claude/README.md`.
+- 원본(`prototype/iris-console-v0.4.0.html`)이나 부품을 바꾸면 `prototype/screens/`와 `ai/`를 다시 만들어요(`AGENTS.md`의 명령).
 
 ## 5. 프로젝트 고정 결정
 - 돈 기능 없음(경조금 · 부의금 · 축의금 · 송금 · 계좌 · 예금주 · 이체 · 입금 · 지급 — 서류 · 약관만 예외).

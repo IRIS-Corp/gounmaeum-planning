@@ -149,7 +149,7 @@
 
 ## 쓰인 화면
 
-[모바일 · 경조사 신청 1단계](../../iris-screens/m-03-apply1.html) · [모바일 · 화환 보내기 1단계](../../iris-screens/m-04-send1.html) · [경조사 신청(일반) 1단계](../../iris-screens/pc-03-apply1.html) · [경조사 등록 1단계 · 빈 칸](../../iris-screens/pc-03-reg1.html) · [경조사 등록 1단계 · 다 채움(부고)](../../iris-screens/pc-03-reg1-filled.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../iris-screens/pc-03-reg1-place.html) · [경조사 등록 1단계 · 결혼](../../iris-screens/pc-03-reg1-wedding.html) · [화환 보내기 1단계 · 근조](../../iris-screens/pc-04-send1.html)
+[모바일 · 경조사 신청 1단계](../../prototype/screens/m-03-apply1.html) · [모바일 · 화환 보내기 1단계](../../prototype/screens/m-04-send1.html) · [경조사 신청(일반) 1단계](../../prototype/screens/pc-03-apply1.html) · [경조사 등록 1단계 · 빈 칸](../../prototype/screens/pc-03-reg1.html) · [경조사 등록 1단계 · 다 채움(부고)](../../prototype/screens/pc-03-reg1-filled.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../prototype/screens/pc-03-reg1-place.html) · [경조사 등록 1단계 · 결혼](../../prototype/screens/pc-03-reg1-wedding.html) · [화환 보내기 1단계 · 근조](../../prototype/screens/pc-04-send1.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

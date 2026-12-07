@@ -100,7 +100,7 @@
 
 ## 쓰인 화면
 
-[리포트](../../iris-screens/pc-05-report.html)
+[리포트](../../prototype/screens/pc-05-report.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

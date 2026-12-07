@@ -3,7 +3,7 @@
 - 기준: Claude Design 스냅샷 12/2 (v1.0.16t)의 `iris-ds/iris-tokens.css`. 옛 `iris-tokens.json`(163개)은 낡아서 참고만 했고, 값은 전부 CSS를 따랐습니다.
 - 이번 핸드오프는 **추가만** 합니다. 옛 iris-tokens.css · 부품 · 화면은 안 바꿨습니다. 새 이름은 옛 변수를 가리키는 줄이라 화면이 안 바뀝니다.
 - 새 파일: `iris-ds/iris-tokens.json`(Figma Variables 구조) · `iris-ds/iris-tokens.semantic.css`(새 이름) · 이 문서.
-- 쓰는 곳 수 = `var(--이름)` 같은 글자가 나온 횟수. 열 이름: **부품CSS**(iris-components.css) · **화면**(index.html) · **JS·dc**(components/*.js + prototype-dev/iris-console-v0.4.0.html, 참고용) · **토큰내**(iris-tokens.css 안에서 다른 토큰이 가리키는 수).
+- 쓰는 곳 수 = `var(--이름)` 같은 글자가 나온 횟수. 열 이름: **부품CSS**(iris-components.css) · **화면**(index.html) · **JS·dc**(components/*.js + prototype/iris-console-v0.4.0.html, 참고용) · **토큰내**(iris-tokens.css 안에서 다른 토큰이 가리키는 수).
 - 말 풀이: **Atomic** = 색 이름 + 명도 번호만 있는 '원료 색'. **Semantic** = '글자 · 면 · 선' 같은 쓰임 이름. **알파** = 투명도가 섞인 색.
 
 ## (a) 현재 토큰 전체 목록

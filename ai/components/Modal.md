@@ -167,7 +167,7 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 
 ## 쓰인 화면
 
-[승인 확인 창](../../iris-screens/pc-02-approve.html) · [서류 요청 창](../../iris-screens/pc-02-doc-request.html) · [반려 창](../../iris-screens/pc-02-reject.html) · [부고장 초안 수정 창](../../iris-screens/pc-03-obit-edit.html) · [경조사 등록 · 확인 창](../../iris-screens/pc-03-reg-confirm.html) · [임직원 등록 창](../../iris-screens/pc-06-employee-add.html) · [거래처 정보 수정 창](../../iris-screens/pc-06-partner-edit.html) · [캘린더 · 날짜 일정](../../iris-screens/pc-08-calendar.html) · [로그아웃 확인 창](../../iris-screens/pc-08-logout.html) · [튜토리얼 1/3](../../iris-screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../iris-screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../iris-screens/pc-08-tutorial-3.html)
+[승인 확인 창](../../prototype/screens/pc-02-approve.html) · [서류 요청 창](../../prototype/screens/pc-02-doc-request.html) · [반려 창](../../prototype/screens/pc-02-reject.html) · [부고장 초안 수정 창](../../prototype/screens/pc-03-obit-edit.html) · [경조사 등록 · 확인 창](../../prototype/screens/pc-03-reg-confirm.html) · [임직원 등록 창](../../prototype/screens/pc-06-employee-add.html) · [거래처 정보 수정 창](../../prototype/screens/pc-06-partner-edit.html) · [캘린더 · 날짜 일정](../../prototype/screens/pc-08-calendar.html) · [로그아웃 확인 창](../../prototype/screens/pc-08-logout.html) · [튜토리얼 1/3](../../prototype/screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../prototype/screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../prototype/screens/pc-08-tutorial-3.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

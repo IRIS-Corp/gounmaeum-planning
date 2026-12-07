@@ -91,7 +91,7 @@
 
 ## 쓰인 화면
 
-[로그인](../../iris-screens/pc-00-login.html) · [첫 로그인 · 인증번호 입력](../../iris-screens/pc-00-login-code.html) · [로그인 · 회사 고르기](../../iris-screens/pc-00-login-company.html) · [로그인 · 새 기기 확인(대표)](../../iris-screens/pc-00-login-device.html) · [로그인 · 일반 임직원 안내](../../iris-screens/pc-00-login-emp.html) · [로그인 · 오류(등록 안 된 번호)](../../iris-screens/pc-00-login-error.html) · [첫 로그인 · 본인 확인(인증번호)](../../iris-screens/pc-00-login-verify.html)
+[로그인](../../prototype/screens/pc-00-login.html) · [첫 로그인 · 인증번호 입력](../../prototype/screens/pc-00-login-code.html) · [로그인 · 회사 고르기](../../prototype/screens/pc-00-login-company.html) · [로그인 · 새 기기 확인(대표)](../../prototype/screens/pc-00-login-device.html) · [로그인 · 일반 임직원 안내](../../prototype/screens/pc-00-login-emp.html) · [로그인 · 오류(등록 안 된 번호)](../../prototype/screens/pc-00-login-error.html) · [첫 로그인 · 본인 확인(인증번호)](../../prototype/screens/pc-00-login-verify.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 
@@ -102,7 +102,7 @@
 @media (max-width: 768px) { .iris-auth { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 768px) { .iris-auth__art { display: none } }
 @media (max-width: 768px) { .iris-auth__col { width: 100%; padding: var(--layout-auth-top-mobile) var(--layout-m-padding) 0 } }
-.iris-auth__art.iris-auth__art--flower { position: relative; overflow: hidden; display: flex; align-items: center; background-color: var(--color-bg-inverse); background-image: url('../assets/login-flower.png'); background-size: cover; background-position: 85% center }
+.iris-auth__art.iris-auth__art--flower { position: relative; overflow: hidden; display: flex; align-items: center; background-color: var(--color-bg-inverse); background-image: url('assets/login-flower.png'); background-size: cover; background-position: 85% center }
 .iris-auth__shade { position: absolute; inset: 0; background: var(--color-overlay-auth) }
 .iris-auth__copy { position: relative; padding: 0 calc(var(--space-48) + var(--space-8)); display: flex; flex-direction: column; gap: var(--space-20) }
 .iris-auth__eyebrow { font: var(--text-caption); font-weight: var(--font-weight-medium); --iris-ls: var(--letter-spacing-eyebrow); color: var(--color-text-on-inverse-muted) }

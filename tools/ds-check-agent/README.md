@@ -6,7 +6,7 @@
 ## 처음 한 번 (사람이 할 일)
 1. **크레딧 받기**: Claude Console(platform.claude.com)에서 조직을 Claude 요금제에 연결(요금제 구독자 + Console 조직 Admin/Billing 권한 필요). 연결하면 결제 주기마다 크레딧이 들어옵니다.
 2. **API 키 만들기**: Console › API Keys에서 키 생성. 키는 저장소에 절대 커밋하지 않습니다.
-3. **이 저장소에 두기**: 이 폴더를 `tools/ds-check-agent/`로, `.github/workflows/ds-check.yml`을 저장소 같은 경로로 둡니다. Skill은 `.claude/skills/`에 있어야 합니다(claude-skills/에서 옮김).
+3. **이 저장소에 두기**: 이 폴더를 `tools/ds-check-agent/`로, `.github/workflows/ds-check.yml`을 저장소 같은 경로로 둡니다. Skill은 `.claude/skills/`에 있어야 합니다(.claude/에서 옮김).
 4. **GitHub에서 자동으로 돌리려면**: 저장소 Settings › Secrets and variables › Actions에 `ANTHROPIC_API_KEY` 등록.
 
 ## 쓰는 법
@@ -14,7 +14,7 @@
   ```
   pip install -r tools/ds-check-agent/requirements.txt
   export ANTHROPIC_API_KEY=키
-  python tools/ds-check-agent/run_skill.py ds-check "prototype-dev/iris-console-v0.4.0.html"
+  python tools/ds-check-agent/run_skill.py ds-check "prototype/iris-console-v0.4.0.html"
   python tools/ds-check-agent/run_skill.py edge-cases "임직원 경조사 등록 · 승인 화면"
   ```
   결과: `reports/<skill>-<날짜시각>.md` (일치 / 차이 / 확인 불가 표).

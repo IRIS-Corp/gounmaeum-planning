@@ -61,7 +61,7 @@
 
 ## 쓰인 화면
 
-[홈 · 첫 로그인(처음 설정)](../../iris-screens/pc-01-home-first.html)
+[홈 · 첫 로그인(처음 설정)](../../prototype/screens/pc-01-home-first.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 
@@ -71,9 +71,9 @@
 .iris-setup__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-16) }
 .iris-setup__card { display: flex; flex-direction: column; gap: var(--space-16); padding: var(--space-20); border-radius: var(--radius-xl); min-height: 200px; background: var(--color-bg-subtle) }
 .iris-setup__banner { display: block; flex: none; width: 100%; height: 140px; border-radius: var(--radius-xl); background-color: var(--color-bg-surface); background-size: auto 120px; background-position: center; background-repeat: no-repeat }
-.iris-setup__banner--1 { background-image: url('../assets/iris/iris-illust-employees.png') }
-.iris-setup__banner--2 { background-image: url('../assets/iris/iris-illust-checklist.png') }
-.iris-setup__banner--3 { background-image: url('../assets/iris/iris-illust-calendar.png') }
+.iris-setup__banner--1 { background-image: url('assets/iris/iris-illust-employees.png') }
+.iris-setup__banner--2 { background-image: url('assets/iris/iris-illust-checklist.png') }
+.iris-setup__banner--3 { background-image: url('assets/iris/iris-illust-calendar.png') }
 .iris-setup__body { display: flex; flex-direction: column; gap: var(--space-8); flex: 1 1 auto }
 .iris-setup__step { display: flex; align-items: center; gap: var(--space-4); height: 20px; font: var(--text-label-strong); color: var(--color-text-secondary) }
 .iris-setup__check { width: 16px; height: 16px; flex: none; border-radius: var(--radius-full); background: var(--color-action-primary); color: var(--color-text-on-primary); display: inline-flex; align-items: center; justify-content: center }

@@ -1496,9 +1496,9 @@
 .iris-setup__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-16); }
 .iris-setup__card { display: flex; flex-direction: column; gap: var(--space-16); padding: var(--space-20); border-radius: var(--radius-xl); min-height: 200px; background: var(--color-bg-subtle); }
 .iris-setup__banner { display: block; flex: none; width: 100%; height: 140px; border-radius: var(--radius-xl); background-color: var(--color-bg-surface); background-size: auto 120px; background-position: center; background-repeat: no-repeat; }
-.iris-setup__banner--1 { background-image: url('../assets/iris/iris-illust-employees.png'); }
-.iris-setup__banner--2 { background-image: url('../assets/iris/iris-illust-checklist.png'); }
-.iris-setup__banner--3 { background-image: url('../assets/iris/iris-illust-calendar.png'); }
+.iris-setup__banner--1 { background-image: url('assets/iris/iris-illust-employees.png'); }
+.iris-setup__banner--2 { background-image: url('assets/iris/iris-illust-checklist.png'); }
+.iris-setup__banner--3 { background-image: url('assets/iris/iris-illust-calendar.png'); }
 .iris-setup__body { display: flex; flex-direction: column; gap: var(--space-8); flex: 1 1 auto; }
 .iris-setup__step { display: flex; align-items: center; gap: var(--space-4); height: 20px; font: var(--text-label-strong); color: var(--color-text-secondary); }
 .iris-setup__check { width: 16px; height: 16px; flex: none; border-radius: var(--radius-full); background: var(--color-action-primary); color: var(--color-text-on-primary); display: inline-flex; align-items: center; justify-content: center; }
@@ -1522,14 +1522,14 @@
 .iris-row__rps-row:focus-visible { outline: 2px solid var(--color-line-focus); outline-offset: 2px; }
 .iris-rps__ic { width: 28px; height: 28px; flex: none; }
 .iris-row__rps-ic { background: center / contain no-repeat; }
-.iris-row__rps-ic--1 { background-image: url('../assets/iris/iris-docs.png'); }
-.iris-row__rps-ic--2 { background-image: url('../assets/iris/iris-doc-check.png'); }
-.iris-row__rps-ic--3 { background-image: url('../assets/iris/iris-calendar.png'); }
+.iris-row__rps-ic--1 { background-image: url('assets/iris/iris-docs.png'); }
+.iris-row__rps-ic--2 { background-image: url('assets/iris/iris-doc-check.png'); }
+.iris-row__rps-ic--3 { background-image: url('assets/iris/iris-calendar.png'); }
 .iris-rps__lb { flex: 1 1 auto; min-width: 0; }   /* 글자 = Text nav */
 .iris-rps__chev { width: 16px; height: 16px; flex: none; }   /* 글자 = Text secondary */
 .iris-rps__ok { width: 20px; height: 20px; flex: none; }
 .iris-row__rps-ok { color: var(--color-status-success-text); }
-.iris-auth__art.iris-auth__art--flower { position: relative; overflow: hidden; display: flex; align-items: center; background-color: var(--color-bg-inverse); background-image: url('../assets/login-flower.png'); background-size: cover; background-position: 85% center; }
+.iris-auth__art.iris-auth__art--flower { position: relative; overflow: hidden; display: flex; align-items: center; background-color: var(--color-bg-inverse); background-image: url('assets/login-flower.png'); background-size: cover; background-position: 85% center; }
 .iris-auth__shade { position: absolute; inset: 0; background: var(--color-overlay-auth); }
 .iris-auth__copy { position: relative; padding: 0 calc(var(--space-48) + var(--space-8)); display: flex; flex-direction: column; gap: var(--space-20); }
 .iris-auth__eyebrow { font: var(--text-caption); font-weight: var(--font-weight-medium); --iris-ls: var(--letter-spacing-eyebrow); color: var(--color-text-on-inverse-muted); }
@@ -1789,8 +1789,8 @@
 .iris-pol__when { display: flex; gap: var(--space-16); }
 .iris-flpick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-12); }
 .iris-flpick__img { display: block; height: 120px; }
-.iris-preview__flpick-img { border-radius: var(--radius-lg); background: var(--color-bg-subtle) url('../assets/iris/iris-wreath.png') center / auto 100px no-repeat; }
-.iris-preview__flpick-img.is-stand { background-image: url('../assets/iris/iris-wreath-stand.png'); }
+.iris-preview__flpick-img { border-radius: var(--radius-lg); background: var(--color-bg-subtle) url('assets/iris/iris-wreath.png') center / auto 100px no-repeat; }
+.iris-preview__flpick-img.is-stand { background-image: url('assets/iris/iris-wreath-stand.png'); }
 /* v1.0.8x 설정 남은 차이 2(사용자 쪽 1600) · 시행 중 줄 · 달력 · 팀 수정 */
 .iris-set { margin-top: var(--space-16); }   /* v1.0.16m X04b 탭 줄(SubBar) → 첫 카드 40 = v3.9 6탭 공통(카드 y 152) */
 .iris-tabs.iris-set__subtabs { gap: var(--space-24); }
@@ -2135,7 +2135,7 @@
 .iris-sd__ribk { --iris-ls: inherit; }   /* 글자 = Text label-strong · secondary */
 .iris-sd__ribv { overflow-wrap: anywhere; }   /* 글자 = Text body · normal */
 .iris-sd__ribimg { height: 64px; }
-.iris-row__sd-ribimg { background: url('../assets/iris/iris-wreath-stand.png') center / contain no-repeat; }
+.iris-row__sd-ribimg { background: url('assets/iris/iris-wreath-stand.png') center / contain no-repeat; }
 /* v1.0.18c T01 개선: 부고장 테마 줄 = 라디오(줄 가운데) · 썸네일 72×96 · 이름 · 설명 · 아래 4 [크게 보기 ›] · 고른 줄 = 옅은 파랑 바탕 + 썸네일 테두리 파랑 1.5 · 오른쪽 ✓ 없음 */
 .iris-infobox.iris-sd__ribpv { height: auto; }
 .iris-sd__pvv { overflow-wrap: anywhere; }
@@ -2146,7 +2146,7 @@
 .iris-sd__ribbon { writing-mode: vertical-rl; min-height: 180px; padding: var(--space-8) var(--space-4); }
 .iris-row__sd-ribbon { background: var(--color-bg-surface); font: 600 14px/20px var(--font-family-serif); box-shadow: inset 0 0 0 1px var(--color-line-default); }
 .iris-sd__wreath { width: 160px; }
-.iris-row__sd-wreath { background: url('../assets/iris/iris-wreath-stand.png') center / contain no-repeat; }
+.iris-row__sd-wreath { background: url('assets/iris/iris-wreath-stand.png') center / contain no-repeat; }
 /* v1.0.9 PlaceSearchField — API로 찾는 칸 = 입력 + [검색](Outlined L · 칸과 같은 높이) · 자동 목록 없음 · 고른 뒤 이름 + 주소 읽기 전용 + [다시 검색] */
 .iris-place { display: flex; flex-direction: column; gap: var(--space-8); min-width: 0; }   /* v1.0.15 장례식장 칸 = v3.9 + [검색] */
 .iris-place__row1 { display: flex; align-items: stretch; gap: var(--space-8); min-width: 0; }

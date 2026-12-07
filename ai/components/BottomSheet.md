@@ -130,7 +130,7 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 
 ## 쓰인 화면
 
-[모바일 · 알림 시트](../../iris-screens/m-06-notifications.html)
+[모바일 · 알림 시트](../../prototype/screens/m-06-notifications.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

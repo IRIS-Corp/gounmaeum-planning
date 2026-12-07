@@ -27,8 +27,8 @@ Claude Code · Codex · Cursor 같은 AI 도구가 이 저장소에서 일할 �
 | `iris-ds/iris-components.css` | 부품 모양(토큰만 씀) | 사람 확인 뒤에만 |
 | `iris-ds/components/*.js` | 부품 62개(속성 → 클래스) | 사람 확인 뒤에만 |
 | `iris-ds/contracts/*.md` | 부품 계약(사람이 쓴 설명 · 12/2 기준) | 예 |
-| `prototype-dev/iris-console-v0.4.0.html` | 눌러 보는 시안 원본(모든 화면이 한 파일) | 예(고치면 화면 파일 다시 뽑기) |
-| `iris-screens/*.html` | 화면 79장(원본에서 뽑은 정적 HTML) | **아니요** — 원본을 고치고 다시 뽑아요 |
+| `prototype/iris-console-v0.4.0.html` | 눌러 보는 시안 원본(모든 화면이 한 파일) | 예(고치면 화면 파일 다시 뽑기) |
+| `prototype/screens/*.html` | 화면 79장(원본에서 뽑은 정적 HTML) | **아니요** — 원본을 고치고 다시 뽑아요 |
 | `ai/*` | AI용 파일(자동 생성) | **아니요** — `tools/ai-gen/`로 다시 만들어요 |
 | `docs/` | 기능 · 로그인 · 결정 · 핸드오프 문서 | 예 |
 
@@ -51,4 +51,4 @@ node tools/ai-gen/defs.js iris-ds/components ai/_data/component-defs.json
 python3 tools/ai-gen/gen_ai.py
 ```
 
-미리 보기: 저장소 맨 위에서 `python3 -m http.server` → `http://localhost:8000/iris-screens/index.html`(화면 목록) · `/prototype-dev/iris-console-v0.4.0.html`(눌러 보기) · `/prototype-dev/iris-ds-v1/iris-ds-sheet.html`(부품 시트).
+미리 보기: 저장소 맨 위에서 `python3 -m http.server` → `http://localhost:8000/prototype/screens/index.html`(화면 목록) · `/prototype/iris-console-v0.4.0.html`(눌러 보기) · `/iris-ds/iris-ds-sheet.html`(부품 시트).

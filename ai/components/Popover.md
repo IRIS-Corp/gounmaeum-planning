@@ -160,7 +160,7 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 
 ## 쓰인 화면
 
-[경조사 등록 1단계 · 장례식장 검색 결과](../../iris-screens/pc-03-reg1-place.html) · [주소 검색 창](../../iris-screens/pc-04-address.html)
+[경조사 등록 1단계 · 장례식장 검색 결과](../../prototype/screens/pc-03-reg1-place.html) · [주소 검색 창](../../prototype/screens/pc-04-address.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

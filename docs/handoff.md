@@ -6,7 +6,7 @@
 
 > **디자인 원본 위치 (2026-12-06)**: Claude Design 프로젝트를 Claude로 옮김 → https://claude.ai/artifact/1ArEaZvWfLir7HJinR1Zws (앞으로 고치는 곳). 옛 Claude Design 사본은 읽기 전용 · 12/14 종료. 전체 백업: `IRIS_ClaudeDesign_백업_2026-12-06.zip`(12/6 14:33, v1.0.18ah). 옮길 때 안내: 16MB 넘는 옛 오프라인 · 내보내기 페이지 7개(v3.9 오프라인 · v0.3.x)는 Claude에서 고쳐도 저장 안 됨, 외부 글꼴 · 우편번호 스크립트를 쓰는 옛 페이지 29개는 일부가 안 보일 수 있음 — IRIS 콘솔 v4.0은 둘 다 해당 없음. 채팅 · 댓글은 옛 사본에만 남음.
 
-원본: Claude Design 프로젝트 `prototype-dev/iris-console-v0.4.0.html` (기준 비교 화면 = v3.9). 판단 기준은 [DESIGN.md](../DESIGN.md), 부품은 [iris-ds/index.md](../iris-ds/index.md), 검수 결과는 [qa-check.md](qa-check.md).
+원본: Claude Design 프로젝트 `prototype/iris-console-v0.4.0.html` (기준 비교 화면 = v3.9). 판단 기준은 [DESIGN.md](../DESIGN.md), 부품은 [iris-ds/index.md](../iris-ds/index.md), 검수 결과는 [qa-check.md](qa-check.md).
 형식(강의 7강): 영역마다 ① 변경 요약과 원본 ② 영향받는 부품 · 화면 ③ 부품 속성(수치 출처) ④ 동작 · 접근성 · 예외 ⑤ 개발과 확인이 필요한 내용.
 확인 폭 1600×1000. 모바일은 390 폰 틀(일반 계정 중심) 포함.
 

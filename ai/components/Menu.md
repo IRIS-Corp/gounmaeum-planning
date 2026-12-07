@@ -148,7 +148,7 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 
 ## 쓰인 화면
 
-[설정 · 법인카드 ⋯ 메뉴](../../iris-screens/pc-07-card-menu.html)
+[설정 · 법인카드 ⋯ 메뉴](../../prototype/screens/pc-07-card-menu.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

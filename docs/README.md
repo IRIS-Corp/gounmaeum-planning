@@ -1,13 +1,13 @@
 # 개발자용 읽는 순서 (v0.4.0)
 
-IRIS 콘솔을 처음 받는 개발자가 이 순서로 읽으면 돼요. 기준 화면은 **[`iris-screens/`](../iris-screens/index.html)**(한 장씩) · **[`prototype-dev/iris-console-v0.4.0.html`](../prototype-dev/iris-console-v0.4.0.html)**(눌러 보기)예요.
+IRIS 콘솔을 처음 받는 개발자가 이 순서로 읽으면 돼요. 기준 화면은 **[`prototype/screens/`](../prototype/screens/index.html)**(한 장씩) · **[`prototype/iris-console-v0.4.0.html`](../prototype/iris-console-v0.4.0.html)**(눌러 보기)예요. 설치 없이 보기만 하려면 **[공유용 한 파일](../prototype/iris-console-v0.4.0-offline.html)**(더블클릭 · 인터넷 없이).
 
 | 순서 | 문서 | 무엇 |
 |---|---|---|
 | 1 | [`functional-spec.md`](functional-spec.md) | **기능 정의서 v0.4.0** — 역할 · 화면 · 흐름 · 상태 · 권한 · 문구 규칙 · 11장 정해지지 않은 것 |
-| 2 | [`../iris-screens/index.html`](../iris-screens/index.html) | 화면 79장(PC 69 · 모바일 10) |
+| 2 | [`../prototype/screens/index.html`](../prototype/screens/index.html) | 화면 79장(PC 69 · 모바일 10) |
 | 3 | [`login-flow.md`](login-flow.md) | 로그인 정책 v0.4.0(휴대폰 인증) |
-| 4 | [`../iris-console/CHANGELOG.md`](../iris-console/CHANGELOG.md) | 0.3.14 → 0.4.0에서 바뀐 것 |
+| 4 | [`CHANGELOG.md`](CHANGELOG.md) | 0.3.14 → 0.4.0에서 바뀐 것 |
 | 5 | [`handoff.md`](handoff.md) | 개발 핸드오프(디자인 시스템을 코드로 옮길 때) |
 | 6 | [`../iris-ds/README.md`](../iris-ds/README.md) · [`../DESIGN.md`](../DESIGN.md) | 토큰 · 부품 · 디자인 판단 기준 |
 | 7 | [`flow-changes-v3.7-v4.0.pptx`](flow-changes-v3.7-v4.0.pptx) | 흐름 전후 비교 22장 |

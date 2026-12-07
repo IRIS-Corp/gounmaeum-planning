@@ -94,7 +94,7 @@
 
 ## 쓰인 화면
 
-[임직원 경조사 · 완료 목록](../../iris-screens/pc-02-cases-done.html) · [활동 로그](../../iris-screens/pc-05-activity.html) · [임직원 등록 창](../../iris-screens/pc-06-employee-add.html) · [임직원 상세](../../iris-screens/pc-06-employee-detail.html) · [임직원 목록](../../iris-screens/pc-06-employees.html) · [거래처 상세](../../iris-screens/pc-06-partner-detail.html) · [거래처 정보 수정 창](../../iris-screens/pc-06-partner-edit.html) · [거래처 목록](../../iris-screens/pc-06-partners.html)
+[임직원 경조사 · 완료 목록](../../prototype/screens/pc-02-cases-done.html) · [활동 로그](../../prototype/screens/pc-05-activity.html) · [임직원 등록 창](../../prototype/screens/pc-06-employee-add.html) · [임직원 상세](../../prototype/screens/pc-06-employee-detail.html) · [임직원 목록](../../prototype/screens/pc-06-employees.html) · [거래처 상세](../../prototype/screens/pc-06-partner-detail.html) · [거래처 정보 수정 창](../../prototype/screens/pc-06-partner-edit.html) · [거래처 목록](../../prototype/screens/pc-06-partners.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

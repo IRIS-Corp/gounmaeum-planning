@@ -3,7 +3,7 @@ name: IRIS 콘솔
 version: 0.4.0
 design-system: IRIS 디자인 시스템 v1.0 (iris-ds)
 mode: light   # 다크 모드는 범위 밖
-source: Claude Design 프로젝트 'prototype-dev/iris-console-v0.4.0.html' (값의 유일한 출처 = iris-ds/iris-tokens.css)
+source: Claude Design 프로젝트 'prototype/iris-console-v0.4.0.html' (값의 유일한 출처 = iris-ds/iris-tokens.css)
 colors:
   # 기본 색 (Atomic) — 화면에서 직접 쓰지 않음
   iris-white: "#FFFFFF"

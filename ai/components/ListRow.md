@@ -181,7 +181,7 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 
 ## 쓰인 화면
 
-[모바일 · 홈(내 신청)](../../iris-screens/m-01-home.html) · [모바일 · 거래처 발송 목록](../../iris-screens/m-04-flowers.html) · [모바일 · 설정(보기만 · 도움)](../../iris-screens/m-05-settings.html) · [모바일 · 설정(대표 · PC 안내)](../../iris-screens/m-05-settings-admin.html) · [모바일 · 알림 시트](../../iris-screens/m-06-notifications.html) · [홈 · 대표](../../iris-screens/pc-01-home.html) · [홈 · 일반(내 신청)](../../iris-screens/pc-01-home-emp.html) · [승인 확인 창](../../iris-screens/pc-02-approve.html) · [임직원 경조사 · 상세(승인 대기)](../../iris-screens/pc-02-case-detail.html) · [임직원 경조사 · 처리 중 목록](../../iris-screens/pc-02-cases.html) · [서류 요청 창](../../iris-screens/pc-02-doc-request.html) · [반려 창](../../iris-screens/pc-02-reject.html) · [부고장 초안 수정 창](../../iris-screens/pc-03-obit-edit.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../iris-screens/pc-03-reg1-place.html) · [주소 검색 창](../../iris-screens/pc-04-address.html) · [캘린더 · 날짜 일정](../../iris-screens/pc-08-calendar.html) · [가이드 패널](../../iris-screens/pc-08-guide.html) · [로그아웃 확인 창](../../iris-screens/pc-08-logout.html) · [알림 패널](../../iris-screens/pc-08-notifications.html) · [프로필 창](../../iris-screens/pc-08-profile.html) · [전체 찾기 결과](../../iris-screens/pc-08-search.html) · [튜토리얼 1/3](../../iris-screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../iris-screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../iris-screens/pc-08-tutorial-3.html)
+[모바일 · 홈(내 신청)](../../prototype/screens/m-01-home.html) · [모바일 · 거래처 발송 목록](../../prototype/screens/m-04-flowers.html) · [모바일 · 설정(보기만 · 도움)](../../prototype/screens/m-05-settings.html) · [모바일 · 설정(대표 · PC 안내)](../../prototype/screens/m-05-settings-admin.html) · [모바일 · 알림 시트](../../prototype/screens/m-06-notifications.html) · [홈 · 대표](../../prototype/screens/pc-01-home.html) · [홈 · 일반(내 신청)](../../prototype/screens/pc-01-home-emp.html) · [승인 확인 창](../../prototype/screens/pc-02-approve.html) · [임직원 경조사 · 상세(승인 대기)](../../prototype/screens/pc-02-case-detail.html) · [임직원 경조사 · 처리 중 목록](../../prototype/screens/pc-02-cases.html) · [서류 요청 창](../../prototype/screens/pc-02-doc-request.html) · [반려 창](../../prototype/screens/pc-02-reject.html) · [부고장 초안 수정 창](../../prototype/screens/pc-03-obit-edit.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../prototype/screens/pc-03-reg1-place.html) · [주소 검색 창](../../prototype/screens/pc-04-address.html) · [캘린더 · 날짜 일정](../../prototype/screens/pc-08-calendar.html) · [가이드 패널](../../prototype/screens/pc-08-guide.html) · [로그아웃 확인 창](../../prototype/screens/pc-08-logout.html) · [알림 패널](../../prototype/screens/pc-08-notifications.html) · [프로필 창](../../prototype/screens/pc-08-profile.html) · [전체 찾기 결과](../../prototype/screens/pc-08-search.html) · [튜토리얼 1/3](../../prototype/screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../prototype/screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../prototype/screens/pc-08-tutorial-3.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 
@@ -255,9 +255,9 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 .iris-row__rps-row { border: none; background: transparent; box-shadow: inset 0 -1px 0 var(--color-line-default); font-family: inherit; color: var(--color-text-primary) }
 .iris-row__rps-row:focus-visible { outline: 2px solid var(--color-line-focus); outline-offset: 2px }
 .iris-row__rps-ic { background: center / contain no-repeat }
-.iris-row__rps-ic--1 { background-image: url('../assets/iris/iris-docs.png') }
-.iris-row__rps-ic--2 { background-image: url('../assets/iris/iris-doc-check.png') }
-.iris-row__rps-ic--3 { background-image: url('../assets/iris/iris-calendar.png') }
+.iris-row__rps-ic--1 { background-image: url('assets/iris/iris-docs.png') }
+.iris-row__rps-ic--2 { background-image: url('assets/iris/iris-doc-check.png') }
+.iris-row__rps-ic--3 { background-image: url('assets/iris/iris-calendar.png') }
 .iris-row__rps-ok { color: var(--color-status-success-text) }
 .iris-co__hist .iris-row { align-items: flex-start }
 .iris-co__hist .iris-row__title { --row-title-font: var(--text-nav) }
@@ -286,11 +286,11 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 .iris-row__sd-pv { border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--color-line-default) }
 .iris-row__sd-frame { border-radius: var(--radius-2xl); box-shadow: 0 0 0 1px var(--color-line-subtle) }
 .iris-row__sd-ribmap { border-radius: var(--radius-lg); background: var(--color-bg-subtle) }
-.iris-row__sd-ribimg { background: url('../assets/iris/iris-wreath-stand.png') center / contain no-repeat }
+.iris-row__sd-ribimg { background: url('assets/iris/iris-wreath-stand.png') center / contain no-repeat }
 .iris-row__sd-pvv { font: var(--text-body-strong); color: var(--color-text-primary) }
 .iris-row__sd-pvv.is-off { color: var(--color-text-disabled) }
 .iris-row__sd-ribbon { background: var(--color-bg-surface); font: 600 14px/20px var(--font-family-serif); box-shadow: inset 0 0 0 1px var(--color-line-default) }
-.iris-row__sd-wreath { background: url('../assets/iris/iris-wreath-stand.png') center / contain no-repeat }
+.iris-row__sd-wreath { background: url('assets/iris/iris-wreath-stand.png') center / contain no-repeat }
 .iris-place__row .iris-row__main { --row-main-gap: var(--space-4) }
 .iris-place__row .iris-row__title { --row-title-font: var(--text-body-strong) }
 .iris-row--ntf { border-radius: var(--radius-2xl); background: var(--color-bg-surface); box-shadow: inset 0 0 0 1px var(--color-line-subtle), var(--shadow-floating) }

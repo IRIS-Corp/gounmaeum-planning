@@ -100,7 +100,7 @@
 
 ## 쓰인 화면
 
-[서류 요청 창](../../iris-screens/pc-02-doc-request.html)
+[서류 요청 창](../../prototype/screens/pc-02-doc-request.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

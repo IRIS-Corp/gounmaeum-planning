@@ -171,7 +171,7 @@
 
 ## 쓰인 화면
 
-[설정 · 발송 설정](../../iris-screens/pc-07-send.html)
+[설정 · 발송 설정](../../prototype/screens/pc-07-send.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

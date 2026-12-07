@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html><head><style>
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>x-dc{display:none!important}</style>
+<style>html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" data-dc-tpl="1"><link rel="stylesheet" href="../../obit/fig-tokens.css" data-dc-tpl="2"><link rel="stylesheet" href="../../iris-ds/iris-tokens.css" data-dc-tpl="3"><link rel="stylesheet" href="../../iris-ds/iris-components.css" data-dc-tpl="4"><style data-dc-tpl="71">html, body { margin: 0; height: 100%; } body { background: var(--color-bg-page); word-break: keep-all; } a { color: var(--color-text-accent); text-decoration: none; } a:hover { text-decoration: underline; }</style><title>IRIS v4.0 · 첫 로그인 · 본인 확인(인증번호)</title><meta name="iris-screen" content="첫 로그인 · 본인 확인(인증번호) · PC 1600"></head>
+<body><svg id="iris-sprite" width="0" height="0" style="position:absolute" aria-hidden="true">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</svg>
+<div id="dc-root"><div class="sc-host" data-sc-name="v_login"><div data-dc-tpl="5762" class="iris iris-authpage" data-screen-label="로그인">
+  <header data-dc-tpl="5763" class="iris-authpage__top"><span data-dc-tpl="5764" class="iris-authpage__logo" aria-hidden="true">고</span><span data-dc-tpl="5765" class="iris-authpage__brand">고운마음</span></header>
+  <div data-dc-tpl="5766" class="iris-auth iris-auth--v39">
+  <div data-dc-tpl="5767" class="iris-auth__pane">
+    <div data-dc-tpl="5768" class="iris-auth__form">
+      <div data-dc-tpl="5769" class="iris-auth__headtxt">
+        <div data-dc-tpl="5770" class="iris-auth__back"><div class="sc-host-x" data-dc-tpl="5772" style="display: contents;"><button class="iris-btn iris-btn--text iris-auth__backbtn" type="button"><svg data-dc-tpl="5773" viewBox="0 0 24 24"><g><path d="M16.1363 3.36297C16.4878 3.71444 16.4878 4.28429 16.1363 4.63576L8.77271 11.9994L16.1363 19.363C16.4878 19.7144 16.4878 20.2843 16.1363 20.6358C15.7848 20.9872 15.215 20.9872 14.8635 20.6358L6.86352 12.6358C6.51205 12.2843 6.51205 11.7144 6.86352 11.363L14.8635 3.36297C15.215 3.0115 15.7848 3.0115 16.1363 3.36297Z" fill="currentColor"></path></g></svg>로그인으로</button></div></div>
+        <div data-dc-tpl="5775" class="iris-auth__steps"><div class="sc-host-x" data-dc-tpl="5777" style="display: contents;"><ol class="iris-stepper iris-stepper--narrow"><div class="sc-host-x" data-dc-tpl="5782" style="display: contents;"><li aria-current="step" class="iris-step"><span data-dc-tpl="5783" class="iris-step__no"><span class="sc-interp">1</span></span><span class="sc-interp">본인 확인</span></li></div><svg data-dc-tpl="5780" class="iris-step__sep" viewBox="0 0 24 24"><g><path d="M7.86337 3.36272C7.51189 3.7142 7.51189 4.28405 7.86337 4.63552L15.227 11.9991L7.86337 19.3627C7.51189 19.7142 7.51189 20.284 7.86337 20.6355C8.21484 20.987 8.78469 20.987 9.13616 20.6355L17.1362 12.6355C17.4876 12.284 17.4876 11.7142 17.1362 11.3627L9.13616 3.36272C8.78469 3.01125 8.21484 3.01125 7.86337 3.36272Z" fill="currentColor"></path></g></svg><div class="sc-host-x" data-dc-tpl="5782" style="display: contents;"><li class="iris-step"><span data-dc-tpl="5783" class="iris-step__no"><span class="sc-interp">2</span></span><span class="sc-interp">약관 동의</span></li></div><svg data-dc-tpl="5780" class="iris-step__sep" viewBox="0 0 24 24"><g><path d="M7.86337 3.36272C7.51189 3.7142 7.51189 4.28405 7.86337 4.63552L15.227 11.9991L7.86337 19.3627C7.51189 19.7142 7.51189 20.284 7.86337 20.6355C8.21484 20.987 8.78469 20.987 9.13616 20.6355L17.1362 12.6355C17.4876 12.284 17.4876 11.7142 17.1362 11.3627L9.13616 3.36272C8.78469 3.01125 8.21484 3.01125 7.86337 3.36272Z" fill="currentColor"></path></g></svg><div class="sc-host-x" data-dc-tpl="5782" style="display: contents;"><li class="iris-step"><span data-dc-tpl="5783" class="iris-step__no"><span class="sc-interp">3</span></span><span class="sc-interp">비밀번호</span></li></div></ol></div></div>
+        <p data-dc-tpl="5788" class="iris-auth__title"><span class="sc-interp">처음 로그인</span></p><p data-dc-tpl="5789" class="iris-auth__sub"><span class="sc-interp">회사에 등록된 휴대폰 번호로 본인을 확인해요</span></p>
+      </div>
+      
+
+      
+      <div data-dc-tpl="5838" class="iris-auth__fields">
+        <label data-dc-tpl="5839" class="iris-field"><span data-dc-tpl="5840" class="iris-field__label">휴대폰 번호</span><span data-dc-tpl="5841" class="iris-field-row"><div class="sc-host-x" data-dc-tpl="5842" style="display: contents;"><input placeholder="010-0000-0000" type="tel" inputmode="tel" aria-invalid="false" class="iris-input" value="010-3391-2204"></div><div class="sc-host-x" data-dc-tpl="5843" style="display: contents;"><button class="iris-btn iris-btn--l iris-btn--primary iris-auth__send iris-place__btn iris-btn--off-outlined" type="button"><span data-dc-tpl="5844" class="iris-place__lbl"><span class="sc-interp">인증번호 받기</span></span></button></div></span></label>
+        
+        
+        
+      </div>
+      <div class="sc-host-x" data-dc-tpl="5864" style="display: contents;"><button disabled="" class="iris-btn iris-btn--l iris-btn--primary iris-btn--block" type="button" aria-disabled="true">다음</button></div>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+    </div>
+  </div>
+  <aside data-dc-tpl="5937" class="iris-auth__art iris-auth__art--flower" aria-hidden="true">
+    <div data-dc-tpl="5938" class="iris-auth__shade"></div>
+    <div data-dc-tpl="5939" class="iris-auth__copy"><span data-dc-tpl="5940" class="iris-auth__eyebrow">고운마음 · 기업 경조사 운영 콘솔</span><p data-dc-tpl="5941" class="iris-auth__head">경조사 소식이 닿으면<br data-dc-tpl="5942">마음을 전하는 일까지 함께해요</p></div>
+  </aside>
+  </div></div></div></div>
+
+
+
+</body></html>

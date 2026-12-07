@@ -134,7 +134,7 @@
 
 ## 쓰인 화면
 
-[경조사 신청(일반) 1단계](../../iris-screens/pc-03-apply1.html) · [부고장 초안 수정 창](../../iris-screens/pc-03-obit-edit.html) · [경조사 등록 · 확인 창](../../iris-screens/pc-03-reg-confirm.html) · [경조사 등록 1단계 · 빈 칸](../../iris-screens/pc-03-reg1.html) · [경조사 등록 1단계 · 다 채움(부고)](../../iris-screens/pc-03-reg1-filled.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../iris-screens/pc-03-reg1-place.html) · [경조사 등록 1단계 · 결혼](../../iris-screens/pc-03-reg1-wedding.html) · [경조사 등록 2단계 · 보낼 것 · 결제](../../iris-screens/pc-03-reg2.html) · [주소 검색 창](../../iris-screens/pc-04-address.html) · [화환 보내기 1단계 · 근조](../../iris-screens/pc-04-send1.html) · [화환 보내기 1단계 · 축하(배송 주소)](../../iris-screens/pc-04-send1-wedding.html)
+[경조사 신청(일반) 1단계](../../prototype/screens/pc-03-apply1.html) · [부고장 초안 수정 창](../../prototype/screens/pc-03-obit-edit.html) · [경조사 등록 · 확인 창](../../prototype/screens/pc-03-reg-confirm.html) · [경조사 등록 1단계 · 빈 칸](../../prototype/screens/pc-03-reg1.html) · [경조사 등록 1단계 · 다 채움(부고)](../../prototype/screens/pc-03-reg1-filled.html) · [경조사 등록 1단계 · 장례식장 검색 결과](../../prototype/screens/pc-03-reg1-place.html) · [경조사 등록 1단계 · 결혼](../../prototype/screens/pc-03-reg1-wedding.html) · [경조사 등록 2단계 · 보낼 것 · 결제](../../prototype/screens/pc-03-reg2.html) · [주소 검색 창](../../prototype/screens/pc-04-address.html) · [화환 보내기 1단계 · 근조](../../prototype/screens/pc-04-send1.html) · [화환 보내기 1단계 · 축하(배송 주소)](../../prototype/screens/pc-04-send1-wedding.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

@@ -4,13 +4,13 @@
 name: ds-check
 on:
   pull_request:
-    paths: ["**/*.html", "**/*.css", "iris-ds/**", "iris-screens/**", "prototype-dev/**", "DESIGN.md"]
+    paths: ["**/*.html", "**/*.css", "iris-ds/**", "prototype/screens/**", "prototype/**", "DESIGN.md"]
   workflow_dispatch:
     inputs:
       target:
         description: "검사할 화면 파일 경로"
         required: true
-        default: "prototype-dev/iris-console-v0.4.0.html"
+        default: "prototype/iris-console-v0.4.0.html"
 jobs:
   ds-check:
     runs-on: ubuntu-latest
@@ -30,6 +30,6 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IRIS_AGENT_MAX_TURNS: "40"
-        run: python tools/ds-check-agent/run_skill.py ds-check "${{ github.event.inputs.target || 'prototype-dev/iris-console-v0.4.0.html' }}"
+        run: python tools/ds-check-agent/run_skill.py ds-check "${{ github.event.inputs.target || 'prototype/iris-console-v0.4.0.html' }}"
       - uses: actions/upload-artifact@v4
         with: { name: ds-check-report, path: reports/ }

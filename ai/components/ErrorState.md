@@ -61,7 +61,7 @@
 
 ## 쓰인 화면
 
-[오류 · 권한 없음(403)](../../iris-screens/pc-00-err-403.html) · [오류 · 404](../../iris-screens/pc-00-err-404.html) · [오류 · 500](../../iris-screens/pc-00-err-500.html) · [오류 · 점검 중](../../iris-screens/pc-00-err-maint.html) · [오류 · 네트워크 끊김](../../iris-screens/pc-00-err-network.html) · [오류 · 로그인 만료](../../iris-screens/pc-00-err-session.html)
+[오류 · 권한 없음(403)](../../prototype/screens/pc-00-err-403.html) · [오류 · 404](../../prototype/screens/pc-00-err-404.html) · [오류 · 500](../../prototype/screens/pc-00-err-500.html) · [오류 · 점검 중](../../prototype/screens/pc-00-err-maint.html) · [오류 · 네트워크 끊김](../../prototype/screens/pc-00-err-network.html) · [오류 · 로그인 만료](../../prototype/screens/pc-00-err-session.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

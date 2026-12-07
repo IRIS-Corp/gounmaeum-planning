@@ -93,7 +93,7 @@
 
 ## 쓰인 화면
 
-[모바일 · 홈(내 신청)](../../iris-screens/m-01-home.html) · [모바일 · 설정(보기만 · 도움)](../../iris-screens/m-05-settings.html) · [모바일 · 설정(대표 · PC 안내)](../../iris-screens/m-05-settings-admin.html) · [모바일 · 알림 시트](../../iris-screens/m-06-notifications.html) · [캘린더 · 날짜 일정](../../iris-screens/pc-08-calendar.html) · [가이드 패널](../../iris-screens/pc-08-guide.html) · [튜토리얼 1/3](../../iris-screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../iris-screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../iris-screens/pc-08-tutorial-3.html)
+[모바일 · 홈(내 신청)](../../prototype/screens/m-01-home.html) · [모바일 · 설정(보기만 · 도움)](../../prototype/screens/m-05-settings.html) · [모바일 · 설정(대표 · PC 안내)](../../prototype/screens/m-05-settings-admin.html) · [모바일 · 알림 시트](../../prototype/screens/m-06-notifications.html) · [캘린더 · 날짜 일정](../../prototype/screens/pc-08-calendar.html) · [가이드 패널](../../prototype/screens/pc-08-guide.html) · [튜토리얼 1/3](../../prototype/screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../prototype/screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../prototype/screens/pc-08-tutorial-3.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

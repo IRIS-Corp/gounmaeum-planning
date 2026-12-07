@@ -113,7 +113,7 @@
 
 ## 쓰인 화면
 
-[거래처 정보 수정 창](../../iris-screens/pc-06-partner-edit.html) · [설정 · 복지 정책 수정 중](../../iris-screens/pc-07-policy-edit.html) · [설정 · 발송 설정](../../iris-screens/pc-07-send.html) · [캘린더 · 날짜 일정](../../iris-screens/pc-08-calendar.html) · [가이드 패널](../../iris-screens/pc-08-guide.html) · [튜토리얼 1/3](../../iris-screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../iris-screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../iris-screens/pc-08-tutorial-3.html)
+[거래처 정보 수정 창](../../prototype/screens/pc-06-partner-edit.html) · [설정 · 복지 정책 수정 중](../../prototype/screens/pc-07-policy-edit.html) · [설정 · 발송 설정](../../prototype/screens/pc-07-send.html) · [캘린더 · 날짜 일정](../../prototype/screens/pc-08-calendar.html) · [가이드 패널](../../prototype/screens/pc-08-guide.html) · [튜토리얼 1/3](../../prototype/screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../prototype/screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../prototype/screens/pc-08-tutorial-3.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

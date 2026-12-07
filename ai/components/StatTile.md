@@ -122,7 +122,7 @@
 
 ## 쓰인 화면
 
-[모바일 · 홈(내 신청)](../../iris-screens/m-01-home.html) · [모바일 · 홈(대표 · 신청 없음)](../../iris-screens/m-01-home-admin.html) · [홈 · 대표](../../iris-screens/pc-01-home.html) · [홈 · 일반(내 신청)](../../iris-screens/pc-01-home-emp.html) · [홈 · 일반 · 빈 화면](../../iris-screens/pc-01-home-emp-empty.html) · [홈 · 대표 · 빈 화면](../../iris-screens/pc-01-home-empty.html) · [설정 · 법인카드](../../iris-screens/pc-07-card.html) · [설정 · 법인카드 ⋯ 메뉴](../../iris-screens/pc-07-card-menu.html) · [알림 패널](../../iris-screens/pc-08-notifications.html)
+[모바일 · 홈(내 신청)](../../prototype/screens/m-01-home.html) · [모바일 · 홈(대표 · 신청 없음)](../../prototype/screens/m-01-home-admin.html) · [홈 · 대표](../../prototype/screens/pc-01-home.html) · [홈 · 일반(내 신청)](../../prototype/screens/pc-01-home-emp.html) · [홈 · 일반 · 빈 화면](../../prototype/screens/pc-01-home-emp-empty.html) · [홈 · 대표 · 빈 화면](../../prototype/screens/pc-01-home-empty.html) · [설정 · 법인카드](../../prototype/screens/pc-07-card.html) · [설정 · 법인카드 ⋯ 메뉴](../../prototype/screens/pc-07-card-menu.html) · [알림 패널](../../prototype/screens/pc-08-notifications.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

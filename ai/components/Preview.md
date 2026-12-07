@@ -87,7 +87,7 @@ ListRow (9개)
 
 ## 쓰인 화면
 
-[모바일 · 거래처 화환 상세](../../iris-screens/m-04-flower-detail.html) · [주소 검색 창](../../iris-screens/pc-04-address.html) · [거래처 화환 발송 · 처리 중 + 상세](../../iris-screens/pc-04-flowers.html) · [화환 보내기 1단계 · 근조](../../iris-screens/pc-04-send1.html) · [화환 보내기 1단계 · 축하(배송 주소)](../../iris-screens/pc-04-send1-wedding.html)
+[모바일 · 거래처 화환 상세](../../prototype/screens/m-04-flower-detail.html) · [주소 검색 창](../../prototype/screens/pc-04-address.html) · [거래처 화환 발송 · 처리 중 + 상세](../../prototype/screens/pc-04-flowers.html) · [화환 보내기 1단계 · 근조](../../prototype/screens/pc-04-send1.html) · [화환 보내기 1단계 · 축하(배송 주소)](../../prototype/screens/pc-04-send1-wedding.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 
@@ -107,8 +107,8 @@ ListRow (9개)
 .iris-preview--sms-preview { border-radius: var(--radius-xl); background: var(--color-bg-subtle) }
 .iris-preview--sms-bubble { border-radius: var(--radius-2xl) var(--radius-2xl) var(--radius-2xl) var(--space-4); background: var(--color-bg-surface); box-shadow: inset 0 0 0 1px var(--color-line-divider); font: var(--text-label) }
 .iris-preview--fl-photo { font: var(--text-label); color: var(--color-text-secondary) }
-.iris-preview__flpick-img { border-radius: var(--radius-lg); background: var(--color-bg-subtle) url('../assets/iris/iris-wreath.png') center / auto 100px no-repeat }
-.iris-preview__flpick-img.is-stand { background-image: url('../assets/iris/iris-wreath-stand.png') }
+.iris-preview__flpick-img { border-radius: var(--radius-lg); background: var(--color-bg-subtle) url('assets/iris/iris-wreath.png') center / auto 100px no-repeat }
+.iris-preview__flpick-img.is-stand { background-image: url('assets/iris/iris-wreath-stand.png') }
 .iris-preview--thumb.iris-preview--thumb-msg { color: var(--color-text-secondary) }
 .iris-preview--cm-img { border-radius: var(--radius-lg); background: var(--color-bg-subtle) }
 .iris-preview--pvdoc { border-radius: var(--radius-sm); background: var(--color-bg-surface); box-shadow: inset 0 0 0 1px var(--color-line-default), var(--shadow-floating) }

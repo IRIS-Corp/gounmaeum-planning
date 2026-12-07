@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """덮어쓰기 검사 (IRIS 디자인 시스템 '덧씌우기 금지')
 사용: 저장소 맨 위에서  python3 tools/check-overrides.py  [CSS 경로] [화면 HTML 경로]
-기본: iris-ds/iris-components.css · 'prototype-dev/iris-console-v0.4.0.html'
+기본: iris-ds/iris-components.css · 'prototype/iris-console-v0.4.0.html'
 검사 4가지(모두 0이어야 PASS):
  1) 바깥 클래스(화면 구역 · 다른 부품)가 부품 클래스의 모양 속성(색 · 글자 · 여백 · 크기 · 모서리 · 선 · 그림자)을 직접 바꾸는 규칙
     → 바깥은 부품 변형 클래스를 붙이거나, 부품이 읽는 변형 토큰(--btn-h 등) 값만 정해야 함
@@ -13,7 +13,7 @@
 """
 import re, sys, collections
 css_path = sys.argv[1] if len(sys.argv) > 1 else 'iris-ds/iris-components.css'
-html_path = sys.argv[2] if len(sys.argv) > 2 else 'prototype-dev/iris-console-v0.4.0.html'
+html_path = sys.argv[2] if len(sys.argv) > 2 else 'prototype/iris-console-v0.4.0.html'
 BASES = ("avatar badge bell bottombar btn cal-dot cal-dots cal-grid calpanel check chip chips count day dim dot drop empty faq file "
          "icon-btn icontile input input-wrap kv kvs list m-tabbar m-topbar menu modal nav-item nav-section nav-sep notice outbox pager panel "
          "place popover profile progress psteps radio rail rcard rlist row rrow search seg select sheet snb stat step stepper subbar summary "

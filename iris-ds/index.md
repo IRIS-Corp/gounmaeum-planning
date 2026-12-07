@@ -32,9 +32,9 @@
 - [docs/handoff.md](../docs/handoff.md) — 개발 핸드오프
 - [docs/figma.md](../docs/figma.md) — 나중에 피그마로 옮길 때 대응표
 
-## Skill (.claude/skills/ — 원본은 claude-skills/)
-- [ds-check](../claude-skills/skills/ds-check/SKILL.md) — 화면이 디자인 시스템을 지켰는지 검사(코드 안 고침)
-- [edge-cases](../claude-skills/skills/edge-cases/SKILL.md) — 화면의 예외 상태 뽑기
-- [page-draft](../claude-skills/skills/page-draft/SKILL.md) — 요구사항 틀로 새 화면 초안(계획 먼저)
-- [handoff](../claude-skills/skills/handoff/SKILL.md) — 부품 · 화면 핸드오프 문서 초안
+## Skill (.claude/skills/ — 원본은 .claude/)
+- [ds-check](../.claude/skills/ds-check/SKILL.md) — 화면이 디자인 시스템을 지켰는지 검사(코드 안 고침)
+- [edge-cases](../.claude/skills/edge-cases/SKILL.md) — 화면의 예외 상태 뽑기
+- [page-draft](../.claude/skills/page-draft/SKILL.md) — 요구사항 틀로 새 화면 초안(계획 먼저)
+- [handoff](../.claude/skills/handoff/SKILL.md) — 부품 · 화면 핸드오프 문서 초안
 - 자동 실행(API 크레딧): `tools/ds-check-agent/README.md`

@@ -1,6 +1,6 @@
 # 고운마음 · 로그인 (v0.4.0 · 2026-12-07)
 
-> 기준: docs/functional-spec.md 5-1 · 5-18 · 5-20 · 콘솔 `prototype-dev/iris-console-v0.4.0.html`. 내용이 다르면 정의서를 따라요.
+> 기준: docs/functional-spec.md 5-1 · 5-18 · 5-20 · 콘솔 `prototype/iris-console-v0.4.0.html`. 내용이 다르면 정의서를 따라요.
 
 ## 1. 한눈에
 

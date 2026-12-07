@@ -5,7 +5,7 @@
   python3 tools/ai-gen/gen_ai.py
 
 읽는 것(원본): iris-ds/components/*.js · iris-ds/contracts/*.md · iris-ds/iris-components.css ·
-             iris-ds/iris-tokens.css · iris-ds/iris-tokens.json · iris-screens/list.json · iris-screens/changed.json ·
+             iris-ds/iris-tokens.css · iris-ds/iris-tokens.json · prototype/screens/list.json · prototype/screens/changed.json ·
              ai/_data/rendered-html.json(부품 시트에서 뽑은 그려진 HTML) · ai/_data/screen-usage.json(화면별 부품 수)
 만드는 것: ai/design-system.json · ai/tokens.md · ai/tokens.json · ai/components/*.md · ai/components/index.md ·
           ai/screens.md · ai/screens.json · ai/llms-full.txt
@@ -151,14 +151,14 @@ def main():
     defs = json.loads(rd('ai/_data/component-defs.json'))
     snips = json.loads(rd('ai/_data/rendered-html.json'))
     usage = json.loads(rd('ai/_data/screen-usage.json'))
-    screens = json.loads(rd('iris-screens/list.json'))
-    changed = json.loads(rd('iris-screens/changed.json'))
+    screens = json.loads(rd('prototype/screens/list.json'))
+    changed = json.loads(rd('prototype/screens/changed.json'))
     toks, tokvals, cols = parse_tokens()
     rules = parse_css_rules(rd(f'{DS}/iris-components.css'))
     combined = {os.path.basename(p): rd(p) for p in glob.glob(f'{DS}/contracts/_*.md')}
     names = sorted(k for k in defs if not k.endswith('__header'))
     global SCREEN_HTML
-    SCREEN_HTML = {os.path.basename(f)[:-5]: open(f, encoding='utf8').read() for f in glob.glob('iris-screens/*.html') if not f.endswith('index.html')}
+    SCREEN_HTML = {os.path.basename(f)[:-5]: open(f, encoding='utf8').read() for f in glob.glob('prototype/screens/*.html') if not f.endswith('index.html')}
     title_of = {s['id']: s['title'] for s in screens}
 
     comps = []
@@ -321,7 +321,7 @@ def main():
             L.append('## 쓰인 화면\n\n거의 모든 화면(버튼 · 줄 · 메뉴 안 아이콘). 화면 파일에서는 `<use>`를 펼친 `<svg>`로 들어가 있어서 따로 세지 않았어요.\n')
         if c['screens']:
             L.append('## 쓰인 화면\n')
-            L.append(' · '.join(f"[{title_of.get(s, s)}](../../iris-screens/{s}.html)" for s in c['screens']) + '\n')
+            L.append(' · '.join(f"[{title_of.get(s, s)}](../../prototype/screens/{s}.html)" for s in c['screens']) + '\n')
         if c['_css']:
             css = c['_css']
             if len(css) > 14000:
@@ -358,9 +358,9 @@ def main():
     wr('ai/tokens.json', json.dumps([{k: v for k, v in t.items()} for t in toks], ensure_ascii=False, indent=1))
 
     # ---------- 화면 ----------
-    SC, SJ = [f'# 화면 {len(screens)}장 (iris-screens/)\n',
-              '한 장 = 정적 HTML 한 파일(자바스크립트 없음, 부품 CSS를 그대로 씀). 그림은 `iris-screens/img/`. PC = 1600×1000, 모바일 = 390 폰 틀.',
-              '눌러 보는 원본은 `prototype-dev/iris-console-v0.4.0.html`(시연 설정에서 역할 · 기기 바꾸기).\n'], []
+    SC, SJ = [f'# 화면 {len(screens)}장 (prototype/screens/)\n',
+              '한 장 = 정적 HTML 한 파일(자바스크립트 없음, 부품 CSS를 그대로 씀). 그림은 `prototype/screens/img/`. PC = 1600×1000, 모바일 = 390 폰 틀.',
+              '눌러 보는 원본은 `prototype/iris-console-v0.4.0.html`(시연 설정에서 역할 · 기기 바꾸기).\n'], []
     grp = None
     for s in screens:
         if s['group'] != grp:
@@ -368,9 +368,9 @@ def main():
         u = usage.get(s['id'], {})
         comp_list = ', '.join(f'{k}×{v}' for k, v in sorted(u.items(), key=lambda kv: -kv[1]))
         ch = changed.get(s['id'])
-        SC.append(f"- **{s['title']}** — [`{s['id']}.html`](../iris-screens/{s['id']}.html) · [그림](../iris-screens/img/{s['id']}.jpg)" + (' · 모바일 390' if s.get('mobile') else '') + f"\n  - 부품: {comp_list}" + (f"\n  - 12/7 손봄: {' / '.join(ch)}" if ch else ''))
+        SC.append(f"- **{s['title']}** — [`{s['id']}.html`](../prototype/screens/{s['id']}.html) · [그림](../prototype/screens/img/{s['id']}.jpg)" + (' · 모바일 390' if s.get('mobile') else '') + f"\n  - 부품: {comp_list}" + (f"\n  - 12/7 손봄: {' / '.join(ch)}" if ch else ''))
         SJ.append({'id': s['id'], 'title': s['title'], 'group': s['group'], 'device': 'mobile-390' if s.get('mobile') else 'pc-1600',
-                   'file': f"iris-screens/{s['id']}.html", 'image': f"iris-screens/img/{s['id']}.jpg", 'components': u, 'lastTouched': ch})
+                   'file': f"prototype/screens/{s['id']}.html", 'image': f"prototype/screens/img/{s['id']}.jpg", 'components': u, 'lastTouched': ch})
     wr('ai/screens.md', '\n'.join(SC) + '\n')
     wr('ai/screens.json', json.dumps(SJ, ensure_ascii=False, indent=1))
 
@@ -383,7 +383,7 @@ def main():
         'readFirst': ['AGENTS.md', 'ai/rules.md', 'DESIGN.md', 'docs/functional-spec.md'],
         'files': {'tokensCss': f'{DS}/iris-tokens.css', 'tokensNewNames': f'{DS}/iris-tokens.semantic.css', 'tokensFigma': f'{DS}/iris-tokens.json',
                   'componentsCss': f'{DS}/iris-components.css', 'componentsJs': f'{DS}/components/', 'contracts': f'{DS}/contracts/',
-                  'sheet': 'prototype-dev/iris-ds-v1/iris-ds-sheet.html', 'console': 'prototype-dev/iris-console-v0.4.0.html', 'screens': 'iris-screens/'},
+                  'sheet': 'iris-ds/iris-ds-sheet.html', 'console': 'prototype/iris-console-v0.4.0.html', 'screens': 'prototype/screens/'},
         'checks': ['node tools/check-tokens.js', 'python3 tools/check-overrides.py'],
         'tokenCollections': cols,
         'tokens': [{'name': t['name'], 'value': t['value'], 'resolved': t['resolved'], 'use': t['comment'], 'group': t['group'], 'figma': t.get('figma')} for t in toks],

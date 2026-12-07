@@ -119,7 +119,7 @@
 
 ## 쓰인 화면
 
-[서류 요청 창](../../iris-screens/pc-02-doc-request.html) · [반려 창](../../iris-screens/pc-02-reject.html) · [부고장 초안 수정 창](../../iris-screens/pc-03-obit-edit.html)
+[서류 요청 창](../../prototype/screens/pc-02-doc-request.html) · [반려 창](../../prototype/screens/pc-02-reject.html) · [부고장 초안 수정 창](../../prototype/screens/pc-03-obit-edit.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

@@ -126,7 +126,7 @@ Prop은 소스(`IRIS.define`의 `enums` · `bools` · 렌더 함수가 읽는 �
 
 ## 쓰인 화면
 
-[모바일 · 거래처 화환 상세](../../iris-screens/m-04-flower-detail.html) · [승인 확인 창](../../iris-screens/pc-02-approve.html) · [임직원 경조사 · 상세(승인 대기)](../../iris-screens/pc-02-case-detail.html) · [임직원 경조사 · 처리 중 목록](../../iris-screens/pc-02-cases.html) · [서류 요청 창](../../iris-screens/pc-02-doc-request.html) · [반려 창](../../iris-screens/pc-02-reject.html) · [거래처 화환 발송 · 처리 중 + 상세](../../iris-screens/pc-04-flowers.html) · [가이드 패널](../../iris-screens/pc-08-guide.html) · [로그아웃 확인 창](../../iris-screens/pc-08-logout.html) · [프로필 창](../../iris-screens/pc-08-profile.html) · [전체 찾기 결과](../../iris-screens/pc-08-search.html) · [튜토리얼 1/3](../../iris-screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../iris-screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../iris-screens/pc-08-tutorial-3.html)
+[모바일 · 거래처 화환 상세](../../prototype/screens/m-04-flower-detail.html) · [승인 확인 창](../../prototype/screens/pc-02-approve.html) · [임직원 경조사 · 상세(승인 대기)](../../prototype/screens/pc-02-case-detail.html) · [임직원 경조사 · 처리 중 목록](../../prototype/screens/pc-02-cases.html) · [서류 요청 창](../../prototype/screens/pc-02-doc-request.html) · [반려 창](../../prototype/screens/pc-02-reject.html) · [거래처 화환 발송 · 처리 중 + 상세](../../prototype/screens/pc-04-flowers.html) · [가이드 패널](../../prototype/screens/pc-08-guide.html) · [로그아웃 확인 창](../../prototype/screens/pc-08-logout.html) · [프로필 창](../../prototype/screens/pc-08-profile.html) · [전체 찾기 결과](../../prototype/screens/pc-08-search.html) · [튜토리얼 1/3](../../prototype/screens/pc-08-tutorial-1.html) · [튜토리얼 2/3](../../prototype/screens/pc-08-tutorial-2.html) · [튜토리얼 3/3](../../prototype/screens/pc-08-tutorial-3.html)
 
 ## CSS (iris-components.css에서 이 부품 규칙만 · 고치지 말고 읽기만)
 

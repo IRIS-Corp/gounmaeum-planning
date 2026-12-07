@@ -26,7 +26,7 @@
 
 ## 기록
 
-- [iris-console/CHANGELOG.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/iris-console/CHANGELOG.md): 버전별 변경
+- [docs/CHANGELOG.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/docs/CHANGELOG.md): 버전별 변경
 - [docs/decisions.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/docs/decisions.md): 정책 결정 기록
 
 ## Optional
