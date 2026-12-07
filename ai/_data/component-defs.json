@@ -1,0 +1,2328 @@
+{
+ "AppShell": [
+  {
+   "path": "AppShell",
+   "tag": "div",
+   "base": "iris-console",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "AppShell.App",
+   "tag": "div",
+   "base": "iris-app",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "AppShell.Main",
+   "tag": "main",
+   "base": "iris-main",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "AppShell.Frame",
+   "tag": "div",
+   "base": "iris-m-frame",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "AppShell.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "console--m": "iris-console--m",
+     "console__body": "iris-console__body",
+     "console__col": "iris-console__col",
+     "console__scroll": "iris-console__scroll",
+     "main--plain": "iris-main--plain"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "AppShell__header": "/*! IRIS 부품 · AppShell (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 콘솔 바탕 틀(페이지 바탕 · 본문 칸 · 모바일 폰 틀)\n * 모양: .iris-app · .iris-console(--m) · .iris-main(--plain) · .iris-m-frame(폰 틀 390×844 · 모서리 · 그늘) + IRIS 토큰만.\n * v1.0.19o CMP4: 화면이 쓰던 클래스를 그대로 이 부품의 클래스로(모양 그대로 · 문서 4-37)\n */",
+ "AuthLayout": [
+  {
+   "path": "AuthLayout",
+   "tag": "div",
+   "base": "iris-auth",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "AuthLayout.Page",
+   "tag": "div",
+   "base": "iris-authpage",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "AuthLayout.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "auth--v39": "iris-auth--v39",
+     "auth__acts": "iris-auth__acts",
+     "auth__agree": "iris-auth__agree",
+     "auth__agreeall": "iris-auth__agreeall",
+     "auth__agreelist": "iris-auth__agreelist",
+     "auth__agreerow": "iris-auth__agreerow",
+     "auth__art": "iris-auth__art",
+     "auth__art--flower": "iris-auth__art--flower",
+     "auth__back": "iris-auth__back",
+     "auth__backbtn": "iris-auth__backbtn",
+     "auth__co": "iris-auth__co",
+     "auth__codewrap": "iris-auth__codewrap",
+     "auth__coini": "iris-auth__coini",
+     "auth__col": "iris-auth__col",
+     "auth__colist": "iris-auth__colist",
+     "auth__coname": "iris-auth__coname",
+     "auth__copy": "iris-auth__copy",
+     "auth__cotx": "iris-auth__cotx",
+     "auth__demo": "iris-auth__demo",
+     "auth__demohead": "iris-auth__demohead",
+     "auth__demolist": "iris-auth__demolist",
+     "auth__demorow": "iris-auth__demorow",
+     "auth__demos": "iris-auth__demos",
+     "auth__demot": "iris-auth__demot",
+     "auth__demotx": "iris-auth__demotx",
+     "auth__done": "iris-auth__done",
+     "auth__err": "iris-auth__err",
+     "auth__eyebrow": "iris-auth__eyebrow",
+     "auth__fields": "iris-auth__fields",
+     "auth__form": "iris-auth__form",
+     "auth__head": "iris-auth__head",
+     "auth__headtxt": "iris-auth__headtxt",
+     "auth__keep": "iris-auth__keep",
+     "auth__msg": "iris-auth__msg",
+     "auth__msg--co": "iris-auth__msg--co",
+     "auth__msg--up": "iris-auth__msg--up",
+     "auth__notice": "iris-auth__notice",
+     "auth__or": "iris-auth__or",
+     "auth__ortx": "iris-auth__ortx",
+     "auth__pane": "iris-auth__pane",
+     "auth__rule": "iris-auth__rule",
+     "auth__rules": "iris-auth__rules",
+     "auth__send": "iris-auth__send",
+     "auth__shade": "iris-auth__shade",
+     "auth__steps": "iris-auth__steps",
+     "auth__sub": "iris-auth__sub",
+     "auth__terms": "iris-auth__terms",
+     "auth__timer": "iris-auth__timer",
+     "auth__title": "iris-auth__title",
+     "auth__who": "iris-auth__who",
+     "auth__whom": "iris-auth__whom",
+     "auth__whon": "iris-auth__whon",
+     "auth__whotx": "iris-auth__whotx",
+     "authpage__brand": "iris-authpage__brand",
+     "authpage__logo": "iris-authpage__logo",
+     "authpage__top": "iris-authpage__top"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "AuthLayout__header": "/*! IRIS 부품 · AuthLayout (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 로그인 · 인증 화면 틀(그림 칸 · 그늘 · 폼 칸 · 동의 줄)\n * 모양: .iris-auth(PC 2단: 그림 + 폼) · .iris-authpage(외부 입력 화면 위 줄 · 로고) + IRIS 토큰만.\n * v1.0.19o CMP4: 화면이 쓰던 클래스를 그대로 이 부품의 클래스로(모양 그대로 · 문서 4-37)\n */",
+ "Avatar": [
+  {
+   "path": "Avatar",
+   "tag": "span",
+   "base": "iris-avatar",
+   "enums": {
+    "size": {
+     "large": "iris-avatar--l"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Avatar__header": "/*! IRIS 부품 · Avatar (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 이니셜 · 크기(large)\n * 모양: iris-components.css 클래스(.iris-avatar, --l) + IRIS 토큰만.\n */",
+ "Badge": [
+  {
+   "path": "Badge",
+   "tag": "span",
+   "base": "iris-badge",
+   "enums": {
+    "color": {
+     "danger": "iris-badge--danger",
+     "warning": "iris-badge--warning",
+     "neutral": "iris-badge--neutral",
+     "success": "iris-badge--success"
+    },
+    "size": {
+     "small": "iris-badge--sm"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "Badge.Dot",
+   "tag": "span",
+   "base": "iris-dot",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Badge__header": "/*! IRIS 부품 · Badge (원본 ContentBadge)\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/content-badge/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: color(상태 3색) · 줄바꿈 금지 · Dot(처리 필요 점)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-badge, --danger/--warning/--neutral, .iris-dot) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "BottomBar": [
+  {
+   "path": "BottomBar",
+   "tag": "div",
+   "base": "iris-bottombar",
+   "enums": {
+    "variant": {
+     "pay": "iris-bottombar--pay"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "BottomBar__header": "/*! IRIS 부품 · BottomBar (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 저장형 · 결제형(variant=\"pay\") · 본문 칸 안 sticky\n * 모양: iris-components.css 클래스(.iris-bottombar, --pay) + IRIS 토큰만.\n */",
+ "BottomSheet": [
+  {
+   "path": "BottomSheet",
+   "tag": "div",
+   "base": "iris-sheet",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "BottomSheet__header": "/*! IRIS 부품 · BottomSheet\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/modal/index.tsx (바닥 시트 모양) · focus-scope/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: Modal과 같은 동작(role=\"dialog\" · 포커스 가둠/되돌리기 · Esc = onClose)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-sheet, __grab, __handle, __head, __title, __body, __foot) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n * v1.0.19e Q44(모바일 시트 하나의 모양): 손잡이를 부품이 그림(맨 위 잡는 칸) · 손잡이를 아래로 80px 넘게 끌면 onClose(끄는 동안 --sheet-drag 토큰만 바꿈).\n *   안에는 __head(제목 줄) → __body(내용, 길면 스크롤) → __foot(버튼 꽉 찬 폭)을 씁니다. 뒤 어둡게 = Modal.Dim(누르면 닫힘).\n */",
+ "Button": [
+  {
+   "path": "Button",
+   "tag": "button",
+   "base": "iris-btn",
+   "enums": {
+    "size": {
+     "large": "iris-btn--l",
+     "medium": "iris-btn--m",
+     "small": "iris-btn--s",
+     "xsmall": "iris-btn--xs"
+    },
+    "variant": {
+     "primary": "iris-btn--primary",
+     "assistive": "iris-btn--assistive",
+     "negative": "iris-btn--negative",
+     "outlined": "iris-btn--outlined"
+    }
+   },
+   "bools": {
+    "fullWidth": "iris-btn--block",
+    "fit": "iris-btn--fit"
+   },
+   "behavior": "pressable",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums",
+    "bools"
+   ]
+  }
+ ],
+ "Button__header": "/*! IRIS 부품 · Button\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/button/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: variant · size(+xsmall) · fullWidth · disabled(aria-disabled) · loading(누름 막기 · aria-busy) · type=\"button\" · as\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-btn, --l/--m/--s/--xs, --primary/--assistive/--negative/--outlined, --block) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "CalendarPanel": [
+  {
+   "path": "CalendarPanel",
+   "tag": "aside",
+   "base": "iris-calpanel",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "CalendarPanel.Dots",
+   "tag": "span",
+   "base": "iris-cal-dots",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "CalendarPanel.Dot",
+   "tag": "i",
+   "base": "iris-cal-dot",
+   "enums": {
+    "kind": {
+     "obit": "iris-cal-dot--obit"
+    },
+    "size": {
+     "large": "iris-cal-dot--l"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "CalendarPanel.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--calev": "iris-calpanel--calev"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "CalendarPanel__header": "/*! IRIS 부품 · CalendarPanel (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: aside + aria-label · 날짜 아래 점(부고 kind=\"obit\" · 경사)\n * 모양: iris-components.css 클래스(.iris-cal-dots, .iris-cal-dot, --obit (날짜 칸은 DatePicker.Grid · Day)) + IRIS 토큰만.\n */",
+ "Card": [
+  {
+   "path": "Card",
+   "tag": "div",
+   "base": "iris-card",
+   "enums": {
+    "variant": {
+     "subtle": "iris-card--subtle",
+     "fill": "iris-card--fill",
+     "paysum": "iris-card--paysum",
+     "done": "iris-card--done",
+     "org-pane": "iris-card--org-pane",
+     "setup": "iris-card--setup"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "Card.Head",
+   "tag": "div",
+   "base": "iris-card__head",
+   "bools": {
+    "bar": "iris-card__head--bar",
+    "gap": "iris-card__head--gap",
+    "tight": "iris-card__head--tight",
+    "send": "iris-card__head--send"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "Card.Title",
+   "tag": "h2",
+   "base": "iris-card__title",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Card.Desc",
+   "tag": "p",
+   "base": "iris-card__desc",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Card.Help",
+   "tag": "p",
+   "base": "iris-card__help",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Card.More",
+   "tag": "div",
+   "base": "iris-card__more",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Card.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--fl-eta": "iris-card--fl-eta",
+     "__cf-apprtext": "iris-card__cf-apprtext",
+     "__cf-bar": "iris-card__cf-bar",
+     "__cf-dot": "iris-card__cf-dot",
+     "__cf-logrow--warn": "iris-card__cf-logrow--warn",
+     "__cf-logt": "iris-card__cf-logt",
+     "__cf-s": "iris-card__cf-s",
+     "__cf-sent": "iris-card__cf-sent",
+     "__cf-stop": "iris-card__cf-stop",
+     "__cf-tile": "iris-card__cf-tile",
+     "__cf-todo": "iris-card__cf-todo",
+     "__de-note": "iris-card__de-note",
+     "__fd-row": "iris-card__fd-row",
+     "__fd-v": "iris-card__fd-v",
+     "__fd-v--strong": "iris-card__fd-v--strong",
+     "__set-todo": "iris-card__set-todo",
+     "__cd-name": "iris-card__cd-name",
+     "__cd-stat": "iris-card__cd-stat",
+     "__scf-big": "iris-card__scf-big",
+     "__scf-line--tot": "iris-card__scf-line--tot",
+     "__scf-rows": "iris-card__scf-rows",
+     "__scf-v": "iris-card__scf-v",
+     "__scf-who": "iris-card__scf-who",
+     "__sfd-ribsum": "iris-card__sfd-ribsum"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Card__header": "/*! IRIS 부품 · Card (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 칸 묶음(div) · 머리(Head: 제목 + 설명 + 오른쪽 동작) · 제목은 h2(as로 바꿈)\n * 모양: iris-components.css 클래스(.iris-card, --subtle/--fill/--paysum/--done, __head(--bar/--gap/--tight/--send), __title, __desc, __help, __more) + IRIS 토큰만.\n * 변형 토큰(그 카드에만): --card-p · --card-r · --card-mt · --card-mb · 제목 --card-title-font\n * v1.0.19l CMP2: variant=\"org-pane\"(조직 옆 패널 카드 = 테두리 1px line-subtle)\n * v1.0.19k CMP1: 화면이 쓰던 .iris-card 클래스를 정식 부품으로(모양 그대로)\n */",
+ "Checkbox": [
+  {
+   "path": "Checkbox",
+   "tag": "span",
+   "base": "iris-check",
+   "enums": {
+    "variant": {
+     "cand": "iris-check--cand"
+    }
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Checkbox__header": "/*! IRIS 부품 · Checkbox\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/checkbox/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: checked · onCheckedChange · indeterminate(aria-checked=\"mixed\") · disabled · locked · 누르는 칸 = 글까지(label)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-check, input.is-locked) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n * v1.0.19m OVR: variant=\"cand\" = 담당자 후보 줄(글 16/400 · 줄 아래 선 line-divider · 꺼지면 회색 + 안쪽 소속 글 회색 = 변형 토큰 --org-who-sub)\n */",
+ "Chip": [
+  {
+   "path": "Chip",
+   "tag": "button",
+   "base": "iris-chip",
+   "enums": {
+    "variant": {
+     "applied": "iris-chip--applied",
+     "count": "iris-chip--count"
+    },
+    "size": {
+     "large": "iris-chip--l"
+    }
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "Chip.Group",
+   "tag": "div",
+   "base": "iris-chips",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Chip__header": "/*! IRIS 부품 · Chip\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/chip/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: active → aria-pressed · disabled · type=\"button\" · 적용 칩(variant=\"applied\")\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-chip, --applied, .iris-chips) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "CountBadge": [
+  {
+   "path": "CountBadge",
+   "tag": "span",
+   "base": "iris-count",
+   "enums": {
+    "color": {
+     "danger": "iris-count--danger"
+    }
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "CountBadge__header": "/*! IRIS 부품 · CountBadge (원본 PushBadge)\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/push-badge/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: maxCount(기본 99 → 99+) · color(처리 필요 = danger)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-count, --danger) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "DatePicker": [
+  {
+   "path": "DatePicker",
+   "tag": "div",
+   "base": "iris-popover iris-popover--date",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "DatePicker.Grid",
+   "tag": "div",
+   "base": "iris-cal-grid",
+   "bools": {
+    "panel": "iris-cal-grid--panel",
+    "range": "iris-cal-grid--range"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "DatePicker.Day",
+   "tag": "button",
+   "base": "iris-day",
+   "bools": {
+    "other": "is-other",
+    "sun": "is-sun",
+    "today": "is-today",
+    "edge": "is-edge",
+    "inRange": "is-in-range",
+    "rangeStart": "is-range-start",
+    "rangeEnd": "is-range-end",
+    "picked": "is-picked"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  }
+ ],
+ "DatePicker__header": "/*! IRIS 부품 · DatePicker (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 날짜 층 Esc = onClose · 날짜 칸 방향키(좌우 하루 · 위아래 한 주) · 다른 달 칸 건너뜀\n * 모양: iris-components.css 클래스(.iris-popover--date, .iris-cal-grid, .iris-day, 변형 .iris-day--grid/--panel/--range, .is-other/.is-sun/.is-today/.is-edge/.is-in-range) + IRIS 토큰만.\n */",
+ "DetailPanel": [
+  {
+   "path": "DetailPanel",
+   "tag": "section",
+   "base": "iris-panel",
+   "bools": {
+    "fixed": "iris-panel--fixed",
+    "boxes": "iris-panel--boxes"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "DetailPanel.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "__pfull-v": "iris-panel__pfull-v",
+     "__ppane-prop": "iris-panel__ppane-prop"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "DetailPanel__header": "/*! IRIS 부품 · DetailPanel (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: section + aria-label · 붙박이(fixed) · 상자형(boxes)\n * 모양: iris-components.css 클래스(.iris-panel, --fixed, --boxes) + IRIS 토큰만.\n */",
+ "EmptyState": [
+  {
+   "path": "EmptyState",
+   "tag": "div",
+   "base": "iris-empty",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "EmptyState.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--fl-photoempty": "iris-empty--fl-photoempty"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "EmptyState__header": "/*! IRIS 부품 · EmptyState (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 아이콘 · 제목 · 설명 · 버튼 하나 자리\n * 모양: iris-components.css 클래스(.iris-empty) + IRIS 토큰만.\n */",
+ "ErrorState": [
+  {
+   "path": "ErrorState",
+   "tag": "div",
+   "base": "iris-err",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "ErrorState.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "err__acts": "iris-err__acts",
+     "err__box": "iris-err__box",
+     "err__code": "iris-err__code",
+     "err__desc": "iris-err__desc",
+     "err__head": "iris-err__head",
+     "err__ic": "iris-err__ic",
+     "err__ic--danger": "iris-err__ic--danger",
+     "err__ic--warning": "iris-err__ic--warning",
+     "err__main": "iris-err__main",
+     "err__title": "iris-err__title",
+     "err__tx": "iris-err__tx"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "ErrorState__header": "/*! IRIS 부품 · ErrorState (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 오류 화면(EmptyState 계열 · 아이콘 상자 · 제목 · 코드 · 동작)\n * 모양: .iris-err · __head · __ic(--danger/--warning) · __box · __code + IRIS 토큰만.\n * v1.0.19o CMP4: 화면이 쓰던 클래스를 그대로 이 부품의 클래스로(모양 그대로 · 문서 4-37)\n */",
+ "FaqItem": [
+  {
+   "path": "FaqItem",
+   "tag": "div",
+   "base": "iris-faq",
+   "bools": {
+    "open": "is-open"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  }
+ ],
+ "FaqItem__header": "/*! IRIS 부품 · FaqItem (IRIS 전용 · v1.0.10d)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 펼침 줄: 질문 줄(높이 44 · 아래 1px 선 · 오른쪽 꺾쇠 아래/위) 누르면 답(14 · 회색)이 0.2초로 펼쳐짐.\n * 속성: question · open(켜짐) · onToggle · children(답). 한 번에 하나만 펼치는 것은 쓰는 쪽이 open으로 정함.\n * 모양은 iris-components.css 클래스(.iris-faq) + IRIS 토큰만.\n */",
+ "FileDropzone": [
+  {
+   "path": "FileDropzone",
+   "tag": "div",
+   "base": "iris-drop",
+   "bools": {
+    "over": "is-over"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "FileDropzone.File",
+   "tag": "div",
+   "base": "iris-file",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "FileDropzone__header": "/*! IRIS 부품 · FileDropzone (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 끌어오면 over · 파일 줄(File)\n * 모양: iris-components.css 클래스(.iris-drop, .is-over, .iris-file) + IRIS 토큰만.\n */",
+ "GuidePanel": [
+  {
+   "path": "GuidePanel",
+   "tag": "div",
+   "base": "iris-gd",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "GuidePanel.Search",
+   "tag": "div",
+   "base": "iris-gq",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "GuidePanel.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "gd__ask": "iris-gd__ask",
+     "gd__chev": "iris-gd__chev",
+     "gd__faqs": "iris-gd__faqs",
+     "gd__h": "iris-gd__h",
+     "gd__sec": "iris-gd__sec",
+     "gd__tile": "iris-gd__tile",
+     "gd__tiles": "iris-gd__tiles",
+     "gq__clear": "iris-gq__clear",
+     "gq__none": "iris-gq__none",
+     "gq__pop": "iris-gq__pop",
+     "gq__row": "iris-gq__row",
+     "gq__sub": "iris-gq__sub",
+     "gq__t": "iris-gq__t",
+     "gq__tx": "iris-gq__tx"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "GuidePanel__header": "/*! IRIS 부품 · GuidePanel (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 사용 가이드 판(구역 · 튜토리얼 묶음 · 문의 줄) · 가이드 찾기(질문 칸 · 결과 판)\n * 모양: .iris-gd(__h · __sec · __ask) · .iris-gq(__pop · __row · __clear) + IRIS 토큰만.\n * v1.0.19x FIX4b: 옛 튜토리얼 상자(__foot · __tut · __tutic · __tutt · __tuts · __auto) 뺌 — 튜토리얼 = ListRow 목록 두 줄\n * v1.0.19o CMP4: 화면이 쓰던 클래스를 그대로 이 부품의 클래스로(모양 그대로 · 문서 4-37)\n */",
+ "Icon": [
+  {
+   "path": "Icon",
+   "tag": "svg",
+   "base": "",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Icon__header": "/*! IRIS 부품 · Icon (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 아이콘 원본(v1.0.9j): 콘솔 v3.9가 쓰던 SVG path 그대로 — iris-ds/iris-bundle.js의 ICON_DATA(기반 디자인 시스템 아이콘 묶음, iris-ds/NOTICE.md의 라이선스 · 출처를 따름)\n *   + v3.9 소스 _regIcons()의 IRIS 전용 아이콘(iris-cal-heart · iris-gift · iris-folder · iris-funnel · iris-sliders) + v3.9 ext 필터 '초기화' 아이콘(reset). 새로 그린 아이콘 없음.\n *   스프라이트 이름 → 원본 이름은 문서 아이콘 절의 표를 봅니다. viewBox 24 · 채운 면(fill currentColor) 또는 선 1.8.\n * 동작 · 접근성: 스프라이트 기호(#i-*)를 그림. 이름이 비어 있으면 <use>를 그리지 않음(빈 href 불러오기 0). 장식용이면 aria-hidden.\n * 모양: 부모 부품의 svg 규칙(크기 · 색 = currentColor)을 그대로 받음.\n */",
+ "IconButton": [
+  {
+   "path": "IconButton",
+   "tag": "button",
+   "base": "iris-icon-btn",
+   "enums": {
+    "size": {
+     "medium": "iris-icon-btn--m",
+     "small": "iris-icon-btn--s"
+    },
+    "variant": {
+     "primary": "iris-icon-btn--primary",
+     "assistive": "iris-icon-btn--assistive",
+     "outlined": "iris-icon-btn--outlined"
+    }
+   },
+   "bools": {
+    "smallIcon": "iris-icon-btn--icon-s",
+    "back": "iris-icon-btn--back",
+    "subtle": "iris-icon-btn--subtle"
+   },
+   "behavior": "pressable",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums",
+    "bools"
+   ]
+  }
+ ],
+ "IconButton__header": "/*! IRIS 부품 · IconButton\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/icon-button/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: variant · size · disabled · type=\"button\" · aria-label 필수(문서 4-2)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-icon-btn, --m/--s, --primary/--assistive) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "IconTile": [
+  {
+   "path": "IconTile",
+   "tag": "span",
+   "base": "iris-icontile",
+   "enums": {
+    "color": {
+     "danger": "iris-icontile--danger"
+    },
+    "size": {
+     "line": "iris-icontile--line"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "IconTile__header": "/*! IRIS 부품 · IconTile (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 알림 종류 아이콘 · 실패(color=\"danger\")\n * 모양: iris-components.css 클래스(.iris-icontile, --danger, --line) + IRIS 토큰만.\n * v1.0.19a: size=\"line\" = 줄 앞 아이콘 상자 40 · r12 · 회색 바탕 · 안 아이콘 20 · 상자 ↔ 글 16(모바일 내 신청 줄, v1.0.19b)\n */",
+ "InfoBox": [
+  {
+   "path": "InfoBox",
+   "tag": "div",
+   "base": "iris-infobox",
+   "enums": {
+    "variant": {
+     "rp-tile": "iris-infobox--rp-tile",
+     "ribpv": "iris-infobox--ribpv"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "InfoBox.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "__pm-kvbox": "iris-infobox__pm-kvbox",
+     "__pm-kvbox--l": "iris-infobox__pm-kvbox--l",
+     "--msgbox": "iris-infobox--msgbox",
+     "--pfull-box": "iris-infobox--pfull-box"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "InfoBox__header": "/*! IRIS 부품 · InfoBox (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 카드 안 회색 상자(div)\n * 모양: iris-components.css 클래스(.iris-infobox) + IRIS 토큰만 — 바탕 bg-subtle · r10 · 안쪽 16(문서 4-18).\n * v1.0.19m OVR: variant=\"rp-tile\"(리포트 요약 칸 = 바탕 bg-page · r10) · \"ribpv\"(리본 미리보기 상자 = bg-subtle · r10)\n * v1.0.19l CMP2: 화면이 쓰던 .iris-infobox 클래스를 정식 부품으로(모양 그대로)\n */",
+ "KeyValueRow": [
+  {
+   "path": "KeyValueRow",
+   "tag": "div",
+   "base": "iris-kv",
+   "bools": {
+    "wide": "iris-kv--wide",
+    "lined": "iris-kv--lined"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "KeyValueRow.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--chief": "iris-kv--chief",
+     "__chief-help": "iris-kv__chief-help",
+     "__chief-read": "iris-kv__chief-read",
+     "__chief-self": "iris-kv__chief-self",
+     "__co-hist": "iris-kv__co-hist"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "KeyValueRow__header": "/*! IRIS 부품 · KeyValueRow (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 이름 · 값 줄(넓은 카드 = wide)\n * 모양: iris-components.css 클래스(.iris-kv, --wide) + IRIS 토큰만.\n */",
+ "ListRow": [
+  {
+   "path": "ListRow",
+   "tag": "div",
+   "base": "iris-row",
+   "bools": {
+    "press": "iris-row--press",
+    "split": "iris-row--split"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "ListRow.List",
+   "tag": "div",
+   "base": "iris-list",
+   "bools": {
+    "end": "iris-list--end"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "ListRow.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "__text": "iris-row__text",
+     "__meta--danger": "iris-row__meta--danger",
+     "__cm-allrow": "iris-row__cm-allrow",
+     "__cm-cancel": "iris-row__cm-cancel",
+     "__cm-extrow": "iris-row__cm-extrow",
+     "__cm-lines": "iris-row__cm-lines",
+     "__cm-list": "iris-row__cm-list",
+     "__cm-row": "iris-row__cm-row",
+     "__cm-rowt": "iris-row__cm-rowt",
+     "__cm-textbtn": "iris-row__cm-textbtn",
+     "__cm-total": "iris-row__cm-total",
+     "--doc": "iris-row--doc",
+     "--doc-last": "iris-row--doc-last",
+     "--ntf": "iris-row--ntf",
+     "--send-item": "iris-row--send-item",
+     "__doc-cards": "iris-row__doc-cards",
+     "__doc-label": "iris-row__doc-label",
+     "__doc-n": "iris-row__doc-n",
+     "__doc-name": "iris-row__doc-name",
+     "__doc-pend": "iris-row__doc-pend",
+     "__doc-pill": "iris-row__doc-pill",
+     "__nc-more": "iris-row__nc-more",
+     "__nc-person": "iris-row__nc-person",
+     "__nc-rows": "iris-row__nc-rows",
+     "__nc-smsbox": "iris-row__nc-smsbox",
+     "__nc-smsrow": "iris-row__nc-smsrow",
+     "__ntf-dot": "iris-row__ntf-dot",
+     "__ntf-foot": "iris-row__ntf-foot",
+     "__ntf-ic": "iris-row__ntf-ic",
+     "__ntf-row": "iris-row__ntf-row",
+     "__ntf-t": "iris-row__ntf-t",
+     "__perm-body": "iris-row__perm-body",
+     "__perm-who": "iris-row__perm-who",
+     "__rbx-sec": "iris-row__rbx-sec",
+     "__rcp-pick": "iris-row__rcp-pick",
+     "__rcp-pname": "iris-row__rcp-pname",
+     "__rps-bar": "iris-row__rps-bar",
+     "__rps-fill": "iris-row__rps-fill",
+     "__rps-ic": "iris-row__rps-ic",
+     "__rps-ic--1": "iris-row__rps-ic--1",
+     "__rps-ic--2": "iris-row__rps-ic--2",
+     "__rps-ic--3": "iris-row__rps-ic--3",
+     "__rps-ok": "iris-row__rps-ok",
+     "__rps-row": "iris-row__rps-row",
+     "__sd-frame": "iris-row__sd-frame",
+     "__sd-list": "iris-row__sd-list",
+     "__sd-list--under-tabs": "iris-row__sd-list--under-tabs",
+     "__sd-pv": "iris-row__sd-pv",
+     "__sd-pvv": "iris-row__sd-pvv",
+     "__sd-ribbon": "iris-row__sd-ribbon",
+     "__sd-ribimg": "iris-row__sd-ribimg",
+     "__sd-ribmap": "iris-row__sd-ribmap",
+     "__sd-row": "iris-row__sd-row",
+     "__sd-wreath": "iris-row__sd-wreath",
+     "__send-item-desc": "iris-row__send-item-desc",
+     "__send-item-label": "iris-row__send-item-label",
+     "__smsm-col--info": "iris-row__smsm-col--info",
+     "__smsm-prop": "iris-row__smsm-prop",
+     "__smsm-prop--top": "iris-row__smsm-prop--top",
+     "__smsm-tabs": "iris-row__smsm-tabs"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "ListRow__header": "/*! IRIS 부품 · ListRow (원본 ListCell)\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/list/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: 고를 수 있는 줄(role=\"option\" · tabIndex)은 Enter · Space로 누름 · 줄 묶음(List)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-row, .iris-list) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n * v1.0.19v BTN1: split = 줄 + 따로 누르는 행동 버튼(줄은 role 없음 · 제목 칸 <button class=\"iris-row__title iris-row__link\">가 상세 열기 · 줄 전체로 늘린 누름 칸 · 행동 버튼은 .iris-row__act 칸 위)\n * v1.0.19p HOME1: press = 줄 전체가 버튼(.iris-row--press: 높이 56 · 포커스 링) · 칸 .iris-row__text(한 줄 …) · .iris-row__meta--danger\n */",
+ "Menu": [
+  {
+   "path": "Menu",
+   "tag": "div",
+   "base": "iris-menu",
+   "enums": {
+    "width": {
+     "s": "iris-menu--s",
+     "m": "iris-menu--m",
+     "l": "iris-menu--l",
+     "xl": "iris-menu--xl"
+    },
+    "place": {
+     "below-end": "iris-menu--below-end"
+    }
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "Menu.Item",
+   "tag": "button",
+   "base": "",
+   "bools": {
+    "danger": "is-danger",
+    "stack": "iris-menu__item--stack"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  }
+ ],
+ "Menu__header": "/*! IRIS 부품 · Menu\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/menu/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: 항목 role=\"menuitem\"(menuitemradio도 됨) · 위아래 · Home · End로 이동 · Esc = onClose · 위험 항목(danger)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-menu, button.is-danger) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n * v1.0.9d: Menu 자체가 떠 있는 층 겉모양(흰 바탕 · 1px 선 · shadow-floating · 모서리 12 · 안쪽 4 · 최소 폭 160)을 가짐 — Popover로 감싸지 않고 단독으로 씀. 위치는 쓰는 곳 box-style.\n */",
+ "Modal": [
+  {
+   "path": "Modal",
+   "tag": "div",
+   "base": "iris-modal",
+   "enums": {
+    "size": {
+     "large": "iris-modal--l",
+     "medium": "iris-modal--m"
+    }
+   },
+   "behavior": "dialog",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "Modal.Dim",
+   "tag": "div",
+   "base": "iris-dim",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Modal.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--tut": "iris-modal--tut"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Modal__header": "/*! IRIS 부품 · Modal\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/modal/index.tsx · focus-scope/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: role=\"dialog\" · aria-modal · 열면 창으로 포커스 · Tab 가둠(loop trapped) · 닫으면 연 버튼으로 되돌림 · Esc = onClose · Dim 누르면 닫힘\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-modal, --l, .iris-dim) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Notice": [
+  {
+   "path": "Notice",
+   "tag": "div",
+   "base": "iris-notice",
+   "enums": {
+    "variant": {
+     "info": "iris-notice--info",
+     "danger": "iris-notice--danger",
+     "warning": "iris-notice--warning",
+     "neutral": "iris-notice--neutral"
+    }
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "Notice.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--draft-strip": "iris-notice--draft-strip",
+     "--auth": "iris-notice--auth",
+     "--cd-warn": "iris-notice--cd-warn"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Notice__header": "/*! IRIS 부품 · Notice (원본 SectionMessage)\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/section-message/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: variant(4색) · role(막힘 · 주의 = alert, 그 밖 = status) · 아이콘 + 제목 + 설명 + 오른쪽 버튼 자리\n * 더한 것: info 아이콘 = 채운 원(#i-info-fill · v3.9 circle-info-fill).\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-notice, --info/--danger/--warning/--neutral) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Pagination": [
+  {
+   "path": "Pagination",
+   "tag": "div",
+   "base": "iris-pager",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Pagination.Item",
+   "tag": "button",
+   "base": "",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Pagination__header": "/*! IRIS 부품 · Pagination\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/pagination/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: 지금 쪽 aria-current=\"page\" · 이전 · 다음 aria-label · 끝이면 disabled · 좌우 방향키 이동\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-pager) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "PeriodFilter": [
+  {
+   "path": "PeriodFilter",
+   "tag": "button",
+   "base": "iris-btn iris-btn--m iris-btn--outlined iris-perf",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "PeriodFilter__header": "/*! IRIS 부품 · PeriodFilter (v1.0.15h, 개선 P04)\n * 기간 필터 버튼 하나 = 달력 아이콘 + 지금 기간 글('이번 달' 등) + 꺾쇠, Button medium outlined(높이 40).\n * 누르면 화면의 '기간 고르기' 층(PeriodPicker)을 엶. 자리 = 검색 칸 오른쪽 · [필터] 왼쪽.\n * 키보드: 버튼이라 Enter · Space로 열림. 층 Esc → 닫고 이 버튼으로 포커스(다른 떠 있는 층과 같음, data-pop-trigger=\"period\").\n * props: label · expanded('true'/'false') · onClick · aria-label\n */",
+ "PlaceSearchField": [
+  {
+   "path": "PlaceSearchField",
+   "tag": "div",
+   "base": "iris-place",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "PlaceSearchField__header": "/*! IRIS 부품 · PlaceSearchField (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * v1.0.20d FIX8: 예식장도 이 칸(aria-label · placeholder로 이름) — 빈 결과 · 오류 글도 aria-label 이름으로\n * 장례식장 칸 = v3.9 칸 그대로(왼쪽 돋보기 · 글이 있으면 안쪽 오른쪽 ⊗) + 칸 밖 오른쪽 [검색] 버튼(48).\n * 글자만 칠 때는 찾지 않고, [검색] · Enter에서만 onSearch. 결과는 창 없이 칸 바로 아래 펼침 목록(Popover):\n *   '\"서울\" 검색 결과 n건' + 줄(이름 16/600 · 주소 12 회색) / 찾는 중 · 결과 없음 · 연결 오류는 같은 자리 한 줄. 직접 입력 없음.\n * [검색] 상태: 비었을 때 꺼짐(회색) · 글자가 있으면 primary 채움(파랑 바탕 · 흰 글씨) · 찾는 중 = primary 채움 + 흰 도는 표시(누름 막힘). (개선 12/1 10:35)\n * 고른 뒤(picked) = 흰 칸에 이름(굵게) + 안쪽 오른쪽 ✕ · (onRoomChange가 있으면) 바로 아래 '호실 (선택)' 칸. 주소는 화면에 안 보이고 aria-label에만(개선 12/1).\n * props: value · onChange · onSearch · onClear(⊗) · loading · status(idle|loading|done|empty|error) · count · hits[{name, addr, pick, key}]\n *        onRetry · onClose(Esc) · onArrowDown · picked · name · addr · onReset(✕) · roomValue · onRoomChange · placeholder · id · invalid · searchLabel\n *        sheet(v1.0.19e · 모바일) = 결과를 칸 아래 펼침 대신 아래 시트로\n */",
+ "Popover": [
+  {
+   "path": "Popover",
+   "tag": "div",
+   "base": "iris-popover",
+   "enums": {
+    "variant": {
+     "filter": "iris-popover--filter",
+     "period": "iris-popover--period",
+     "notice": "iris-popover--notice",
+     "profile": "iris-popover--profile",
+     "place": "iris-popover--place"
+    }
+   },
+   "bools": {
+    "padded": "iris-popover--pad"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums",
+    "bools"
+   ]
+  },
+  {
+   "path": "Popover.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--pf": "iris-popover--pf",
+     "__period-foot": "iris-popover__period-foot",
+     "__pf-ava": "iris-popover__pf-ava",
+     "__pf-item": "iris-popover__pf-item",
+     "__pf-row": "iris-popover__pf-row",
+     "__pf-sep": "iris-popover__pf-sep"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Popover__header": "/*! IRIS 부품 · Popover\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/popover/index.tsx · dismissable-layer/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: Esc = onClose · 바깥 누르면 닫힘(화면의 data-pop · data-pop-trigger 규칙) · role은 쓰는 곳이 정함(dialog · listbox · menu)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-popover, --filter/--period/--notice/--profile) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Preview": [
+  {
+   "path": "Preview",
+   "tag": "div",
+   "base": "iris-preview",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Preview.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--bubble": "iris-preview--bubble",
+     "--sms-bubble": "iris-preview--sms-bubble",
+     "--sms-preview": "iris-preview--sms-preview",
+     "__flpick-img": "iris-preview__flpick-img",
+     "--cm-img": "iris-preview--cm-img",
+     "--fl-photo": "iris-preview--fl-photo",
+     "--obit": "iris-preview--obit",
+     "--obit-dark": "iris-preview--obit-dark",
+     "--pvdoc": "iris-preview--pvdoc",
+     "--ribbon": "iris-preview--ribbon",
+     "--ribbon-celebrate": "iris-preview--ribbon-celebrate",
+     "--thumb": "iris-preview--thumb",
+     "--thumb-dark": "iris-preview--thumb-dark",
+     "--thumb-msg": "iris-preview--thumb-msg",
+     "__obit-lead": "iris-preview__obit-lead",
+     "__obit-mark": "iris-preview__obit-mark",
+     "__obit-row": "iris-preview__obit-row",
+     "__obit-rows": "iris-preview__obit-rows",
+     "__obit-title": "iris-preview__obit-title",
+     "__pvdoc-ph": "iris-preview__pvdoc-ph",
+     "__pvdoc-rule": "iris-preview__pvdoc-rule"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Preview__header": "/*! IRIS 부품 · Preview (IRIS 전용 · 그림 · 미리보기)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 그림 · 서류 · 부고장 · 리본 · 사진 미리보기 칸(div) — 꾸밈 그림은 aria-hidden, 글이 있는 미리보기는 그대로 읽힘\n * 모양: iris-components.css 클래스(.iris-preview--* 변형 · .iris-preview__* 칸) + IRIS 토큰만(문서 4-36).\n * v1.0.19n CMP3: 화면이 직접 그리던 썸네일 · 부고장 · 리본 · 서류 미리보기 · 사진 칸 모양을 이 부품으로(모양 그대로)\n */",
+ "ProgressBar": [
+  {
+   "path": "ProgressBar",
+   "tag": "div",
+   "base": "iris-progress",
+   "bools": {
+    "thick": "iris-progress--thick",
+    "over": "iris-progress--over"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  }
+ ],
+ "ProgressBar__header": "/*! IRIS 부품 · ProgressBar (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: role=\"progressbar\" · aria-valuenow(0~100) · 두꺼움(thick) · 넘침(over)\n * 모양: iris-components.css 클래스(.iris-progress, --thick, --over) + IRIS 토큰만.\n */",
+ "ProgressSteps": [
+  {
+   "path": "ProgressSteps",
+   "tag": "ol",
+   "base": "iris-psteps",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "ProgressSteps.Step",
+   "tag": "li",
+   "base": "iris-psteps__step",
+   "bools": {
+    "done": "is-done",
+    "current": "is-current"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "ProgressSteps.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--mstep": "iris-psteps--mstep",
+     "__mstep-bar": "iris-psteps__mstep-bar"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "ProgressSteps__header": "/*! IRIS 부품 · ProgressSteps (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 진행 단계 막대(4칸) · 지금 단계 aria-current=\"step\"\n * 모양: iris-components.css 클래스(.iris-psteps, .iris-psteps__step, .is-done, .is-current) + IRIS 토큰만.\n */",
+ "Radio": [
+  {
+   "path": "Radio",
+   "tag": "span",
+   "base": "iris-radio",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Radio.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "__rgroup-label": "iris-radio__rgroup-label",
+     "__sp-bubble": "iris-radio__sp-bubble",
+     "__sp-list": "iris-radio__sp-list",
+     "__sp-name": "iris-radio__sp-name",
+     "__sp-pv": "iris-radio__sp-pv",
+     "__sp-row": "iris-radio__sp-row"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Radio__header": "/*! IRIS 부품 · Radio\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/radio/index.tsx · radio-group/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: checked · onCheckedChange · name으로 묶음 · 방향키는 기본 radio · disabled\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-radio) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "RadioCard": [
+  {
+   "path": "RadioCard",
+   "tag": "label",
+   "base": "iris-rcard",
+   "bools": {
+    "twoLine": "iris-rcard--two-line",
+    "media": "iris-rcard--media"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "RadioCard.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--gpick": "iris-rcard--gpick",
+     "--auth-co": "iris-rcard--auth-co",
+     "__sfp-card": "iris-rcard__sfp-card",
+     "__sfp-grid": "iris-rcard__sfp-grid",
+     "__sfp-img": "iris-rcard__sfp-img",
+     "__sfp-tag": "iris-rcard__sfp-tag",
+     "__sfp-zoom": "iris-rcard__sfp-zoom"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "RadioCard__header": "/*! IRIS 부품 · RadioCard (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 안에 Radio(checked · onChange · name) · 줄형(twoLine) · 그림형(media) · 누르는 칸 = 카드 전체(label)\n * 모양: iris-components.css 클래스(.iris-rcard, --two-line, --media, .iris-radio) + IRIS 토큰만.\n */",
+ "RadioRow": [
+  {
+   "path": "RadioRow",
+   "tag": "button",
+   "base": "iris-rrow",
+   "bools": {
+    "off": "is-off"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "RadioRow.List",
+   "tag": "div",
+   "base": "iris-rlist",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "RadioRow__header": "/*! IRIS 부품 · RadioRow (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 창 안 '하나 고르기' 목록 줄(v3.9 화환 바꾸기 · 결제 수단 바꾸기). role=\"radio\" · aria-checked · 꺼짐 aria-disabled(누르면 무시) · 묶음은 role=\"radiogroup\" + 위아래 방향키.\n * 썸네일 변형(v1.0.18h DSFIX1 · thumb): 라디오 → 썸네일(children, aria-hidden) → 이름(label) · 설명(sub) → 설명 아래 보조 동작(actionLabel + onAction, 누르면 고름은 안 바뀜).\n *   보조 동작 버튼을 안에 두므로 줄은 div(role=\"radio\") · Enter/Space = 고름. 쓰는 곳: 발송 설정 부고장 테마.\n * 모양: iris-components.css 클래스(.iris-rrow, .iris-rrow__dot, __name, __side, .is-off, .iris-rlist, .iris-rrow--thumb, __thumb, __act) + IRIS 토큰만.\n */",
+ "Rail": [
+  {
+   "path": "Rail",
+   "tag": "aside",
+   "base": "iris-rail",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Rail.Item",
+   "tag": "button",
+   "base": "iris-rail__item",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Rail.Sep",
+   "tag": "div",
+   "base": "iris-rail__sep",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Rail__header": "/*! IRIS 부품 · Rail (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: aside + aria-label · 켜진 도구 aria-pressed\n * 모양: iris-components.css 클래스(.iris-rail) + IRIS 토큰만.\n */",
+ "ResultCard": [
+  {
+   "path": "ResultCard",
+   "tag": "div",
+   "base": "iris-done",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "ResultCard.Mark",
+   "tag": "span",
+   "base": "iris-done-mark",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "ResultCard.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "done__actions": "iris-done__actions",
+     "--card": "iris-done--card",
+     "done__icon": "iris-done__icon",
+     "done__item": "iris-done__item",
+     "done__items": "iris-done__items",
+     "done__name": "iris-done__name",
+     "done__sub": "iris-done__sub",
+     "done__text": "iris-done__text",
+     "done__title": "iris-done__title"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "ResultCard__header": "/*! IRIS 부품 · ResultCard (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 완료 결과(완료 표시 · 받은 항목 줄 · 동작)\n * 모양: .iris-done · __icon · __item(줄 선) · __name · __sub · __title · .iris-done-mark(48 파랑 원 + 흰 체크) + IRIS 토큰만.\n * v1.0.20g FIX10: 변형 card(.iris-done--card) = 완료 카드 위 · 아래 40(모바일 32) · 토큰 --done-pt · --done-pb\n * v1.0.19o CMP4: 화면이 쓰던 클래스를 그대로 이 부품의 클래스로(모양 그대로 · 문서 4-37)\n */",
+ "SearchField": [
+  {
+   "path": "SearchField",
+   "tag": "span",
+   "base": "iris-search",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "SearchField__header": "/*! IRIS 부품 · SearchField\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/search-field/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: 돋보기 아이콘 · 값 · onChange · Esc = onClear(있을 때)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-search) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Section": [
+  {
+   "path": "Section",
+   "tag": "div",
+   "base": "iris-section",
+   "bools": {
+    "h": "iris-section--h",
+    "kv": "iris-section--kv",
+    "plain": "iris-section--plain",
+    "part": "iris-section--part",
+    "fold": "iris-section--fold",
+    "apart": "iris-section--apart"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "Section.Title",
+   "tag": "h3",
+   "base": "iris-section__title",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Section.Count",
+   "tag": "span",
+   "base": "iris-section__count",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Section__header": "/*! IRIS 부품 · Section (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 카드 · 패널 안 구역(div) + 구역 제목(h3) + 제목 옆 건수\n * 모양: iris-components.css 클래스(.iris-section, --h/--kv/--plain/--part/--fold, __title, __count) + IRIS 토큰만.\n *  기본 = 위 구역과 사이 24 + 위 선 1px(첫 구역 · 카드 머리 바로 아래 · plain은 선 없음) · 제목 16/700\n *  h = 제목 18/700 머리 구역 · kv = 이름 · 값 줄 구역(제목 아래 12)\n *  apart = 앞 칸과 간격 32로만 나눔(위 선 없음) — v1.0.19z 복지 정책 기본 화환\n * v1.0.19k CMP1: 화면이 쓰던 .iris-section 클래스를 정식 부품으로(모양 그대로)\n */",
+ "SegmentedControl": [
+  {
+   "path": "SegmentedControl",
+   "tag": "div",
+   "base": "iris-seg",
+   "bools": {
+    "block": "iris-seg--block",
+    "fill": "iris-seg--fill"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "SegmentedControl.Item",
+   "tag": "button",
+   "base": "",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "SegmentedControl__header": "/*! IRIS 부품 · SegmentedControl\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/segmented-control/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: role=\"group\" · 칸 aria-pressed · 방향키 · Home · End로 옮기며 고름\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-seg) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Select": [
+  {
+   "path": "Select",
+   "tag": "select",
+   "base": "iris-select",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Select__header": "/*! IRIS 부품 · Select\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/select/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: 고른 값 · onChange · disabled · 왼쪽 아이콘\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-select, .iris-input-wrap, .iris-menu) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n * v1.0.15g(개선 P03c): 줄 = v3.9 시간 목록(48 · 안쪽 12 · r10 · 목록 안쪽 8 · 고른 줄 = 회색 .08 + 500 + 체크 24 · 빈 값 안내 줄 없음).\n * v1.0.15f(개선 P03b): 펼침 목록 = 직접 그린 목록(떠 있는 층 공통 .iris-menu). 칸 = button role=combobox, 목록 = role=listbox/option.\n *   <option> 자식은 숨긴 기본 select에 그대로 두고(값 · onChange 원본), 고르면 그 select에 change를 보내 onChange가 지금과 같은 e.target.value로 불림.\n *   키보드: Enter · Space · ↓ · ↑ 열기 / ↑↓ · Home · End 이동 / Enter · Space 고르기 / Esc 닫고 칸에 포커스 / Tab 닫힘 / 바깥 누르면 닫힘.\n *   아래 자리가 모자라면 위로 열림(가장 가까운 잘리는 부모 · 화면 기준 — 폰 틀 · 창 안에서도 밖으로 안 나감).\n * v1.0.19y TIME1: 값이 비어 안내 글(value='' 첫 줄)이 보일 때 = .iris-sel__val--ph(자리표시 색 · TextField 자리표시와 같음) · 고르면 검정\n * v1.0.19n: 왼쪽 아이콘 감싼 칸 = .iris-sel--icon · plain(화살표 없음) = .iris-select--plain\n */",
+ "SetupCard": [
+  {
+   "path": "SetupCard",
+   "tag": "div",
+   "base": "iris-setup",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SetupCard.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "setup__banner": "iris-setup__banner",
+     "setup__banner--1": "iris-setup__banner--1",
+     "setup__banner--2": "iris-setup__banner--2",
+     "setup__banner--3": "iris-setup__banner--3",
+     "setup__body": "iris-setup__body",
+     "setup__card": "iris-setup__card",
+     "setup__check": "iris-setup__check",
+     "setup__grid": "iris-setup__grid",
+     "setup__head": "iris-setup__head",
+     "setup__step": "iris-setup__step",
+     "setup__text": "iris-setup__text",
+     "setup__tt": "iris-setup__tt"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "SetupCard__header": "/*! IRIS 부품 · SetupCard (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 처음 설정 카드(띠 그림 · 단계 · 체크)\n * 모양: .iris-setup · __banner(--1/2/3) · __card · __step · __check + IRIS 토큰만.\n * v1.0.19o CMP4: 화면이 쓰던 클래스를 그대로 이 부품의 클래스로(모양 그대로 · 문서 4-37)\n */",
+ "SideNav": [
+  {
+   "path": "SideNav",
+   "tag": "nav",
+   "base": "iris-snb",
+   "bools": {
+    "collapsed": "iris-snb--collapsed"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "SideNav.Item",
+   "tag": "button",
+   "base": "iris-nav-item",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SideNav.Section",
+   "tag": "div",
+   "base": "iris-nav-section",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SideNav.Sep",
+   "tag": "div",
+   "base": "iris-nav-sep",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SideNav.Profile",
+   "tag": "button",
+   "base": "iris-profile",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SideNav.Mobile",
+   "tag": "nav",
+   "base": "iris-m-tabbar",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SideNav.MobileItem",
+   "tag": "button",
+   "base": "",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "SideNav__header": "/*! IRIS 부품 · SideNav (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: nav + aria-label · 지금 메뉴 aria-current · 접힘(collapsed) · 회사 전환 · 프로필 · 모바일 아래 탭(Mobile)\n * 모양: iris-components.css 클래스(.iris-snb, --collapsed, .iris-nav-item, .iris-nav-section, .iris-profile, .iris-m-tabbar) + IRIS 토큰만.\n */",
+ "StatTile": [
+  {
+   "path": "StatTile",
+   "tag": "button",
+   "base": "iris-stat",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "StatTile__header": "/*! IRIS 부품 · StatTile (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 누르는 요약 칸(button) · 이름 + 큰 숫자 + 오른쪽 그림(장식, alt=\"\") · 숫자 0이면 그림 흐림(v3.9 0.4).\n *   정보형(as=\"div\", 법인카드 요약 칸)은 누르지 않음 → type 없음(v1.0.18h DSFIX1: type은 태그가 button일 때만).\n * 모양: iris-components.css 클래스(.iris-stat, .iris-stat__label, .iris-stat__value, .iris-stat__img) + IRIS 토큰만.\n */",
+ "Stepper": [
+  {
+   "path": "Stepper",
+   "tag": "ol",
+   "base": "iris-stepper",
+   "bools": {
+    "narrow": "iris-stepper--narrow"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "Stepper.Step",
+   "tag": "li",
+   "base": "iris-step",
+   "bools": {
+    "done": "is-done"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  }
+ ],
+ "Stepper__header": "/*! IRIS 부품 · Stepper (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 지금 단계 aria-current=\"step\" · 끝난 단계(done)\n * 모양: iris-components.css 클래스(.iris-stepper, --narrow, .iris-step, .is-done) + IRIS 토큰만.\n */",
+ "SummaryPanel": [
+  {
+   "path": "SummaryPanel",
+   "tag": "aside",
+   "base": "iris-summary",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SummaryPanel.Box",
+   "tag": "div",
+   "base": "iris-outbox",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SummaryPanel.Line",
+   "tag": "div",
+   "base": "iris-outbox__line",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "SummaryPanel.Item",
+   "tag": "div",
+   "base": "iris-summary__item",
+   "bools": {
+    "free": "iris-summary__item--free",
+    "off": "is-off"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "SummaryPanel.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "--msum": "iris-summary--msum",
+     "__msum-v": "iris-summary__msum-v"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "SummaryPanel__header": "/*! IRIS 부품 · SummaryPanel (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 주문 요약(aside) · 보낼 것 줄(무료 줄 free · 끔 off)\n * 모양: iris-components.css 클래스(.iris-summary, .iris-summary__item, --free, .is-off) + IRIS 토큰만.\n */",
+ "Switch": [
+  {
+   "path": "Switch",
+   "tag": "input",
+   "base": "iris-switch",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Switch__header": "/*! IRIS 부품 · Switch\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/switch/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: role=\"switch\" · aria-checked · checked · onCheckedChange · disabled · Space로 켜고 끔\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-switch) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Table": [
+  {
+   "path": "Table",
+   "tag": "table",
+   "base": "iris-table",
+   "enums": {
+    "layout": {
+     "auto": "iris-table--auto",
+     "fixed": "iris-table--fixed"
+    },
+    "density": {
+     "list": "iris-table--list"
+    }
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "Table.Wrap",
+   "tag": "div",
+   "base": "iris-table-wrap",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Table.Footer",
+   "tag": "div",
+   "base": "iris-table-footer",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Table.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "__row--press": "iris-table__row--press",
+     "__pol-bar": "iris-table__pol-bar",
+     "__pol-name": "iris-table__pol-name",
+     "__pol-note": "iris-table__pol-note",
+     "__toolbar-count": "iris-table__toolbar-count",
+     "--org": "iris-table--org",
+     "--set": "iris-table--set",
+     "__csv-box": "iris-table__csv-box",
+     "__csv-head": "iris-table__csv-head",
+     "__csv-list": "iris-table__csv-list",
+     "__csv-name": "iris-table__csv-name",
+     "__csv-row": "iris-table__csv-row",
+     "__csv-sect": "iris-table__csv-sect",
+     "__csv-sms": "iris-table__csv-sms",
+     "__csv-stat": "iris-table__csv-stat",
+     "__csv-v": "iris-table__csv-v",
+     "__org-addb": "iris-table__org-addb",
+     "__org-cand": "iris-table__org-cand",
+     "__org-cands": "iris-table__org-cands",
+     "__org-chev": "iris-table__org-chev",
+     "__org-ini": "iris-table__org-ini",
+     "__org-mgr": "iris-table__org-mgr",
+     "__org-mgrs": "iris-table__org-mgrs",
+     "__org-n": "iris-table__org-n",
+     "__org-none": "iris-table__org-none",
+     "__org-none--in": "iris-table__org-none--in",
+     "__org-person": "iris-table__org-person",
+     "__org-pick": "iris-table__org-pick",
+     "__org-pn": "iris-table__org-pn",
+     "__org-pph": "iris-table__org-pph",
+     "__org-prow": "iris-table__org-prow",
+     "__org-pteam": "iris-table__org-pteam",
+     "__org-row": "iris-table__org-row",
+     "__org-row--head": "iris-table__org-row--head",
+     "__org-sec": "iris-table__org-sec",
+     "__org-sechead": "iris-table__org-sechead",
+     "__org-sms": "iris-table__org-sms",
+     "__org-tbtn": "iris-table__org-tbtn",
+     "__org-team": "iris-table__org-team",
+     "__org-teamlist": "iris-table__org-teamlist",
+     "__org-teams": "iris-table__org-teams",
+     "__org-warn": "iris-table__org-warn",
+     "__org-who": "iris-table__org-who",
+     "__pol-row": "iris-table__pol-row",
+     "__rc-grp": "iris-table__rc-grp",
+     "__rc-head": "iris-table__rc-head",
+     "__rc-no": "iris-table__rc-no",
+     "__rc-row": "iris-table__rc-row",
+     "__rp-amt": "iris-table__rp-amt",
+     "__rp-budhead": "iris-table__rp-budhead",
+     "__rp-desc": "iris-table__rp-desc",
+     "__rp-head": "iris-table__rp-head",
+     "__rp-tbl": "iris-table__rp-tbl",
+     "__rp-tilehead": "iris-table__rp-tilehead"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Table__header": "/*! IRIS 부품 · Table\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/table/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: table · thead · tbody 구조 그대로 · 칸 폭(colWidths → colgroup) · 줄 고름(aria-selected) · 자동 폭(layout=\"auto\")\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-table, --auto, .iris-table-wrap, .iris-table-footer) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Tabs": [
+  {
+   "path": "Tabs",
+   "tag": "div",
+   "base": "iris-tabs",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Tabs.Tab",
+   "tag": "button",
+   "base": "iris-tab",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Tabs__header": "/*! IRIS 부품 · Tabs (원본 Tab)\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/tab/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: role=\"tablist\" · tab · aria-selected · 고른 탭만 Tab 순서(tabIndex 0) · 방향키 · Home · End로 옮기며 고름\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-tabs, .iris-tab) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "Text": [
+  {
+   "path": "Text",
+   "tag": "span",
+   "base": "",
+   "enums": {
+    "role": {
+     "display": "iris-t-display",
+     "title-1": "iris-t-title-1",
+     "title-2": "iris-t-title-2",
+     "title-3": "iris-t-title-3",
+     "heading": "iris-t-heading",
+     "body-strong": "iris-t-body-strong",
+     "body": "iris-t-body",
+     "nav": "iris-t-nav",
+     "label-strong": "iris-t-label-strong",
+     "label-medium": "iris-t-label-medium",
+     "label": "iris-t-label",
+     "label-emphasis": "iris-t-label-emphasis",
+     "caption": "iris-t-caption"
+    },
+    "tone": {
+     "normal": "iris-c-normal",
+     "secondary": "iris-c-secondary",
+     "warning": "iris-c-warning",
+     "danger": "iris-c-danger",
+     "accent": "iris-c-primary"
+    },
+    "weight": {
+     "semibold": "iris-w-semibold",
+     "bold": "iris-w-bold",
+     "medium": "iris-w-medium",
+     "regular": "iris-w-regular"
+    }
+   },
+   "bools": {
+    "srOnly": "iris-sr-only"
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums",
+    "bools"
+   ]
+  }
+ ],
+ "Text__header": "/*! IRIS 부품 · Text (IRIS 전용 · 글자 유틸)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 글자 한 덩이(span, as로 p · h2 · h3 …) — 글 역할(role) · 색(tone) · 굵기(weight)만 정함\n * 모양: iris-components.css 클래스(.iris-t-* 글자 단계 · .iris-c-* 글자 색 · .iris-w-* 굵기) + IRIS 글자 · 색 토큰만.\n *  같은 클래스를 화면 HTML에 바로 써도 됩니다(유틸 클래스 계약, 문서 4-34).\n * v1.0.19o CMP4: srOnly(.iris-sr-only, 화면 읽기 프로그램에만 보임)\n * v1.0.19l CMP2: weight bold · medium · regular 더함\n * v1.0.19k CMP1: 글자 단계 · 색 클래스를 정식 부품으로 + c-normal · w-semibold 더함, 예전 .iris-c-primary(파랑)는 tone=\"accent\"\n */",
+ "TextArea": [
+  {
+   "path": "TextArea",
+   "tag": "textarea",
+   "base": "iris-textarea",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "TextArea__header": "/*! IRIS 부품 · TextArea\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/text-area/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: 값 · onChange · invalid(aria-invalid) · disabled\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-textarea) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "TextButton": [
+  {
+   "path": "TextButton",
+   "tag": "button",
+   "base": "iris-btn iris-btn--text",
+   "enums": {
+    "size": {
+     "large": "iris-btn--l",
+     "medium": "iris-btn--m",
+     "small": "iris-btn--s",
+     "xsmall": "iris-btn--xs"
+    },
+    "color": {
+     "primary": "iris-btn--text-primary",
+     "assistive": "iris-btn--text-assistive",
+     "danger": "iris-btn--text-danger"
+    }
+   },
+   "behavior": "pressable",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "TextButton__header": "/*! IRIS 부품 · TextButton\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/text-button/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: size · disabled(aria-disabled) · loading · type=\"button\" · as\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-btn.iris-btn--text) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "TextField": [
+  {
+   "path": "TextField",
+   "tag": "input",
+   "base": "iris-input",
+   "bools": {
+    "picker": "iris-input--picker"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "bools"
+   ]
+  },
+  {
+   "path": "TextField.Required",
+   "tag": "span",
+   "base": "iris-required",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "TextField__header": "/*! IRIS 부품 · TextField\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/text-field/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: leadingContent(왼쪽 아이콘) · trailing(뒤 내용 = children) · invalid(aria-invalid) · 제어/비제어 값\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-input, --picker, .iris-input-wrap) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n * v1.0.20d 규칙: 주소를 받는 칸 = read-only + leadingIcon #i-search + 옆 Button [검색](L 48 · primary · .iris-place__btn, 늘 켜짐) → 주소 검색 창(손으로 주소를 치지 않음) · 장소(장례식장 · 예식장) = PlaceSearchField + [검색] — v1.0.20e 버튼 이름 · 모양 하나로\n */",
+ "Timeline": [
+  {
+   "path": "Timeline",
+   "tag": "ol",
+   "base": "iris-timeline",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Timeline.Item",
+   "tag": "li",
+   "base": "iris-timeline__item",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Timeline.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "__loglist-row": "iris-timeline__loglist-row"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Timeline__header": "/*! IRIS 부품 · Timeline (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 기록 목록(ol) · 위가 최근\n * 모양: iris-components.css 클래스(.iris-timeline, .iris-timeline__item, __text, __time) + IRIS 토큰만.\n */",
+ "Toast": [
+  {
+   "path": "Toast",
+   "tag": "div",
+   "base": "iris-toast",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "Toast__header": "/*! IRIS 부품 · Toast\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/toast/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: role=\"status\" · aria-live=\"polite\" · 되돌리기 버튼 자리(children)\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-toast) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "TodoBox": [
+  {
+   "path": "TodoBox",
+   "tag": "div",
+   "base": "iris-todobox",
+   "enums": {
+    "tone": {
+     "danger": "iris-todobox--danger",
+     "warning": "iris-todobox--warning",
+     "neutral": "iris-todobox--neutral"
+    }
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "TodoBox__header": "/*! IRIS 부품 · TodoBox (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: '처리할 일 n' 상자 · role=group + 제목 연결(aria-labelledby) · 막힘(danger) / 주의(warning) 바탕\n * 모양: iris-components.css 클래스(.iris-todobox, --danger, --warning, .iris-todobox__title) + IRIS 토큰만.\n */",
+ "Tooltip": [
+  {
+   "path": "Tooltip",
+   "tag": "span",
+   "base": "iris-tooltip",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Tooltip.Host",
+   "tag": "span",
+   "base": "iris-tip-host",
+   "enums": {
+    "placement": {
+     "bottom": "is-below"
+    }
+   },
+   "bools": {
+    "block": "iris-tip-host--block"
+   },
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base",
+    "enums",
+    "bools"
+   ]
+  }
+ ],
+ "Tooltip__header": "/*! IRIS 부품 · Tooltip\n * Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab\n * 원본: wanteddev/montage-web packages/core/src/components/tooltip/index.tsx · 라이선스 원문: iris-ds/LICENSE-montage.txt\n * 가져온 것: role=\"tooltip\" · 대상에 aria-describedby 연결 · 올림/포커스 때 보임 · 아래로(placement=\"bottom\")\n * 더한 것: truncated — 대상 글이 실제로 잘렸을 때만 보임(올릴 때 잼).\n * 바꾼 것: 모양은 iris-components.css 클래스(.iris-tooltip, .iris-tip-host, .is-below) + IRIS 토큰만. Montage 스타일 · theme · sx · 값 0, 바깥 불러오기 0.\n */",
+ "TopBar": [
+  {
+   "path": "TopBar",
+   "tag": "header",
+   "base": "iris-topbar",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "TopBar.Sub",
+   "tag": "div",
+   "base": "iris-subbar",
+   "enums": {
+    "variant": {
+     "tabs": "iris-subbar--tabs",
+     "stepper": "iris-subbar--stepper"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  },
+  {
+   "path": "TopBar.Mobile",
+   "tag": "header",
+   "base": "iris-m-topbar",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "TopBar.Bell",
+   "tag": "button",
+   "base": "iris-bell",
+   "behavior": "custom",
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  }
+ ],
+ "TopBar__header": "/*! IRIS 부품 · TopBar (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: header · 탭 · 단계 띠(Sub) · 모바일 위 띠(Mobile)\n * 모양: iris-components.css 클래스(.iris-topbar, .iris-subbar, --tabs/--stepper, .iris-m-topbar) + IRIS 토큰만.\n */",
+ "Tutorial": [
+  {
+   "path": "Tutorial",
+   "tag": "div",
+   "base": "iris-tut",
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base"
+   ]
+  },
+  {
+   "path": "Tutorial.Look",
+   "tag": "div",
+   "base": "",
+   "enums": {
+    "look": {
+     "tut__bar": "iris-tut__bar",
+     "tut__bar--40": "iris-tut__bar--40",
+     "tut__bar--60": "iris-tut__bar--60",
+     "tut__bar--80": "iris-tut__bar--80",
+     "tut__body": "iris-tut__body",
+     "tut__btns": "iris-tut__btns",
+     "tut__card": "iris-tut__card",
+     "tut__desc": "iris-tut__desc",
+     "tut__dot": "iris-tut__dot",
+     "tut__dots": "iris-tut__dots",
+     "tut__focus": "iris-tut__focus",
+     "tut__foot": "iris-tut__foot",
+     "tut__ill": "iris-tut__ill",
+     "tut__ill--m": "iris-tut__ill--m",
+     "tut__lines": "iris-tut__lines",
+     "tut__row": "iris-tut__row",
+     "tut__scr": "iris-tut__scr",
+     "tut__title": "iris-tut__title"
+    }
+   },
+   "behavior": null,
+   "specKeys": [
+    "tag",
+    "base",
+    "enums"
+   ]
+  }
+ ],
+ "Tutorial__header": "/*! IRIS 부품 · Tutorial (IRIS 전용)\n * 공통 동작은 _core.js를 씁니다(_core.js: Based on Wanted Montage (montage-web) · MIT License · © Wanted Lab).\n * 동작 · 접근성: 튜토리얼 카드(그림 칸 · 단순 화면 막대 · 강조 링 · 진행 점)\n * 모양: .iris-tut · __ill(--m) · __scr · __bar(--40/60/80) · __focus · __dots + IRIS 토큰만.\n * v1.0.19o CMP4: 화면이 쓰던 클래스를 그대로 이 부품의 클래스로(모양 그대로 · 문서 4-37)\n */"
+}

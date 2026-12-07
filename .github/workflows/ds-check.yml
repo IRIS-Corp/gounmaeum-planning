@@ -1,0 +1,35 @@
+# IRIS 디자인 시스템 준수 검사 — PR이 올라오면 바뀐 화면 파일을 ds-check Skill로 검사하고 리포트를 남긴다.
+# 요금: 저장소 Secret ANTHROPIC_API_KEY(Claude Console 키)로 계산 → 요금제 월 API 크레딧이 먼저 쓰인다.
+# 코드는 고치지 않는다(읽기 전용). 결과는 Actions 아티팩트 'ds-check-report'로 받는다.
+name: ds-check
+on:
+  pull_request:
+    paths: ["**/*.html", "**/*.css", "iris-ds/**", "iris-screens/**", "prototype-dev/**", "DESIGN.md"]
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "검사할 화면 파일 경로"
+        required: true
+        default: "prototype-dev/iris-console-v0.4.0.html"
+jobs:
+  ds-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: 덮어쓰기 검사 (API 크레딧 안 씀)
+        run: python3 tools/check-overrides.py
+      - name: 토큰 값 검사 (API 크레딧 안 씀)
+        run: node tools/check-tokens.js
+      - run: pip install -r tools/ds-check-agent/requirements.txt
+      - name: 검사
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IRIS_AGENT_MAX_TURNS: "40"
+        run: python tools/ds-check-agent/run_skill.py ds-check "${{ github.event.inputs.target || 'prototype-dev/iris-console-v0.4.0.html' }}"
+      - uses: actions/upload-artifact@v4
+        with: { name: ds-check-report, path: reports/ }

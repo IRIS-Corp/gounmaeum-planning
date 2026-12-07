@@ -1,0 +1,34 @@
+# IRIS 콘솔 (고운마음)
+
+> 기업 인사팀이 임직원 경조사(부고 · 결혼)와 거래처 화환을 처리하는 B2B 웹 콘솔의 기획 · 디자인 저장소. 콘솔 v0.4.0 · IRIS 디자인 시스템 v1.0.20j(토큰 183 · 부품 62 · 화면 79장). 라이트 모드만, 돈 기능 없음, 역할은 대표 · 관리자 · 일반.
+
+화면을 만들 때는 있는 부품과 토큰만 써요. 값(# · rgba · 임의 px)을 직접 쓰지 않고, `!important`로 부품을 덮어쓰지 않아요. 기능은 docs/functional-spec.md가 기준이에요.
+
+## 먼저 읽기
+
+- [AGENTS.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/AGENTS.md): AI 도구용 안내 — 읽는 순서 · 어디에 무엇이 · 명령
+- [ai/rules.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/ai/rules.md): 규칙 한 장 — 범위 · 코드 · 배치 · 버튼 · 입력 · 글자 · 문구
+- [docs/functional-spec.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/docs/functional-spec.md): 기능 정의서 v0.4.0 — 역할 · 화면 · 흐름 · 정해지지 않은 것
+- [DESIGN.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/DESIGN.md): 디자인 판단 기준 — 색 · 글자 · 배치 · 부품 고르기 · 하지 말 것
+
+## 디자인 시스템
+
+- [ai/design-system.json](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/ai/design-system.json): 토큰 · 부품 · 화면을 한 JSON으로
+- [ai/components/index.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/ai/components/index.md): 부품 62개 목록(분류 · 기본 클래스 · 쓰인 화면 수)
+- [ai/tokens.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/ai/tokens.md): 토큰 183개 — 값 · 최종 값 · 용도 · 피그마 이름
+- [iris-ds/iris-tokens.css](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/iris-ds/iris-tokens.css): 토큰 원본
+- [iris-ds/iris-components.css](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/iris-ds/iris-components.css): 부품 모양 원본
+
+## 화면
+
+- [ai/screens.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/ai/screens.md): 화면 79장(PC 69 · 모바일 10)과 각 화면이 쓰는 부품
+- [ai/screens.json](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/ai/screens.json): 같은 내용 JSON
+
+## 기록
+
+- [iris-console/CHANGELOG.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/iris-console/CHANGELOG.md): 버전별 변경
+- [docs/decisions.md](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/docs/decisions.md): 정책 결정 기록
+
+## Optional
+
+- [ai/llms-full.txt](https://raw.githubusercontent.com/IRIS-Corp/gounmaeum-planning/main/ai/llms-full.txt): 위 문서 + 부품 62개 설명 + 기능 정의서를 한 파일로(약 0.8MB)

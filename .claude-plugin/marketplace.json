@@ -1,0 +1,12 @@
+{
+  "name": "iris-design",
+  "owner": { "name": "IRIS 콘솔 팀" },
+  "plugins": [
+    {
+      "name": "iris-design-skills",
+      "source": "./claude-skills",
+      "description": "IRIS 디자인 시스템 Skill 묶음(ds-check · edge-cases · page-draft · handoff)",
+      "version": "0.4.0"
+    }
+  ]
+}
