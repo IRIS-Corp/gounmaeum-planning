@@ -1,0 +1,476 @@
+[
+ {
+  "id": "pc-01-home",
+  "title": "홈 · 대표",
+  "mobile": false,
+  "group": "01 홈"
+ },
+ {
+  "id": "pc-01-home-empty",
+  "title": "홈 · 대표 · 빈 화면",
+  "mobile": false,
+  "group": "01 홈"
+ },
+ {
+  "id": "pc-01-home-first",
+  "title": "홈 · 첫 로그인(처음 설정)",
+  "mobile": false,
+  "group": "01 홈"
+ },
+ {
+  "id": "pc-01-home-emp",
+  "title": "홈 · 일반(내 신청)",
+  "mobile": false,
+  "group": "01 홈"
+ },
+ {
+  "id": "pc-01-home-emp-empty",
+  "title": "홈 · 일반 · 빈 화면",
+  "mobile": false,
+  "group": "01 홈"
+ },
+ {
+  "id": "pc-00-err-404",
+  "title": "오류 · 404",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-err-403",
+  "title": "오류 · 권한 없음(403)",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-err-500",
+  "title": "오류 · 500",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-err-network",
+  "title": "오류 · 네트워크 끊김",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-err-session",
+  "title": "오류 · 로그인 만료",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-err-maint",
+  "title": "오류 · 점검 중",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-login",
+  "title": "로그인",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-login-verify",
+  "title": "첫 로그인 · 본인 확인(인증번호)",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-login-code",
+  "title": "첫 로그인 · 인증번호 입력",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-login-device",
+  "title": "로그인 · 새 기기 확인(대표)",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-login-company",
+  "title": "로그인 · 회사 고르기",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-login-error",
+  "title": "로그인 · 오류(등록 안 된 번호)",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-00-login-emp",
+  "title": "로그인 · 일반 임직원 안내",
+  "mobile": false,
+  "group": "00 로그인 · 오류"
+ },
+ {
+  "id": "pc-02-cases",
+  "title": "임직원 경조사 · 처리 중 목록",
+  "mobile": false,
+  "group": "02 임직원 경조사"
+ },
+ {
+  "id": "pc-02-case-detail",
+  "title": "임직원 경조사 · 상세(승인 대기)",
+  "mobile": false,
+  "group": "02 임직원 경조사"
+ },
+ {
+  "id": "pc-02-approve",
+  "title": "승인 확인 창",
+  "mobile": false,
+  "group": "02 임직원 경조사"
+ },
+ {
+  "id": "pc-02-reject",
+  "title": "반려 창",
+  "mobile": false,
+  "group": "02 임직원 경조사"
+ },
+ {
+  "id": "pc-02-case-full",
+  "title": "임직원 경조사 · 크게 보기",
+  "mobile": false,
+  "group": "02 임직원 경조사"
+ },
+ {
+  "id": "pc-02-cases-done",
+  "title": "임직원 경조사 · 완료 목록",
+  "mobile": false,
+  "group": "02 임직원 경조사"
+ },
+ {
+  "id": "pc-02-doc-request",
+  "title": "서류 요청 창",
+  "mobile": false,
+  "group": "02 임직원 경조사"
+ },
+ {
+  "id": "pc-03-reg1",
+  "title": "경조사 등록 1단계 · 빈 칸",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-reg1-wedding",
+  "title": "경조사 등록 1단계 · 결혼",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-reg1-place",
+  "title": "경조사 등록 1단계 · 장례식장 검색 결과",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-reg1-filled",
+  "title": "경조사 등록 1단계 · 다 채움(부고)",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-reg2",
+  "title": "경조사 등록 2단계 · 보낼 것 · 결제",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-obit-edit",
+  "title": "부고장 초안 수정 창",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-reg-confirm",
+  "title": "경조사 등록 · 확인 창",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-reg-done",
+  "title": "경조사 등록 · 완료",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-apply1",
+  "title": "경조사 신청(일반) 1단계",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-03-my-detail",
+  "title": "내 신청 상세(일반)",
+  "mobile": false,
+  "group": "03 경조사 등록 · 신청"
+ },
+ {
+  "id": "pc-04-flowers",
+  "title": "거래처 화환 발송 · 처리 중 + 상세",
+  "mobile": false,
+  "group": "04 거래처 화환 발송"
+ },
+ {
+  "id": "pc-04-flowers-done",
+  "title": "거래처 화환 발송 · 완료",
+  "mobile": false,
+  "group": "04 거래처 화환 발송"
+ },
+ {
+  "id": "pc-04-send1",
+  "title": "화환 보내기 1단계 · 근조",
+  "mobile": false,
+  "group": "04 거래처 화환 발송"
+ },
+ {
+  "id": "pc-04-send1-wedding",
+  "title": "화환 보내기 1단계 · 축하(배송 주소)",
+  "mobile": false,
+  "group": "04 거래처 화환 발송"
+ },
+ {
+  "id": "pc-04-address",
+  "title": "주소 검색 창",
+  "mobile": false,
+  "group": "04 거래처 화환 발송"
+ },
+ {
+  "id": "pc-04-flowers-emp",
+  "title": "거래처 화환 발송 · 일반(내 요청)",
+  "mobile": false,
+  "group": "04 거래처 화환 발송"
+ },
+ {
+  "id": "pc-05-report",
+  "title": "리포트",
+  "mobile": false,
+  "group": "05 리포트 · 내역"
+ },
+ {
+  "id": "pc-05-payments",
+  "title": "결제 내역",
+  "mobile": false,
+  "group": "05 리포트 · 내역"
+ },
+ {
+  "id": "pc-05-activity",
+  "title": "활동 로그",
+  "mobile": false,
+  "group": "05 리포트 · 내역"
+ },
+ {
+  "id": "pc-06-employees",
+  "title": "임직원 목록",
+  "mobile": false,
+  "group": "06 임직원 · 거래처"
+ },
+ {
+  "id": "pc-06-employee-detail",
+  "title": "임직원 상세",
+  "mobile": false,
+  "group": "06 임직원 · 거래처"
+ },
+ {
+  "id": "pc-06-employee-add",
+  "title": "임직원 등록 창",
+  "mobile": false,
+  "group": "06 임직원 · 거래처"
+ },
+ {
+  "id": "pc-06-partners",
+  "title": "거래처 목록",
+  "mobile": false,
+  "group": "06 임직원 · 거래처"
+ },
+ {
+  "id": "pc-06-partner-detail",
+  "title": "거래처 상세",
+  "mobile": false,
+  "group": "06 임직원 · 거래처"
+ },
+ {
+  "id": "pc-06-partner-edit",
+  "title": "거래처 정보 수정 창",
+  "mobile": false,
+  "group": "06 임직원 · 거래처"
+ },
+ {
+  "id": "pc-07-org",
+  "title": "설정 · 조직",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-perm",
+  "title": "설정 · 권한",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-policy",
+  "title": "설정 · 복지 정책",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-send",
+  "title": "설정 · 발송 설정",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-card",
+  "title": "설정 · 법인카드",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-company",
+  "title": "설정 · 회사 정보",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-policy-edit",
+  "title": "설정 · 복지 정책 수정 중",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-card-menu",
+  "title": "설정 · 법인카드 ⋯ 메뉴",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-org-detail",
+  "title": "설정 · 조직 · 본부 상세",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-07-emp",
+  "title": "설정 · 일반(보기만)",
+  "mobile": false,
+  "group": "07 설정"
+ },
+ {
+  "id": "pc-08-notifications",
+  "title": "알림 패널",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-search",
+  "title": "전체 찾기 결과",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-profile",
+  "title": "프로필 창",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-logout",
+  "title": "로그아웃 확인 창",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-guide",
+  "title": "가이드 패널",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-tutorial-1",
+  "title": "튜토리얼 1/3",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-tutorial-2",
+  "title": "튜토리얼 2/3",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-tutorial-3",
+  "title": "튜토리얼 3/3",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "pc-08-calendar",
+  "title": "캘린더 · 날짜 일정",
+  "mobile": false,
+  "group": "08 떠 있는 것"
+ },
+ {
+  "id": "m-01-home",
+  "title": "모바일 · 홈(내 신청)",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-02-my-detail",
+  "title": "모바일 · 내 신청 상세",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-03-apply1",
+  "title": "모바일 · 경조사 신청 1단계",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-04-flowers",
+  "title": "모바일 · 거래처 발송 목록",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-04-send1",
+  "title": "모바일 · 화환 보내기 1단계",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-04-flower-detail",
+  "title": "모바일 · 거래처 화환 상세",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-05-settings",
+  "title": "모바일 · 설정(보기만 · 도움)",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-06-notifications",
+  "title": "모바일 · 알림 시트",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-01-home-admin",
+  "title": "모바일 · 홈(대표 · 신청 없음)",
+  "mobile": true,
+  "group": "09 모바일 390"
+ },
+ {
+  "id": "m-05-settings-admin",
+  "title": "모바일 · 설정(대표 · PC 안내)",
+  "mobile": true,
+  "group": "09 모바일 390"
+ }
+]

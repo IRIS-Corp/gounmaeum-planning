@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html><head><style>
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>x-dc{display:none!important}</style>
+<style>html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" data-dc-tpl="1"><link rel="stylesheet" href="../prototype-dev/obit/fig-tokens.css" data-dc-tpl="2"><link rel="stylesheet" href="../prototype-dev/iris-ds-v1/iris-tokens.css" data-dc-tpl="3"><link rel="stylesheet" href="../prototype-dev/iris-ds-v1/iris-components.css" data-dc-tpl="4"><style data-dc-tpl="71">html, body { margin: 0; height: 100%; } body { background: var(--color-bg-page); word-break: keep-all; } a { color: var(--color-text-accent); text-decoration: none; } a:hover { text-decoration: underline; }</style><title>IRIS v4.0 · 내 신청 상세(일반)</title><meta name="iris-screen" content="내 신청 상세(일반) · PC 1600"></head>
+<body><svg id="iris-sprite" width="0" height="0" style="position:absolute" aria-hidden="true">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</svg>
+<div id="dc-root"><div class="sc-host" data-sc-name="v_gd"><div data-dc-tpl="73" class="iris iris-console" data-screen-label="콘솔">
+
+  <div class="sc-host-x" data-dc-tpl="74" style="display: contents;"><nav aria-label="메뉴" class="iris-snb">
+    
+      <button data-dc-tpl="76" class="iris-snb__company" aria-label="회사 바꾸기"><span data-dc-tpl="77" class="iris-snb__logo"><span class="sc-interp">E</span></span><span data-dc-tpl="78" class="iris-snb__name"><span class="sc-interp">E2E콘솔A</span></span><svg data-dc-tpl="79" width="16" height="16" viewBox="0 0 24 24"><g><path d="M3.36364 7.36346C3.71511 7.01199 4.28496 7.01199 4.63643 7.36346L12 14.7271L19.3636 7.36346C19.7151 7.01199 20.285 7.01199 20.6364 7.36346C20.9879 7.71493 20.9879 8.28478 20.6364 8.63625L12.6364 16.6362C12.285 16.9877 11.7151 16.9877 11.3636 16.6362L3.36364 8.63625C3.01217 8.28478 3.01217 7.71493 3.36364 7.36346Z" fill="currentColor"></path></g></svg></button>
+      <div data-dc-tpl="81" class="iris-snb__body">
+        <div class="sc-host-x" data-dc-tpl="82" style="display: contents;"><button class="iris-btn iris-btn--l iris-btn--primary iris-btn--block iris-snb__cta" type="button"><svg data-dc-tpl="83" viewBox="0 0 24 24"><g><path d="M11.9998 3.10254C12.4968 3.10254 12.8998 3.50548 12.8998 4.00254V11.1025H19.9997C20.4968 11.1025 20.8997 11.5055 20.8997 12.0025C20.8997 12.4996 20.4968 12.9025 19.9997 12.9025H12.8998V20.0025C12.8998 20.4996 12.4968 20.9025 11.9998 20.9025C11.5027 20.9025 11.0998 20.4996 11.0998 20.0025V12.9025H3.99979C3.50273 12.9025 3.09979 12.4996 3.09979 12.0025C3.09979 11.5055 3.50273 11.1025 3.99979 11.1025H11.0998V4.00254C11.0998 3.50548 11.5027 3.10254 11.9998 3.10254Z" fill="currentColor"></path></g></svg><span class="sc-interp">경조사 신청</span></button></div>
+        
+          <div class="sc-host-x" data-dc-tpl="86" style="display: contents;"><button aria-label="홈" class="iris-nav-item" type="button"><div class="sc-host-x" data-dc-tpl="87" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M12.3616 2.27647C12.1248 2.21318 11.8755 2.21318 11.6387 2.27647C11.3579 2.3515 11.1251 2.5333 11.0025 2.62905L10.9675 2.65625L4.13427 7.88153C3.74746 8.17676 3.42128 8.42572 3.17853 8.75002C2.96523 9.03498 2.80621 9.35676 2.70942 9.69929C2.59927 10.0891 2.59965 10.4995 2.60009 10.9861L2.60015 17.335C2.60014 17.8648 2.60012 18.316 2.63039 18.6865C2.66218 19.0756 2.73182 19.4542 2.91623 19.8161C3.19426 20.3618 3.6379 20.8055 4.18357 21.0835C4.5455 21.2679 4.9241 21.3375 5.31326 21.3693C5.68367 21.3996 6.13483 21.3996 6.66467 21.3996H11.9898C11.9933 21.3996 11.9969 21.3996 12.0004 21.3996C12.0039 21.3996 12.0075 21.3996 12.011 21.3996H17.3355C17.8653 21.3996 18.3166 21.3996 18.687 21.3693C19.0761 21.3375 19.4547 21.2679 19.8167 21.0835C20.3623 20.8055 20.806 20.3618 21.084 19.8161C21.2684 19.4542 21.338 19.0756 21.3698 18.6865C21.4001 18.316 21.4001 17.8649 21.4001 17.335L21.4001 10.9861C21.4006 10.4994 21.401 10.0891 21.2908 9.69929C21.194 9.35676 21.035 9.03498 20.8217 8.75002C20.5789 8.42572 20.2528 8.17677 19.866 7.88153L13.0328 2.65625L12.9977 2.62905C12.8751 2.5333 12.6423 2.3515 12.3616 2.27647ZM12.9004 19.5994H17.7001C18.5147 19.5994 18.7085 19.5883 18.84 19.5456C19.1749 19.4368 19.4374 19.1742 19.5463 18.8393C19.589 18.7078 19.6001 18.514 19.6001 17.6994V10.883C19.6001 10.4628 19.5965 10.3673 19.5816 10.2869C19.5445 10.0871 19.4528 9.90143 19.3166 9.75057C19.2618 9.68986 19.1881 9.62903 18.8542 9.37376L12.0001 4.1324L5.146 9.37376C4.81217 9.62903 4.73848 9.68986 4.68367 9.75057C4.54748 9.90143 4.45574 10.0871 4.41864 10.2869C4.4037 10.3673 4.40015 10.4628 4.40015 10.883V17.6994C4.40015 18.514 4.41126 18.7078 4.45399 18.8393C4.5628 19.1742 4.82535 19.4368 5.16023 19.5456C5.29175 19.5883 5.48559 19.5994 6.30014 19.5994H11.1004V13.9996C11.1004 13.5026 11.5033 13.0996 12.0004 13.0996C12.4975 13.0996 12.9004 13.5026 12.9004 13.9996V19.5994Z" fill="currentColor"></path></g></svg></div><span data-dc-tpl="88"><span class="sc-interp">홈</span></span></button></div>
+        
+          <div class="sc-host-x" data-dc-tpl="86" style="display: contents;"><button aria-label="거래처 화환 발송" class="iris-nav-item" type="button"><div class="sc-host-x" data-dc-tpl="87" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="8" width="18.4" height="4" rx="1.4"></rect><path d="M4.2 12v6.6c0 1.3.9 2.2 2.2 2.2h11.2c1.3 0 2.2-.9 2.2-2.2V12"></path><path d="M12 8v12.8"></path><path d="M12 8c-.9-2.4-2.6-3.8-4.1-3.8-1.1 0-1.7.7-1.7 1.6 0 1.5 1.9 2.2 5.8 2.2zM12 8c.9-2.4 2.6-3.8 4.1-3.8 1.1 0 1.7.7 1.7 1.6 0 1.5-1.9 2.2-5.8 2.2z"></path></g></g></svg></div><span data-dc-tpl="88"><span class="sc-interp">거래처 화환 발송</span></span></button></div>
+        
+        
+      </div>
+      <div data-dc-tpl="98" class="iris-snb__foot">
+        <div class="sc-host-x" data-dc-tpl="99" style="display: contents;"><button class="iris-nav-item" type="button"><svg data-dc-tpl="100" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M8.04978 12C8.04978 9.81848 9.81824 8.05 11.9998 8.05C14.1813 8.05 15.9497 9.81848 15.9497 12C15.9497 14.1815 14.1813 15.95 11.9998 15.95C9.81824 15.95 8.04978 14.1815 8.04978 12ZM11.9998 9.95C10.8676 9.95 9.94977 10.8678 9.94977 12C9.94977 13.1322 10.8676 14.05 11.9998 14.05C13.1319 14.05 14.0498 13.1322 14.0498 12C14.0498 10.8678 13.1319 9.95 11.9998 9.95Z" fill="currentColor"></path> <path fill-rule="evenodd" clip-rule="evenodd" d="M10.131 1.97079C10.7375 1.85842 11.3622 1.7998 11.9998 1.7998C12.6373 1.7998 13.262 1.85841 13.8685 1.97079C14.91 2.16373 15.3502 3.11319 15.4926 3.70446C15.589 4.10473 15.8414 4.46312 16.2246 4.68433C16.6074 4.90536 17.0436 4.94495 17.4382 4.82865C18.0214 4.65674 19.0614 4.56445 19.749 5.36716C20.5589 6.31261 21.1993 7.40878 21.6221 8.60855C21.9736 9.60576 21.3725 10.4599 20.9322 10.8783C20.6337 11.1619 20.4496 11.5597 20.4496 12.0022C20.4496 12.4444 20.6335 12.842 20.9317 13.1256C21.3718 13.5442 21.9725 14.3986 21.6205 15.3956C21.1964 16.5973 20.5539 17.695 19.7415 18.6412C19.055 19.4408 18.0185 19.3502 17.4362 19.1795C17.0422 19.064 16.607 19.1039 16.2249 19.3245C15.8429 19.545 15.5908 19.9019 15.4937 20.3007C15.3502 20.8905 14.9095 21.8357 13.8712 22.0283C13.2638 22.141 12.6382 22.1998 11.9998 22.1998C11.3615 22.1998 10.7361 22.1411 10.1289 22.0284C9.09016 21.8358 8.64947 20.89 8.50609 20.3001C8.40912 19.9012 8.15698 19.5441 7.77485 19.3235C7.39266 19.1028 6.9573 19.063 6.56327 19.1786C5.98082 19.3494 4.94393 19.4403 4.25726 18.6403C3.44569 17.6949 2.80382 16.5983 2.37979 15.3978C2.02766 14.4009 2.62805 13.5464 3.06801 13.1277C3.36596 12.8442 3.54974 12.4467 3.54974 12.0046C3.54974 11.5621 3.36551 11.1641 3.06692 10.8805C2.62657 10.4623 2.02535 9.60831 2.3765 8.61109C2.7991 7.41098 3.43935 6.31446 4.2492 5.36869C4.93695 4.56551 5.97742 4.658 6.56079 4.83006C6.95543 4.94645 7.39173 4.90689 7.77465 4.68582C8.15798 4.4645 8.41054 4.10587 8.50681 3.70537C8.649 3.11389 9.08914 2.16382 10.131 1.97079ZM10.4986 3.83504C10.4943 3.83949 10.4882 3.84629 10.4804 3.85628C10.4386 3.91001 10.3876 4.01039 10.3542 4.14947C10.1412 5.03543 9.5776 5.83881 8.72465 6.33126C7.87264 6.82317 6.89631 6.90993 6.0233 6.65245C5.88632 6.61205 5.77405 6.60604 5.70654 6.61545C5.69368 6.61725 5.68458 6.61918 5.67848 6.62077C5.02983 7.38223 4.51682 8.26159 4.17593 9.22152C4.1776 9.2275 4.18044 9.23613 4.18518 9.2478C4.21072 9.31067 4.27198 9.40465 4.37543 9.50291C5.03595 10.1303 5.44973 11.0199 5.44973 12.0046C5.44973 12.9881 5.03696 13.8768 4.37784 14.5041C4.27448 14.6024 4.21332 14.6965 4.18784 14.7594C4.18311 14.771 4.18029 14.7797 4.17862 14.7856C4.52067 15.7459 5.03501 16.6253 5.68507 17.3866C5.69114 17.3881 5.7002 17.3901 5.713 17.3919C5.78016 17.4013 5.89193 17.3954 6.02853 17.3554C6.90026 17.0997 7.87449 17.1871 8.72485 17.678C9.57507 18.1689 10.1378 18.9688 10.3523 19.8514C10.386 19.9899 10.4369 20.0897 10.4787 20.1431C10.4864 20.1531 10.4925 20.1598 10.4969 20.1642C10.9836 20.2532 11.4858 20.2998 11.9998 20.2998C12.5139 20.2998 13.0162 20.2532 13.5031 20.1642C13.5074 20.1597 13.5135 20.153 13.5213 20.1431C13.563 20.0897 13.6139 19.99 13.6476 19.8515C13.8623 18.9692 14.425 18.1697 15.2749 17.679C16.125 17.1882 17.099 17.1007 17.9705 17.3562C18.1071 17.3962 18.2188 17.402 18.2859 17.3926C18.2987 17.3908 18.3078 17.3889 18.3138 17.3873C18.9646 16.6254 19.4794 15.7451 19.8216 14.7839C19.8199 14.7779 19.8171 14.7692 19.8123 14.7576C19.7868 14.6947 19.7256 14.6007 19.6222 14.5023C18.9627 13.875 18.5496 12.986 18.5496 12.0022C18.5496 11.0177 18.9632 10.1283 19.6234 9.50092C19.7269 9.40263 19.7881 9.30862 19.8136 9.24574C19.8184 9.23408 19.8212 9.22544 19.8229 9.21946C19.4818 8.2598 18.9687 7.38071 18.32 6.61951C18.3139 6.61792 18.3048 6.61599 18.2919 6.6142C18.2245 6.60479 18.1123 6.61078 17.9754 6.65113C17.1025 6.90841 16.1264 6.82157 15.2746 6.32978C14.4221 5.83756 13.8586 5.0347 13.6454 4.14925C13.6119 4.01024 13.561 3.90995 13.5191 3.85626C13.5113 3.84628 13.5053 3.83949 13.5009 3.83504C13.0147 3.74629 12.5131 3.6998 11.9998 3.6998C11.4865 3.6998 10.9848 3.74629 10.4986 3.83504ZM19.8251 9.2087L19.8249 9.21084L19.8251 9.2087ZM19.8238 14.7946L19.8236 14.7925L19.8238 14.7946ZM4.17636 14.7964L4.1766 14.7943L4.17636 14.7964ZM4.17366 9.21077L4.1739 9.21292L4.17366 9.21077Z" fill="currentColor"></path></g></svg><span data-dc-tpl="102">설정</span></button></div>
+      </div>
+      <div data-dc-tpl="103" class="iris-snb__prof">
+        <div class="sc-host-x" data-dc-tpl="104" style="display: contents;"><button aria-label="내 계정" aria-haspopup="menu" aria-expanded="false" data-ptrig="" class="iris-profile" type="button"><div class="sc-host-x" data-dc-tpl="105" style="display: contents;"><span class="iris-avatar"><span class="sc-interp">정</span></span></div><span data-dc-tpl="106" class="iris-profile__text"><span data-dc-tpl="107" class="iris-profile__name"><span class="sc-interp">정재훈 사원</span></span><span data-dc-tpl="108" class="iris-profile__sub"><span class="sc-interp">일반 · 건축사업본부</span></span></span><svg data-dc-tpl="109" width="16" height="16" viewBox="0 0 24 24"><g><path d="M7.86337 3.36272C7.51189 3.7142 7.51189 4.28405 7.86337 4.63552L15.227 11.9991L7.86337 19.3627C7.51189 19.7142 7.51189 20.284 7.86337 20.6355C8.21484 20.987 8.78469 20.987 9.13616 20.6355L17.1362 12.6355C17.4876 12.284 17.4876 11.7142 17.1362 11.3627L9.13616 3.36272C8.78469 3.01125 8.21484 3.01125 7.86337 3.36272Z" fill="currentColor"></path></g></svg></button></div>
+      </div>
+    
+    
+  </nav></div>
+
+  <div data-dc-tpl="132" class="iris-console__col">
+    <div class="sc-host-x" data-dc-tpl="133" style="display: contents;"><header class="iris-topbar" style="flex: 0 0 auto;">
+      
+      <div class="sc-host-x" data-dc-tpl="139" style="display: contents;"><button aria-label="뒤로" class="iris-icon-btn iris-icon-btn--s iris-icon-btn--back" type="button"><svg data-dc-tpl="140" viewBox="0 0 24 24"><g><path d="M16.1363 3.36297C16.4878 3.71444 16.4878 4.28429 16.1363 4.63576L8.77271 11.9994L16.1363 19.363C16.4878 19.7144 16.4878 20.2843 16.1363 20.6358C15.7848 20.9872 15.215 20.9872 14.8635 20.6358L6.86352 12.6358C6.51205 12.2843 6.51205 11.7144 6.86352 11.363L14.8635 3.36297C15.215 3.0115 15.7848 3.0115 16.1363 3.36297Z"></path></g></svg></button></div>
+      <h1 data-dc-tpl="142" class="iris-topbar__title iris-topbar__title--screen"><span data-dc-tpl="144" class="iris-topbar__crumb"><span class="sc-interp">홈</span></span><span class="sc-interp">정재훈 사원 본인 결혼</span></h1>
+      <span data-dc-tpl="147" class="iris-gq"><div class="sc-host-x" data-dc-tpl="148" style="display: contents;"><span class="iris-search"><svg viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M9.99973 2.09961C5.6367 2.09961 2.09976 5.63656 2.09976 9.99961C2.09976 14.3627 5.6367 17.8996 9.99973 17.8996C11.857 17.8996 13.5646 17.2587 14.9134 16.1859L19.8634 21.136C20.2149 21.4874 20.7848 21.4874 21.1362 21.136C21.4877 20.7845 21.4877 20.2146 21.1362 19.8632L16.1862 14.9131C17.2588 13.5643 17.8997 11.8568 17.8997 9.99961C17.8997 5.63656 14.3628 2.09961 9.99973 2.09961ZM3.89976 9.99961C3.89976 6.63067 6.63081 3.89961 9.99973 3.89961C13.3687 3.89961 16.0997 6.63067 16.0997 9.99961C16.0997 13.3685 13.3687 16.0996 9.99973 16.0996C6.63081 16.0996 3.89976 13.3685 3.89976 9.99961Z" fill="currentColor"></path></g></svg><input placeholder="내 신청 · 거래처 찾기" aria-label="전체 찾기" aria-expanded="false" aria-controls="iris-gq-list" value=""></span></div>
+        </span>
+      <div class="sc-host-x" data-dc-tpl="167" style="display: contents;"><button aria-label="알림 · 안 읽은 알림 2건" aria-expanded="false" class="iris-bell" type="button"><svg data-dc-tpl="168" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M11.9999 2.1001C9.77471 2.1001 7.94532 2.88789 6.68783 4.37443C5.4477 5.84044 4.84996 7.8832 4.84996 10.2501L4.84997 11.0001C4.84997 13.4652 4.16674 14.9249 3.19362 15.8682C2.81208 16.2381 2.77247 16.7499 2.90886 17.1264C3.04756 17.5094 3.42766 17.9001 3.99952 17.9001H20.0003C20.5722 17.9001 20.9523 17.5094 21.091 17.1264C21.2274 16.7499 21.1878 16.2381 20.8063 15.8682C19.8331 14.9249 19.1499 13.4652 19.1499 11.0001L19.1499 10.2501C19.1499 7.8832 18.5522 5.84044 17.312 4.37443C16.0546 2.88789 14.2252 2.1001 11.9999 2.1001ZM6.64996 10.2501C6.64996 8.16522 7.17722 6.58298 8.06208 5.53693C8.92958 4.51142 10.2252 3.9001 11.9999 3.9001C13.7747 3.9001 15.0703 4.51142 15.9378 5.53693C16.8227 6.58297 17.3499 8.16522 17.3499 10.2501L17.3499 11.0001C17.3499 13.1628 17.8181 14.8273 18.6686 16.1001H5.33125C6.18182 14.8273 6.64996 13.1628 6.64996 11.0001L6.64996 10.2501Z" fill="currentColor"></path> <path d="M9.99995 20.0999C9.5029 20.0999 9.09995 20.5029 9.09995 20.9999C9.09995 21.497 9.5029 21.8999 9.99995 21.8999H13.9999C14.497 21.8999 14.8999 21.497 14.8999 20.9999C14.8999 20.5029 14.497 20.0999 13.9999 20.0999H9.99995Z" fill="currentColor"></path></g></svg><span class="iris-bell__count" aria-hidden="true">2</span></button></div>
+    </header></div>
+
+    <div data-dc-tpl="170" class="iris-console__body">
+      <div data-dc-tpl="171" data-scroll="main" class="iris-console__scroll">
+        
+        
+        
+
+        <main data-dc-tpl="197" class="iris-main" data-screen-label="정재훈 사원 본인 결혼" style="align-self: auto;">
+
+          
+
+          
+
+          
+
+          
+            <div data-dc-tpl="656" class="iris-cf" aria-label="정재훈 사원 본인 결혼">
+              <div data-dc-tpl="657" class="iris-card iris-cf__head">
+                <div data-dc-tpl="658" class="iris-cf__badge"><div class="sc-host-x" data-dc-tpl="659" style="display: contents;"><span class="iris-badge iris-badge--warning"><span class="sc-interp">승인 대기</span></span></div></div>
+                <h2 data-dc-tpl="660" class="iris-cf__title iris-t-title-1"><span class="sc-interp">정재훈 사원 본인 결혼</span></h2>
+                <p data-dc-tpl="661" class="iris-cf__meta iris-t-label iris-c-secondary"><span class="sc-interp">D-5 예식 · 5/19 등록 · 담당 한서연</span></p>
+                <div class="sc-host-x" data-dc-tpl="663" style="display: contents;"><ol aria-label="진행 단계" class="iris-psteps iris-psteps--full">
+                  <div class="sc-host-x" data-dc-tpl="665" style="display: contents;"><li class="iris-psteps__step is-done"><span class="iris-psteps__bar" aria-hidden="true"></span><span><span class="sc-interp">신청</span></span></li></div><div class="sc-host-x" data-dc-tpl="665" style="display: contents;"><li class="iris-psteps__step is-current" aria-current="step"><span class="iris-psteps__bar" aria-hidden="true"></span><span><span class="sc-interp">승인</span></span></li></div><div class="sc-host-x" data-dc-tpl="665" style="display: contents;"><li class="iris-psteps__step"><span class="iris-psteps__bar" aria-hidden="true"></span><span><span class="sc-interp">진행</span></span></li></div><div class="sc-host-x" data-dc-tpl="665" style="display: contents;"><li class="iris-psteps__step"><span class="iris-psteps__bar" aria-hidden="true"></span><span><span class="sc-interp">완료</span></span></li></div>
+                </ol></div>
+              <div class="sc-host-x" data-dc-tpl="667" style="display: contents;"><div class="iris-notice iris-notice--warning" role="alert"><svg data-dc-tpl="668" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M2.09991 11.9996C2.09991 6.53199 6.53228 2.09961 11.9999 2.09961C17.4675 2.09961 21.8998 6.53199 21.8998 11.9996C21.8998 17.4672 17.4675 21.8996 11.9999 21.8996C6.53228 21.8996 2.09991 17.4672 2.09991 11.9996ZM12 7.09951C12.497 7.09951 12.9 7.50246 12.9 7.99951V12.4995C12.9 12.9966 12.497 13.3995 12 13.3995C11.5029 13.3995 11.1 12.9966 11.1 12.4995V7.99951C11.1 7.50246 11.5029 7.09951 12 7.09951ZM12.9998 15.9995C12.9998 16.5518 12.5521 16.9995 11.9998 16.9995C11.4476 16.9995 10.9999 16.5518 10.9999 15.9995C10.9999 15.4472 11.4476 14.9995 11.9998 14.9995C12.5521 14.9995 12.9998 15.4472 12.9998 15.9995Z" fill="currentColor"></path></g></svg><div data-dc-tpl="670" class="iris-notice__body"><div data-dc-tpl="671" class="iris-notice__title"><span class="sc-interp">관리자 승인을 기다리고 있어요</span></div><div data-dc-tpl="672" class="iris-notice__desc"><span class="sc-interp">5/23 17:00까지 승인돼야 5/24 10:00에 도착해요</span></div></div></div></div>
+              <div class="sc-host-x" data-dc-tpl="680" style="display: contents;"><div role="status" class="iris-notice iris-notice--warning iris-vwdoc iris-notice--compact"><svg data-dc-tpl="681" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M2.09991 11.9996C2.09991 6.53199 6.53228 2.09961 11.9999 2.09961C17.4675 2.09961 21.8998 6.53199 21.8998 11.9996C21.8998 17.4672 17.4675 21.8996 11.9999 21.8996C6.53228 21.8996 2.09991 17.4672 2.09991 11.9996ZM12 7.09951C12.497 7.09951 12.9 7.50246 12.9 7.99951V12.4995C12.9 12.9966 12.497 13.3995 12 13.3995C11.5029 13.3995 11.1 12.9966 11.1 12.4995V7.99951C11.1 7.50246 11.5029 7.09951 12 7.09951ZM12.9998 15.9995C12.9998 16.5518 12.5521 16.9995 11.9998 16.9995C11.4476 16.9995 10.9999 16.5518 10.9999 15.9995C10.9999 15.4472 11.4476 14.9995 11.9998 14.9995C12.5521 14.9995 12.9998 15.4472 12.9998 15.9995Z" fill="currentColor"></path></g></svg><div data-dc-tpl="683" class="iris-notice__body"><div data-dc-tpl="684" class="iris-notice__desc iris-notice__desc--l"><span class="sc-interp">서류를 내 주세요 · 5/31 (토)까지(14일)</span></div><div data-dc-tpl="685" class="iris-notice__desc"><span class="sc-interp">청첩장 · 사진이나 PDF</span></div></div><div class="sc-host-x" data-dc-tpl="686" style="display: contents;"><button class="iris-btn iris-btn--s iris-btn--primary" type="button"><span class="sc-interp">청첩장 올리기</span></button></div></div></div>
+              </div>
+              <div data-dc-tpl="687" class="iris-cf__body">
+                <div data-dc-tpl="688" class="iris-cf__col">
+                  
+                    <section data-dc-tpl="690" class="iris-card iris-cf__card"><h3 data-dc-tpl="691" class="iris-cf__h iris-t-body-strong">받게 될 지원</h3>
+                      <div data-dc-tpl="692" class="iris-cf__list"><div data-dc-tpl="694" class="iris-send-item iris-row--send-item"><div data-dc-tpl="695" class="iris-send-item__main"><span data-dc-tpl="696" class="iris-send-item__label iris-row__send-item-label"><span class="sc-interp">화환</span></span><span data-dc-tpl="697" class="iris-send-item__title iris-t-body-strong"><span class="sc-interp">축하 3단 화환 · ₩120,000 · 회사가 보내요</span></span></div></div><div data-dc-tpl="694" class="iris-send-item iris-row--send-item"><div data-dc-tpl="695" class="iris-send-item__main"><span data-dc-tpl="696" class="iris-send-item__label iris-row__send-item-label"><span class="sc-interp">경조 휴가</span></span><span data-dc-tpl="697" class="iris-send-item__title iris-t-body-strong"><span class="sc-interp">5일</span></span></div></div></div>
+                    </section>
+                  
+                  
+                  <section data-dc-tpl="711" class="iris-card iris-cf__card"><h3 data-dc-tpl="712" class="iris-cf__h iris-t-body-strong">서류</h3>
+                    <div data-dc-tpl="713" class="iris-cf__list"><div data-dc-tpl="715" class="iris-cf__doc"><span data-dc-tpl="716" class="iris-cf__tile iris-card__cf-tile"><div class="sc-host-x" data-dc-tpl="717" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><path d="M7.85025 13.4996C7.85025 13.0026 8.25319 12.5996 8.75025 12.5996H12.7502C13.2473 12.5996 13.6502 13.0026 13.6502 13.4996C13.6502 13.9967 13.2473 14.3996 12.7502 14.3996H8.75025C8.25319 14.3996 7.85025 13.9967 7.85025 13.4996Z" fill="currentColor"></path><path d="M7.85025 17.0001C7.85025 16.503 8.25319 16.1001 8.75025 16.1001H12.7502C13.2473 16.1001 13.6502 16.503 13.6502 17.0001C13.6502 17.4972 13.2473 17.9001 12.7502 17.9001H8.75025C8.25319 17.9001 7.85025 17.4972 7.85025 17.0001Z" fill="currentColor"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M13.2792 2.15275C13.0563 2.09922 12.8292 2.09974 12.6374 2.10018L12.5872 2.10026H7.91459C7.38472 2.10024 6.93354 2.10023 6.56311 2.13049C6.17395 2.16229 5.79536 2.23192 5.43343 2.41634C4.88776 2.69437 4.44412 3.13801 4.16609 3.68368C3.98168 4.04562 3.91204 4.42421 3.88025 4.81337C3.84998 5.18378 3.84999 5.63494 3.85001 6.16477V17.8357C3.84999 18.3655 3.84998 18.8167 3.88025 19.1871C3.91204 19.5763 3.98168 19.9549 4.16609 20.3168C4.44412 20.8625 4.88776 21.3061 5.43343 21.5842C5.79536 21.7686 6.17395 21.8382 6.56311 21.87C6.93353 21.9003 7.38469 21.9003 7.91453 21.9003H16.0854C16.6152 21.9003 17.0664 21.9003 17.4368 21.87C17.826 21.8382 18.2046 21.7686 18.5665 21.5842C19.1122 21.3061 19.5558 20.8625 19.8339 20.3168C20.0183 19.9549 20.0879 19.5763 20.1197 19.1871C20.15 18.8167 20.15 18.3656 20.1499 17.8357V9.66255L20.15 9.61237C20.1505 9.4205 20.151 9.19343 20.0974 8.97044C20.0509 8.77656 19.9741 8.59121 19.8699 8.42121C19.7501 8.22567 19.5892 8.06549 19.4532 7.93013L19.4176 7.8947L14.3549 2.83241L14.3195 2.79688C14.1841 2.66091 14.0239 2.50002 13.8284 2.38021C13.6584 2.27605 13.4731 2.19929 13.2792 2.15275ZM12.6003 3.90049C12.596 3.90049 12.5916 3.90049 12.5872 3.90049H7.94997C7.37507 3.90049 6.99802 3.90119 6.70967 3.92475C6.43182 3.94745 6.31648 3.98681 6.25059 4.02039C6.04361 4.12585 5.87534 4.29412 5.76988 4.5011C5.7363 4.56699 5.69694 4.68234 5.67424 4.96018C5.65068 5.24854 5.64998 5.62559 5.64998 6.20049V17.8005C5.64998 18.3754 5.65068 18.7524 5.67424 19.0408C5.69694 19.3186 5.7363 19.434 5.76988 19.4999C5.87534 19.7069 6.04361 19.8751 6.25059 19.9806C6.31648 20.0142 6.43182 20.0535 6.70967 20.0762C6.99802 20.0998 7.37507 20.1005 7.94997 20.1005H16.0499C16.6248 20.1005 17.0019 20.0998 17.2902 20.0762C17.5681 20.0535 17.6834 20.0142 17.7493 19.9806C17.9563 19.8751 18.1246 19.7069 18.23 19.4999C18.2636 19.434 18.303 19.3186 18.3257 19.0408C18.3492 18.7524 18.3499 18.3754 18.3499 17.8005V9.9002L15.0706 9.9002C14.8162 9.90023 14.5742 9.90025 14.3702 9.88359C14.1478 9.86542 13.8927 9.82303 13.6378 9.69311C13.2802 9.51096 12.9896 9.22029 12.8074 8.86278C12.6775 8.60781 12.6351 8.3527 12.617 8.13029C12.6003 7.92634 12.6003 7.68432 12.6003 7.43002L12.6003 3.90049ZM17.0772 8.1002L14.4003 5.42358V8.0002C14.4003 8.05542 14.4451 8.1002 14.5003 8.1002H17.0772Z" fill="currentColor"></path></g></svg></div></span><div data-dc-tpl="718" class="iris-cf__txt"><span data-dc-tpl="719" class="iris-cf__t iris-t-body-strong"><span class="sc-interp">청첩장</span></span><span data-dc-tpl="720" class="iris-cf__s iris-card__cf-s"><span class="sc-interp">아직 제출되지 않았어요</span></span></div><div class="sc-host-x" data-dc-tpl="721" style="display: contents;"><span class="iris-badge iris-badge--warning"><span class="sc-interp">미제출</span></span></div><div class="sc-host-x" data-dc-tpl="725" style="display: contents;"><button class="iris-btn iris-btn--s iris-btn--outlined" type="button"><span class="sc-interp">청첩장 올리기</span></button></div></div></div>
+                  </section>
+                  <section data-dc-tpl="726" class="iris-card iris-cf__card"><h3 data-dc-tpl="727" class="iris-cf__h iris-t-body-strong">기록 · 메모</h3>
+                    <ol data-dc-tpl="728" class="iris-cf__log"><li data-dc-tpl="730" class="iris-cf__logrow"><span data-dc-tpl="731" class="iris-cf__logt iris-card__cf-logt"><span class="sc-interp">정재훈 사원님이 신청했어요</span></span><span data-dc-tpl="732" class="iris-cf__logat iris-t-label iris-c-secondary"><span class="sc-interp">5/19</span></span></li></ol>
+                  </section>
+                </div>
+                <div data-dc-tpl="733" class="iris-cf__col">
+                  <section data-dc-tpl="734" class="iris-card iris-cf__card"><h3 data-dc-tpl="735" class="iris-cf__h iris-t-body-strong">승인</h3>
+                    <div data-dc-tpl="736" class="iris-cf__appr iris-cf__appr--wrap"><div class="sc-host-x" data-dc-tpl="738" style="display: contents;"><span class="iris-badge iris-badge--warning"><span class="sc-interp">대기 중</span></span></div><span data-dc-tpl="739" class="iris-cf__s iris-card__cf-s"><span class="sc-interp">대표 · 관리자 누구나 승인할 수 있어요</span></span></div>
+                  </section>
+                  <section data-dc-tpl="740" class="iris-card iris-cf__card"><h3 data-dc-tpl="741" class="iris-cf__h iris-t-body-strong">경조 정보</h3>
+                    <div data-dc-tpl="742" class="iris-cf__info"><div data-dc-tpl="744" class="iris-cf__inforow"><span data-dc-tpl="745" class="iris-cf__ik iris-t-label iris-c-secondary"><span data-dc-tpl="746" class="iris-cf__ic"><div class="sc-host-x" data-dc-tpl="747" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M12.0001 2.60059C9.29389 2.60059 7.10009 4.79439 7.10009 7.50059C7.10009 10.2068 9.29389 12.4006 12.0001 12.4006C14.7063 12.4006 16.9001 10.2068 16.9001 7.50059C16.9001 4.79439 14.7063 2.60059 12.0001 2.60059ZM8.90008 7.50059C8.90008 5.7885 10.288 4.40059 12.0001 4.40059C13.7122 4.40059 15.1001 5.7885 15.1001 7.50059C15.1001 9.21267 13.7122 10.6006 12.0001 10.6006C10.288 10.6006 8.90008 9.21267 8.90008 7.50059Z" fill="currentColor"></path> <path fill-rule="evenodd" clip-rule="evenodd" d="M12 13.599C9.68805 13.599 7.53061 14.0516 5.91634 14.9211C4.30321 15.7901 3.10001 17.1652 3.10001 18.999L3.10001 19.3267C3.09998 19.5134 3.09995 19.7034 3.11322 19.8658C3.12799 20.0466 3.16356 20.2708 3.27986 20.4991C3.43807 20.8095 3.6905 21.062 4.00099 21.2201C4.22924 21.3364 4.45349 21.372 4.63422 21.3868C4.79666 21.4 4.98669 21.4 5.17334 21.3999L18.8269 21.3991C19.0135 21.3991 19.2035 21.3992 19.3659 21.3859C19.5467 21.3711 19.7709 21.3355 19.9991 21.2192C20.3096 21.061 20.562 20.8086 20.7201 20.4982C20.8364 20.2699 20.872 20.0457 20.8868 19.865C20.9 19.7026 20.9 19.5125 20.9 19.3259L20.9 18.999C20.9 17.1652 19.6968 15.7901 18.0836 14.9211C16.4694 14.0516 14.3119 13.599 12 13.599ZM4.90001 18.999C4.90001 18.0714 5.48766 17.1966 6.76996 16.5058C8.0511 15.8157 9.89365 15.399 12 15.399C14.1063 15.399 15.9489 15.8157 17.23 16.5058C18.5123 17.1966 19.1 18.0714 19.1 18.999L19.0982 19.5973L4.90182 19.5981L4.90001 18.999Z" fill="currentColor"></path></g></svg></div></span><span class="sc-interp">대상자</span></span><span data-dc-tpl="748" class="iris-cf__iv iris-t-body"><span class="sc-interp">정재훈 사원</span></span></div><div data-dc-tpl="744" class="iris-cf__inforow"><span data-dc-tpl="745" class="iris-cf__ik iris-t-label iris-c-secondary"><span data-dc-tpl="746" class="iris-cf__ic"><div class="sc-host-x" data-dc-tpl="747" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><path d="M11.0001 10.0996C11.4972 10.0996 11.9005 10.5029 11.9005 11C11.9004 11.4969 11.4971 11.9004 11.0001 11.9004H7.00012C6.50318 11.9004 6.09989 11.4969 6.09973 11C6.09973 10.503 6.50309 10.0996 7.00012 10.0996H11.0001Z"></path><path d="M11.0001 6.09961C11.4972 6.09962 11.9005 6.50295 11.9005 7C11.9004 7.49692 11.4971 7.90038 11.0001 7.90039H7.00012C6.50318 7.90037 6.09989 7.49691 6.09973 7C6.09973 6.50296 6.50309 6.09963 7.00012 6.09961H11.0001Z"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M10.6017 2C12.2816 2 13.1221 2.00019 13.7638 2.32715C14.3281 2.61477 14.7878 3.07336 15.0753 3.6377C15.4022 4.27939 15.4015 5.11991 15.4015 6.7998V9.28125L17.5411 9.61621C18.9814 9.84125 19.7022 9.95333 20.2433 10.3076C20.7201 10.6199 21.0982 11.0618 21.3331 11.5811C21.5996 12.1704 21.5997 12.9002 21.5997 14.3584V17.2002C21.5997 18.8801 21.5995 19.7206 21.2726 20.3623C20.9851 20.9264 20.5261 21.3853 19.962 21.6729C19.3204 21.9998 18.4797 22 16.7999 22H7.20227C5.52253 22 4.68184 21.9996 4.04016 21.6729C3.47579 21.3853 3.01627 20.9266 2.72864 20.3623C2.40167 19.7206 2.40149 18.8802 2.40149 17.2002V6.7998C2.40149 5.11978 2.40167 4.27941 2.72864 3.6377C3.01627 3.07337 3.47579 2.61471 4.04016 2.32715C4.68184 2.00041 5.52253 2 7.20227 2H10.6017ZM6.59973 3.7998C5.75991 3.7998 5.33951 3.80053 5.01868 3.96387C4.73658 4.10766 4.50718 4.33704 4.3634 4.61914C4.19993 4.94 4.19934 5.36014 4.19934 6.2002V17.7998C4.19934 18.6399 4.19993 19.06 4.3634 19.3809C4.50718 19.663 4.73658 19.8923 5.01868 20.0361C5.33951 20.1995 5.75991 20.2002 6.59973 20.2002H13.5997V6.2002C13.5997 5.36047 13.5999 4.93996 13.4366 4.61914C13.2929 4.33699 13.0625 4.10769 12.7804 3.96387C12.4596 3.80046 12.0391 3.7998 11.1993 3.7998H6.59973ZM15.4015 20.2002H17.3995C18.2394 20.2002 18.6598 20.1996 18.9806 20.0361C19.2627 19.8923 19.4921 19.663 19.6359 19.3809C19.7993 19.06 19.7999 18.6398 19.7999 17.7998V13.5332C19.7999 12.802 19.7999 12.4359 19.6661 12.1406C19.5481 11.8805 19.3576 11.6589 19.1183 11.5029C18.8466 11.3261 18.4846 11.2705 17.7618 11.1602L15.4015 10.7998V20.2002Z"></path></g></svg></div></span><span class="sc-interp">본부 · 팀</span></span><span data-dc-tpl="748" class="iris-cf__iv iris-t-body"><span class="sc-interp">건축사업본부 · 건축1팀</span></span></div><div data-dc-tpl="744" class="iris-cf__inforow"><span data-dc-tpl="745" class="iris-cf__ik iris-t-label iris-c-secondary"><span data-dc-tpl="746" class="iris-cf__ic"><div class="sc-host-x" data-dc-tpl="747" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M11.1 7.99961C11.1 5.8457 12.8461 4.09961 15 4.09961C17.1539 4.09961 18.9 5.8457 18.9 7.99961C18.9 10.1535 17.1539 11.8996 15 11.8996C12.8461 11.8996 11.1 10.1535 11.1 7.99961ZM15 5.89961C13.8402 5.89961 12.9 6.83981 12.9 7.99961C12.9 9.15941 13.8402 10.0996 15 10.0996C16.1598 10.0996 17.1 9.15941 17.1 7.99961C17.1 6.83981 16.1598 5.89961 15 5.89961Z"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M9.57845 14.4471C11.0215 13.5587 12.9461 13.099 15 13.099C17.0539 13.099 18.9785 13.5587 20.4215 14.4471C21.8784 15.3439 22.9 16.7259 22.9 18.499L22.9 18.8259C22.9 19.0126 22.9 19.2026 22.8868 19.365C22.872 19.5457 22.8364 19.7699 22.7201 19.9982C22.562 20.3086 22.3096 20.561 21.9991 20.7192C21.7709 20.8355 21.5467 20.8711 21.366 20.8859C21.2036 20.8992 21.0136 20.8992 20.827 20.8991L9.17335 20.8999C8.9867 20.9 8.79668 20.9 8.63424 20.8867C8.45351 20.872 8.22926 20.8364 8.001 20.7201C7.69052 20.562 7.43808 20.3095 7.27987 19.9991C7.16357 19.7708 7.128 19.5466 7.11323 19.3658C7.09996 19.2034 7.09999 19.0134 7.10002 18.8267L7.10002 18.499C7.10002 16.7259 8.12163 15.3439 9.57845 14.4471ZM10.5221 15.9799C9.4454 16.6427 8.90001 17.5107 8.90001 18.499L8.90183 19.0981L21.0982 19.0973L21.1 18.499C21.1 17.5107 20.5546 16.6427 19.4779 15.9799C18.3875 15.3086 16.8121 14.899 15 14.899C13.1879 14.899 11.6125 15.3086 10.5221 15.9799Z"></path><path d="M2.97452 15.6309C3.9928 14.97 5.30803 14.6454 6.69005 14.6036C6.2356 15.1659 5.86638 15.8057 5.62299 16.5194C4.95883 16.643 4.39174 16.8569 3.95445 17.1408C3.27204 17.5837 2.90002 18.1904 2.90002 18.9983L2.90012 19.0988L5.30125 19.0987C5.30319 19.2293 5.30791 19.3744 5.31917 19.5123C5.34303 19.8044 5.40889 20.2919 5.67604 20.8162C5.69016 20.8439 5.70464 20.8714 5.71947 20.8986L3.0007 20.8988L2.94942 20.899C2.77658 20.8997 2.539 20.9006 2.32219 20.8424C1.75347 20.6897 1.30922 20.2455 1.15649 19.6768C1.09826 19.46 1.0992 19.2224 1.09989 19.0496L1.10003 18.9983C1.10003 17.5054 1.84729 16.3625 2.97452 15.6309Z"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M6.49995 7.09951C4.89833 7.09951 3.59996 8.39789 3.59996 9.99951C3.59996 11.6011 4.89833 12.8995 6.49995 12.8995C8.10157 12.8995 9.39993 11.6011 9.39993 9.99951C9.39993 8.39789 8.10157 7.09951 6.49995 7.09951ZM5.39995 9.99951C5.39995 9.392 5.89243 8.89951 6.49995 8.89951C7.10746 8.89951 7.59994 9.392 7.59994 9.99951C7.59994 10.607 7.10746 11.0995 6.49995 11.0995C5.89243 11.0995 5.39995 10.607 5.39995 9.99951Z"></path></g></svg></div></span><span class="sc-interp">관계</span></span><span data-dc-tpl="748" class="iris-cf__iv iris-t-body"><span class="sc-interp">본인</span></span></div><div data-dc-tpl="744" class="iris-cf__inforow"><span data-dc-tpl="745" class="iris-cf__ik iris-t-label iris-c-secondary"><span data-dc-tpl="746" class="iris-cf__ic"><div class="sc-host-x" data-dc-tpl="747" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M9.39998 2.4C9.39998 1.90294 8.99703 1.5 8.49998 1.5C8.00292 1.5 7.59998 1.90294 7.59998 2.4V3.49978H6.9148C6.38495 3.49977 5.93375 3.49975 5.56333 3.53002C5.17417 3.56182 4.79558 3.63145 4.43364 3.81586C3.88798 4.0939 3.44433 4.53754 3.1663 5.08321C2.98189 5.44514 2.91226 5.82374 2.88046 6.2129C2.8502 6.58331 2.85021 7.03446 2.85022 7.5643V17.7352C2.85021 18.265 2.8502 18.7163 2.88046 19.0867C2.91226 19.4758 2.98189 19.8544 3.1663 20.2164C3.44433 20.762 3.88798 21.2057 4.43364 21.4837C4.79558 21.6681 5.17417 21.7377 5.56333 21.7695C5.93374 21.7998 6.38488 21.7998 6.91471 21.7998H17.0856C17.6154 21.7998 18.0666 21.7998 18.437 21.7695C18.8262 21.7377 19.2048 21.6681 19.5667 21.4837C20.1124 21.2057 20.556 20.762 20.8341 20.2164C21.0185 19.8544 21.0881 19.4758 21.1199 19.0867C21.1502 18.7163 21.1502 18.2651 21.1502 17.7353V7.56438C21.1502 7.03455 21.1502 6.58331 21.1199 6.2129C21.0881 5.82374 21.0185 5.44514 20.8341 5.08321C20.556 4.53754 20.1124 4.0939 19.5667 3.81586C19.2048 3.63145 18.8262 3.56182 18.437 3.53002C18.0666 3.49975 17.6155 3.49977 17.0856 3.49978H16.4V2.40002C16.4 1.90297 15.997 1.50002 15.5 1.50002C15.0029 1.50002 14.6 1.90297 14.6 2.40002V3.49978H9.39998V2.4ZM14.6 6.40002V5.29978H9.39998V6.4C9.39998 6.89706 8.99703 7.3 8.49998 7.3C8.00292 7.3 7.59998 6.89706 7.59998 6.4V5.29978H6.55023C5.73567 5.29978 5.54184 5.31088 5.41032 5.35361C5.07543 5.46242 4.81288 5.72498 4.70407 6.05986C4.66134 6.19138 4.65024 6.38521 4.65024 7.19978V9.24976H19.3502V7.19978C19.3502 6.38521 19.3391 6.19138 19.2963 6.05986C19.1875 5.72498 18.925 5.46242 18.5901 5.35361C18.4586 5.31088 18.2647 5.29978 17.4502 5.29978H16.4V6.40002C16.4 6.89708 15.997 7.30002 15.5 7.30002C15.0029 7.30002 14.6 6.89708 14.6 6.40002ZM19.3502 11.0498H4.65024V18.0998C4.65024 18.9143 4.66134 19.1082 4.70407 19.2397C4.81288 19.5746 5.07543 19.8371 5.41032 19.9459C5.54184 19.9887 5.73567 19.9998 6.55023 19.9998H17.4502C18.2647 19.9998 18.4586 19.9887 18.5901 19.9459C18.925 19.8371 19.1875 19.5746 19.2963 19.2397C19.3391 19.1082 19.3502 18.9143 19.3502 18.0998V11.0498Z" fill="currentColor"></path></g></svg></div></span><span class="sc-interp">일정</span></span><span data-dc-tpl="748" class="iris-cf__iv iris-t-body"><span class="sc-interp">예식 5/24 (토) 11:00</span></span></div><div data-dc-tpl="744" class="iris-cf__inforow"><span data-dc-tpl="745" class="iris-cf__ik iris-t-label iris-c-secondary"><span data-dc-tpl="746" class="iris-cf__ic"><div class="sc-host-x" data-dc-tpl="747" style="display: contents;"><svg aria-hidden="true" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M16.4026 18.8796C15.4296 19.9049 14.4598 20.7426 13.7342 21.3236C13.3346 21.6435 12.9279 21.9581 12.504 22.2456C12.2035 22.4483 11.7939 22.4475 11.4938 22.2444C11.0706 21.9571 10.6644 21.6431 10.2654 21.3236C9.53984 20.7426 8.56995 19.9049 7.59697 18.8796C5.69091 16.8709 3.59982 13.9624 3.59982 10.7496C3.59982 6.11042 7.36062 2.34961 11.9998 2.34961C16.639 2.34961 20.3998 6.11042 20.3998 10.7496C20.3998 13.9624 18.3087 16.8709 16.4026 18.8796ZM11.9998 4.14941C8.35473 4.14941 5.39982 7.10433 5.39982 10.7494C5.39982 13.2305 7.05872 15.6972 8.90266 17.6403C10.1141 18.917 11.3358 19.8935 11.9998 20.3906C12.6638 19.8935 13.8855 18.917 15.0969 17.6403C16.9409 15.6972 18.5998 13.2305 18.5998 10.7494C18.5998 7.10433 15.6449 4.14941 11.9998 4.14941Z"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M11.9999 7.09961C9.9841 7.09961 8.34995 8.73377 8.34995 10.7496C8.34995 12.7654 9.9841 14.3996 11.9999 14.3996C14.0158 14.3996 15.6499 12.7654 15.6499 10.7496C15.6499 8.73377 14.0158 7.09961 11.9999 7.09961ZM10.1499 10.7496C10.1499 9.72788 10.9782 8.89961 11.9999 8.89961C13.0217 8.89961 13.8499 9.72788 13.8499 10.7496C13.8499 11.7713 13.0217 12.5996 11.9999 12.5996C10.9782 12.5996 10.1499 11.7713 10.1499 10.7496Z"></path></g></svg></div></span><span class="sc-interp">장소</span></span><span data-dc-tpl="748" class="iris-cf__iv iris-t-body"><span class="sc-interp">신라호텔 영빈관</span></span></div></div>
+                  </section>
+                </div>
+              </div>
+              <div data-dc-tpl="750" class="iris-cf__bar iris-card__cf-bar"><div class="sc-host-x" data-dc-tpl="751" style="display: contents;"><button class="iris-btn iris-btn--text iris-btn--text-danger" type="button">신청 취소</button></div><div class="sc-host-x" data-dc-tpl="752" style="display: contents;"><button class="iris-btn iris-btn--l iris-btn--outlined" type="button">수정</button></div></div>
+            </div>
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+        </main>
+        
+        
+      </div>
+
+      
+
+      <div class="sc-host-x" data-dc-tpl="2825" style="display: contents;"><aside aria-label="오른쪽 도구" class="iris-rail">
+        <div class="sc-host-x" data-dc-tpl="2827" style="display: contents;"><button aria-label="캘린더 펼치기" class="iris-icon-btn iris-icon-btn--m iris-icon-btn--subtle" type="button"><svg data-dc-tpl="2828" style="transform: scaleX(-1);" viewBox="0 0 24 24"><g><path d="M7.86337 3.36272C7.51189 3.7142 7.51189 4.28405 7.86337 4.63552L15.227 11.9991L7.86337 19.3627C7.51189 19.7142 7.51189 20.284 7.86337 20.6355C8.21484 20.987 8.78469 20.987 9.13616 20.6355L17.1362 12.6355C17.4876 12.284 17.4876 11.7142 17.1362 11.3627L9.13616 3.36272C8.78469 3.01125 8.21484 3.01125 7.86337 3.36272Z" fill="currentColor"></path></g></svg></button></div>
+        <div class="sc-host-x" data-dc-tpl="2830" style="display: contents;"><button aria-pressed="false" class="iris-rail__item" type="button"><svg data-dc-tpl="2831" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M9.39998 2.4C9.39998 1.90294 8.99703 1.5 8.49998 1.5C8.00292 1.5 7.59998 1.90294 7.59998 2.4V3.49978H6.9148C6.38495 3.49977 5.93375 3.49975 5.56333 3.53002C5.17417 3.56182 4.79558 3.63145 4.43364 3.81586C3.88798 4.0939 3.44433 4.53754 3.1663 5.08321C2.98189 5.44514 2.91226 5.82374 2.88046 6.2129C2.8502 6.58331 2.85021 7.03446 2.85022 7.5643V17.7352C2.85021 18.265 2.8502 18.7163 2.88046 19.0867C2.91226 19.4758 2.98189 19.8544 3.1663 20.2164C3.44433 20.762 3.88798 21.2057 4.43364 21.4837C4.79558 21.6681 5.17417 21.7377 5.56333 21.7695C5.93374 21.7998 6.38488 21.7998 6.91471 21.7998H17.0856C17.6154 21.7998 18.0666 21.7998 18.437 21.7695C18.8262 21.7377 19.2048 21.6681 19.5667 21.4837C20.1124 21.2057 20.556 20.762 20.8341 20.2164C21.0185 19.8544 21.0881 19.4758 21.1199 19.0867C21.1502 18.7163 21.1502 18.2651 21.1502 17.7353V7.56438C21.1502 7.03455 21.1502 6.58331 21.1199 6.2129C21.0881 5.82374 21.0185 5.44514 20.8341 5.08321C20.556 4.53754 20.1124 4.0939 19.5667 3.81586C19.2048 3.63145 18.8262 3.56182 18.437 3.53002C18.0666 3.49975 17.6155 3.49977 17.0856 3.49978H16.4V2.40002C16.4 1.90297 15.997 1.50002 15.5 1.50002C15.0029 1.50002 14.6 1.90297 14.6 2.40002V3.49978H9.39998V2.4ZM14.6 6.40002V5.29978H9.39998V6.4C9.39998 6.89706 8.99703 7.3 8.49998 7.3C8.00292 7.3 7.59998 6.89706 7.59998 6.4V5.29978H6.55023C5.73567 5.29978 5.54184 5.31088 5.41032 5.35361C5.07543 5.46242 4.81288 5.72498 4.70407 6.05986C4.66134 6.19138 4.65024 6.38521 4.65024 7.19978V9.24976H19.3502V7.19978C19.3502 6.38521 19.3391 6.19138 19.2963 6.05986C19.1875 5.72498 18.925 5.46242 18.5901 5.35361C18.4586 5.31088 18.2647 5.29978 17.4502 5.29978H16.4V6.40002C16.4 6.89708 15.997 7.30002 15.5 7.30002C15.0029 7.30002 14.6 6.89708 14.6 6.40002ZM19.3502 11.0498H4.65024V18.0998C4.65024 18.9143 4.66134 19.1082 4.70407 19.2397C4.81288 19.5746 5.07543 19.8371 5.41032 19.9459C5.54184 19.9887 5.73567 19.9998 6.55023 19.9998H17.4502C18.2647 19.9998 18.4586 19.9887 18.5901 19.9459C18.925 19.8371 19.1875 19.5746 19.2963 19.2397C19.3391 19.1082 19.3502 18.9143 19.3502 18.0998V11.0498Z" fill="currentColor"></path></g></svg>캘린더</button></div>
+        <div class="sc-host-x" data-dc-tpl="2833" style="display: contents;"><div class="iris-rail__sep" role="separator"></div></div>
+        
+        <div class="sc-host-x" data-dc-tpl="2840" style="display: contents;"><button aria-pressed="false" class="iris-rail__item" type="button"><svg data-dc-tpl="2841" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M8.16444 2.59985H15.8352C16.365 2.59984 16.8163 2.59983 17.1867 2.63009C17.5759 2.66189 17.9544 2.73152 18.3164 2.91594C18.862 3.19397 19.3057 3.63761 19.5837 4.18328C19.7681 4.54522 19.8378 4.92381 19.8696 5.31297C19.8998 5.6834 19.8998 6.13458 19.8998 6.66445V21.4999C19.8998 21.8249 19.7245 22.1248 19.4412 22.2842C19.1579 22.4436 18.8106 22.4379 18.5327 22.2692L11.9998 18.3028L5.46693 22.2692C5.18905 22.4379 4.84179 22.4436 4.55848 22.2842C4.27517 22.1248 4.09985 21.8249 4.09985 21.4999V6.66445C4.09984 6.13461 4.09983 5.68339 4.13009 5.31297C4.16189 4.92381 4.23152 4.54522 4.41594 4.18328C4.69397 3.63761 5.13761 3.19397 5.68328 2.91594C6.04521 2.73152 6.4238 2.66189 6.81296 2.63009C7.18337 2.59983 7.63461 2.59984 8.16444 2.59985ZM7.79988 4.39992C6.98532 4.39992 6.79148 4.41103 6.65996 4.45376C6.32508 4.56257 6.06253 4.82512 5.95372 5.16001C5.91099 5.29153 5.89988 5.48536 5.89988 6.29992V19.9006L11.5328 16.4806C11.8198 16.3064 12.1799 16.3064 12.4669 16.4806L18.0998 19.9006V6.29992C18.0998 5.48536 18.0887 5.29153 18.046 5.16001C17.9372 4.82512 17.6746 4.56257 17.3398 4.45376C17.2082 4.41103 17.0144 4.39992 16.1998 4.39992H7.79988Z" fill="currentColor"></path></g></svg>가이드</button></div>
+      </aside></div>
+      <div data-dc-tpl="2843" style="position: fixed; right: var(--space-12); bottom: var(--space-16); z-index: var(--z-popover);">
+        
+        <div class="sc-host-x" data-dc-tpl="2858" style="display: contents;"><span class="iris-tip-host" style="position: relative; display: flex;"><div class="sc-host-x" data-dc-tpl="2859" style="display: contents;"></div><div class="sc-host-x" data-dc-tpl="2862" style="display: contents;"><span role="tooltip" class="iris-tooltip" id="iris-tip-1">시연 설정</span></div></span></div>
+      </div>
+    </div>
+  </div></div></div></div>
+
+
+
+</body></html>

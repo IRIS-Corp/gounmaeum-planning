@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html><head><style>
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>x-dc{display:none!important}</style>
+<style>html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" data-dc-tpl="1"><link rel="stylesheet" href="../prototype-dev/obit/fig-tokens.css" data-dc-tpl="2"><link rel="stylesheet" href="../prototype-dev/iris-ds-v1/iris-tokens.css" data-dc-tpl="3"><link rel="stylesheet" href="../prototype-dev/iris-ds-v1/iris-components.css" data-dc-tpl="4"><style data-dc-tpl="71">html, body { margin: 0; height: 100%; } body { background: var(--color-bg-page); word-break: keep-all; } a { color: var(--color-text-accent); text-decoration: none; } a:hover { text-decoration: underline; }</style><title>IRIS v4.0 · 모바일 · 거래처 화환 상세</title><meta name="iris-screen" content="모바일 · 거래처 화환 상세 · 모바일 390"></head>
+<body><svg id="iris-sprite" width="0" height="0" style="position:absolute" aria-hidden="true">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</svg>
+<div id="dc-root"><div class="sc-host" data-sc-name="m_gd"><div data-dc-tpl="4446" class="iris-m-frame" data-screen-label="모바일">
+  <div data-dc-tpl="4447" class="iris iris-console--m">
+    <div class="sc-host-x" data-dc-tpl="4448" style="display: contents;"><header class="iris-m-topbar iris-m-topbar--back"><div class="sc-host-x" data-dc-tpl="4450" style="display: contents;"><button aria-label="거래처 발송" class="iris-icon-btn iris-icon-btn--s" type="button"><svg data-dc-tpl="4451" style="transform: scaleX(-1);" viewBox="0 0 24 24"><g><path d="M7.86337 3.36272C7.51189 3.7142 7.51189 4.28405 7.86337 4.63552L15.227 11.9991L7.86337 19.3627C7.51189 19.7142 7.51189 20.284 7.86337 20.6355C8.21484 20.987 8.78469 20.987 9.13616 20.6355L17.1362 12.6355C17.4876 12.284 17.4876 11.7142 17.1362 11.3627L9.13616 3.36272C8.78469 3.01125 8.21484 3.01125 7.86337 3.36272Z" fill="currentColor"></path></g></svg></button></div><h1 data-dc-tpl="4453" class="iris-m-topbar__title"><span class="sc-interp">거래처 발송</span></h1><div class="sc-host-x" data-dc-tpl="4454" style="display: contents;"><button aria-label="알림 · 안 읽은 알림 2건" aria-expanded="false" class="iris-bell" type="button"><svg data-dc-tpl="4455" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M11.9999 2.1001C9.77471 2.1001 7.94532 2.88789 6.68783 4.37443C5.4477 5.84044 4.84996 7.8832 4.84996 10.2501L4.84997 11.0001C4.84997 13.4652 4.16674 14.9249 3.19362 15.8682C2.81208 16.2381 2.77247 16.7499 2.90886 17.1264C3.04756 17.5094 3.42766 17.9001 3.99952 17.9001H20.0003C20.5722 17.9001 20.9523 17.5094 21.091 17.1264C21.2274 16.7499 21.1878 16.2381 20.8063 15.8682C19.8331 14.9249 19.1499 13.4652 19.1499 11.0001L19.1499 10.2501C19.1499 7.8832 18.5522 5.84044 17.312 4.37443C16.0546 2.88789 14.2252 2.1001 11.9999 2.1001ZM6.64996 10.2501C6.64996 8.16522 7.17722 6.58298 8.06208 5.53693C8.92958 4.51142 10.2252 3.9001 11.9999 3.9001C13.7747 3.9001 15.0703 4.51142 15.9378 5.53693C16.8227 6.58297 17.3499 8.16522 17.3499 10.2501L17.3499 11.0001C17.3499 13.1628 17.8181 14.8273 18.6686 16.1001H5.33125C6.18182 14.8273 6.64996 13.1628 6.64996 11.0001L6.64996 10.2501Z" fill="currentColor"></path> <path d="M9.99995 20.0999C9.5029 20.0999 9.09995 20.5029 9.09995 20.9999C9.09995 21.497 9.5029 21.8999 9.99995 21.8999H13.9999C14.497 21.8999 14.8999 21.497 14.8999 20.9999C14.8999 20.5029 14.497 20.0999 13.9999 20.0999H9.99995Z" fill="currentColor"></path></g></svg><span class="iris-bell__count" aria-hidden="true">2</span></button></div></header></div>
+    <main data-dc-tpl="4457" class="iris-m-main">
+      
+      
+      
+      
+      
+        <div class="sc-host-x" data-dc-tpl="4740" style="display: contents;"><section aria-label="화환 발송 상세" class="iris-panel iris-panel--m">
+          <div data-dc-tpl="4741" class="iris-panel__head iris-panel__head--stack">
+            <div data-dc-tpl="4742" class="iris-panel__headtext">
+              <h2 data-dc-tpl="4743" class="iris-panel__title"><span class="sc-interp">대성이엔지 이정민 부장</span><div class="sc-host-x" data-dc-tpl="4744" style="display: contents;"><span class="iris-badge iris-badge--warning"><span class="sc-interp">승인 대기</span></span></div></h2>
+              <div data-dc-tpl="4745" class="iris-panel__sub"><span class="sc-interp">자녀 결혼 · 축하 3단 화환 · ₩120,000</span></div>
+            </div>
+          </div>
+          
+            <div class="sc-host-x" data-dc-tpl="4747" style="display: contents;"><div class="iris-notice iris-notice--warning iris-notice--detail" role="alert"><svg data-dc-tpl="4748" viewBox="0 0 24 24"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M2.09991 11.9996C2.09991 6.53199 6.53228 2.09961 11.9999 2.09961C17.4675 2.09961 21.8998 6.53199 21.8998 11.9996C21.8998 17.4672 17.4675 21.8996 11.9999 21.8996C6.53228 21.8996 2.09991 17.4672 2.09991 11.9996ZM12 7.09951C12.497 7.09951 12.9 7.50246 12.9 7.99951V12.4995C12.9 12.9966 12.497 13.3995 12 13.3995C11.5029 13.3995 11.1 12.9966 11.1 12.4995V7.99951C11.1 7.50246 11.5029 7.09951 12 7.09951ZM12.9998 15.9995C12.9998 16.5518 12.5521 16.9995 11.9998 16.9995C11.4476 16.9995 10.9999 16.5518 10.9999 15.9995C10.9999 15.4472 11.4476 14.9995 11.9998 14.9995C12.5521 14.9995 12.9998 15.4472 12.9998 15.9995Z" fill="currentColor"></path></g></svg><div data-dc-tpl="4750" class="iris-notice__body"><div data-dc-tpl="4751" class="iris-notice__title"><span class="sc-interp">관리자 승인을 기다리고 있어요</span></div><div data-dc-tpl="4752" class="iris-notice__desc"><span class="sc-interp">5/21 17:00까지 승인돼야 5/22 09:00에 도착해요</span></div></div></div></div>
+          
+          <div data-dc-tpl="4758" class="iris-t-label-strong iris-num iris-fl-eta iris-card--fl-eta"><span class="sc-interp">5/22 09:00 도착 예정</span></div>
+          <div class="sc-host-x" data-dc-tpl="4759" style="display: contents;"><ol class="iris-psteps iris-psteps--3">
+            <div class="sc-host-x" data-dc-tpl="4761" style="display: contents;"><li class="iris-psteps__step is-done is-current" aria-current="step"><span class="iris-psteps__bar" aria-hidden="true"></span><span><span class="sc-interp">접수</span></span></li></div><div class="sc-host-x" data-dc-tpl="4761" style="display: contents;"><li class="iris-psteps__step"><span class="iris-psteps__bar" aria-hidden="true"></span><span><span class="sc-interp">배송 중</span></span></li></div><div class="sc-host-x" data-dc-tpl="4761" style="display: contents;"><li class="iris-psteps__step"><span class="iris-psteps__bar" aria-hidden="true"></span><span><span class="sc-interp">배송 완료</span></span></li></div>
+          </ol></div>
+          <p data-dc-tpl="4763" class="iris-t-caption iris-c-secondary iris-fl-photo iris-preview--fl-photo">배송이 끝나면 현장 사진이 올라와요</p>
+          
+          <div data-dc-tpl="4768" class="iris-fl-ask iris-fl-ask--start"><div class="sc-host-x" data-dc-tpl="4769" style="display: contents;"><button class="iris-btn iris-btn--s iris-btn--outlined" type="button">승인 요청 취소</button></div></div>
+          <div data-dc-tpl="4770" class="iris-section iris-section--h iris-section--kv">
+            <h3 data-dc-tpl="4771" class="iris-section__title">주문 정보</h3>
+            <div class="sc-host-x" data-dc-tpl="4773" style="display: contents;"><div class="iris-kv iris-kv--lined"><span data-dc-tpl="4774" class="iris-kv__key"><span class="sc-interp">결제 금액</span></span><span data-dc-tpl="4775" class="iris-kv__value"><span class="sc-interp">₩120,000</span></span></div></div><div class="sc-host-x" data-dc-tpl="4773" style="display: contents;"><div class="iris-kv iris-kv--lined"><span data-dc-tpl="4774" class="iris-kv__key"><span class="sc-interp">받는 분</span></span><span data-dc-tpl="4775" class="iris-kv__value"><span class="sc-interp">대성이엔지 이정민 부장 자녀 결혼</span></span></div></div><div class="sc-host-x" data-dc-tpl="4773" style="display: contents;"><div class="iris-kv iris-kv--lined"><span data-dc-tpl="4774" class="iris-kv__key"><span class="sc-interp">배송지</span></span><span data-dc-tpl="4775" class="iris-kv__value"><span class="sc-interp">라온컨벤션 2층</span></span></div></div><div class="sc-host-x" data-dc-tpl="4773" style="display: contents;"><div class="iris-kv iris-kv--lined"><span data-dc-tpl="4774" class="iris-kv__key"><span class="sc-interp">도착 예정</span></span><span data-dc-tpl="4775" class="iris-kv__value"><span class="sc-interp">5/22 09:00</span></span></div></div><div class="sc-host-x" data-dc-tpl="4773" style="display: contents;"><div class="iris-kv iris-kv--lined"><span data-dc-tpl="4774" class="iris-kv__key"><span class="sc-interp">오른쪽 리본</span></span><span data-dc-tpl="4775" class="iris-kv__value"><span class="sc-interp">祝 華婚</span></span></div></div><div class="sc-host-x" data-dc-tpl="4773" style="display: contents;"><div class="iris-kv iris-kv--lined"><span data-dc-tpl="4774" class="iris-kv__key"><span class="sc-interp">왼쪽 리본</span></span><span data-dc-tpl="4775" class="iris-kv__value"><span class="sc-interp">선진건설 임직원 일동</span></span></div></div>
+          </div>
+          
+          <div data-dc-tpl="4787" class="iris-section iris-section--h">
+            <h3 data-dc-tpl="4788" class="iris-section__title">기록</h3>
+            <div class="sc-host-x" data-dc-tpl="4789" style="display: contents;"><ol class="iris-timeline"><div class="sc-host-x" data-dc-tpl="4791" style="display: contents;"><li class="iris-timeline__item"><span class="iris-timeline__text"><span class="sc-interp">정재훈 사원이 승인을 요청했어요</span></span><span class="iris-timeline__time">5/19 09:20</span></li></div></ol></div>
+          </div>
+        </section></div>
+      
+      
+
+      
+    </main>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </div></div></div></div>
+
+
+
+</body></html>
