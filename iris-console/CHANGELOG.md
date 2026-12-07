@@ -1,15 +1,72 @@
 # CHANGELOG — IRIS 콘솔 프로토타입
 
 형식: [Keep a Changelog](https://keepachangelog.com/ko/1.1.0/) · 버전: `주.부.수`
-배포 파일: `iris-console/iris-console-v{버전}.html` (단일 HTML · 오프라인 실행)
-원본: Claude Design 프로젝트의 `IRIS 콘솔 v3.1.dc.html`
-토큰 · 컴포넌트: [`iris-ds/`](../iris-ds/) (0.3.1부터)
+배포: 0.3.14까지 `iris-console/iris-console-v{버전}.html`(단일 HTML) · **0.4.0부터 `iris-screens/`(화면 한 장 = 파일 하나) + `prototype-dev/iris-console-v{버전}.html`(눌러 보기)**
+원본: Claude 아티팩트의 `IRIS 콘솔 v4.0`(0.3.x는 Claude Design 프로젝트의 `IRIS 콘솔 v3.x.dc.html`)
+토큰 · 컴포넌트: [`iris-ds/`](../iris-ds/) (0.3.1부터 · 0.4.0부터 IRIS 디자인 시스템 v1.0)
 
 각 버전은 아래 순서로 적습니다.
 - **추가** 새 화면 · 기능
 - **변경** 기존 화면의 동작 · 문구 · 레이아웃
 - **고침** 지난 버전의 제한 중 해결한 것
 - **알려진 제한** 아직 안 되는 것
+
+---
+
+## [0.4.0] — 2026-12-07 · 디자인 시스템 v1.0 · 돈 기능 제거 · 결혼만 · 모바일 390 · 화면 79장 나눔
+
+0.3.14(10-28)를 올린 뒤 Claude Design · Claude에서 이어서 작업한 분량이에요(시안 v4.0). 0.3.14 파일은 `archive/`에 있어요. **기능 기준은 새로 쓴 [`docs/functional-spec.md`](../docs/functional-spec.md)(기능 정의서 v0.4.0)**예요.
+
+### 올리는 방식
+- 20MB 한 파일 대신 **화면 79장을 한 장씩** [`iris-screens/`](../iris-screens/)에 올렸어요(PC 69 · 모바일 10, 한 장 50~70KB, 자바스크립트 없음). 목록은 [`iris-screens/index.html`](../iris-screens/index.html). 파일 이름에 버전을 붙이지 않고 덮어써서, **다음 버전부터는 깃에서 바뀐 화면 파일만 차이로 보여요.**
+- 눌러 보는 시안: [`prototype-dev/iris-console-v0.4.0.html`](../prototype-dev/iris-console-v0.4.0.html)(폴더째 받아서 열기 · 시연 설정에서 역할 · 기기 바꾸기).
+- AI용 파일: [`llms.txt`](../llms.txt) · [`AGENTS.md`](../AGENTS.md) · [`CLAUDE.md`](../CLAUDE.md) · [`ai/`](../ai/).
+- `iris-ds/`를 디자인 시스템 v1.0.20j로 바꿨어요. 옛 `iris-ds/` · `prototype-dev/` · `iris-component-states/`는 `archive/`로 옮겼어요.
+
+### 추가
+- **디자인 시스템 v1.0.20j** — 토큰 183 · 부품 62 · 계약 57 · 부품 시트 · 검사 도구 2개(`tools/check-tokens.js` · `tools/check-overrides.py`). 화면은 부품 · 토큰만 쓰고 덮어쓰기 0.
+- **모바일 390** — 모든 역할의 '내 신청' · 아래 탭 4개(홈 · 경조사 신청 · 거래처 발송 · 설정 보기) · 아래 시트.
+- 튜토리얼 역할별 3장 · 가이드 아래 '튜토리얼 다시 보기' · '자동 보기'.
+- 오류 화면 6종(404 · 권한 없음 · 500 · 네트워크 끊김 · 로그인 만료 · 점검 중).
+- 홈 처리할 일 줄 안 [승인하기] · [서류 요청]이 바로 그 일을 해요.
+- 경조사 등록 중에도 부고장 초안을 그 자리에서 고쳐요.
+
+### 변경
+- **돈 기능을 뺐어요.** 부의금 · 축의금 · 경조금 · 송금 · 계좌 · 예금주 · 이체 · 입금 · 지급이 화면 · 약관 · 문서에서 없어졌어요. 결제는 화환만 회사 법인카드로 해요.
+- **경조사 종류는 부고 · 결혼만**(MVP). 0.3.14의 회갑 · 근속 · 기타 축하금은 없어요.
+- **대표와 관리자는 같은 권한**(전 본부). 일반은 자기 신청 · 신청 보기 · 거래처 화환 승인 요청 · 설정 보기만(회사 전체 기록은 403).
+- 파랑 채움 버튼은 화면당 주 행동 1개(예외 [검색] · [인증번호 받기] · 거래처 [+ 화환 보내기]). 글자 버튼은 검정.
+- 주소 · 장소 칸은 모두 칸 + [검색] + 상세 주소. 예식장도 장례식장과 같은 검색 칸.
+- 펼치기 · 접기 = 검정 글 + 꺾쇠. 필수 = 이름표 뒤 빨간 점(별표 없음). 날짜 값은 모두 굵게(지난 날 회색).
+- 되돌리기 어려운 행동은 모두 확인 창(삭제 · 승인 · 반려 · 로그아웃 · 기본 카드 바꾸기).
+- 프로필 창은 보기 + [로그아웃]만. 로그인 방식은 휴대폰 인증만.
+- 법인카드 '이번 달 사용' 두 줄 · ⋯ 메뉴 · 한도가 찬 카드는 다음 카드로 자동 전환.
+- 복지 정책 기본 화환은 표 아래 별도 묶음(결혼 '축하 3단 화환 · ₩120,000'은 예시값).
+- 문구: '시각' → '시간', 화면 글 끝 '~요'. 리본 = 오른쪽 리본(인사말 12자) · 왼쪽 리본(보내는 사람 이름).
+
+### 12/7 마지막 손질
+화면 목록(`iris-screens/index.html`)에서 **'12/7 손본 화면만'**을 켜면 31장만 보여요.
+- 홈 처리할 일에 마우스를 올려도 글이 흐려지지 않음 · [더 보기 ⌄] / [접기 ⌃] 꺾쇠.
+- 목록 날짜 굵기 통일 · '시간 선택'(회색 안내 글, 고르면 검정).
+- 복지 정책 기본 화환 표 밖으로 · 복지 정책 [수정] 다시 보임.
+- 법인카드 금액 두 줄 · ⋯ 메뉴가 잘리지 않음 · 카드 삭제 · 기본 카드 확인 창 · 설정 화면 확인 창.
+- 거래처 [+ 화환 보내기] 파랑 채움 · 주소 · 장소 [검색] 통일 · 예식장 [검색].
+- 필수 점 글 가운데 · 등록 중 부고장 고치기 · 완료 카드 여백 PC 40 / 모바일 32.
+- 튜토리얼 다시 보기 한 줄 · 프로필 [로그아웃]만.
+- 검사 6번 '주석에 묻힌 코드' 추가(줄 중간 `//`가 버튼 2개를 고장 낸 것을 고침).
+
+### 문서
+- `docs/functional-spec.md` → **기능 정의서 v0.4.0**(0~12장)으로 새로 씀. `docs/login-flow.md` → 로그인 정책 v0.4.0.
+- 새로: `docs/handoff.md` · `docs/qa-check.md` · `docs/ux-review-roles.md` · `docs/ux-review-first-use.md` · `docs/token-decisions.md` · `docs/figma.md` · `docs/flow-changes-v3.7-v4.0.pptx`(흐름 전후 22장).
+- `docs/decisions.md` 맨 아래 **'v4.0 결정'** 절. 앞 결정과 다르면 이 절이 맞아요.
+- `docs/plan.md` · `docs/validation-ui.md` 맨 위에 '옛 기준(v0.3.x)' 표시.
+
+### 알려진 제한
+- 정해지지 않은 것 16가지: `docs/functional-spec.md` 11장(일반 계정 PC 로그인 · 로그인 유지 기간 · 결혼 기본 화환 금액 · 마감 규칙 · 부고 받는 사람 기본값 등).
+- `iris-screens/` 화면은 정지 화면이라 누를 수 없어요. 눌러 보려면 `prototype-dev/`.
+- 오류 화면(점검 중 등) 아이콘이 제목과 겹쳐요. 다음 버전에서 고쳐요.
+- 피그마는 디자인 시스템(토큰 · 글자 · 부품 62)까지 옮겼고 화면은 옮기는 중이에요(`docs/figma.md`).
+- 다크 모드 없음.
 
 ---
 
@@ -153,7 +210,7 @@
   **import로 불러옵니다.** HTML이 26MB → **831KB**가 됐습니다.
   폴더 구성: `iris-console-v0.3.14.html` + `support.js` + `iris-ds/` + `obit/`.
   React · 폰트 · 우편번호 API는 CDN에서 받으므로 인터넷이 필요합니다.
-- **공유용** [`iris-console/`](iris-console-v0.3.14.html) — 오프라인 단일 파일.
+- **공유용** [`iris-console/`](../archive/iris-console-v0.3.14.html) — 오프라인 단일 파일.
   **26.4MB → 21.4MB** (Noto Sans KR를 안 써서 뺐습니다).
 
   26MB의 92%는 woff2 폰트 526개를 base64로 넣은 것이었습니다. 브라우저가 첫 화면을
@@ -369,10 +426,10 @@
 ## [0.3.1] — 2026-10-07 · 글자 위계 · 토큰 정리
 
 ### 추가
-- 디자인 토큰 · 컴포넌트를 레포에 포함: [`iris-ds/tokens/semantic.css`](../iris-ds/tokens/semantic.css) · [`iris-ds/iris-bundle.js`](../iris-ds/iris-bundle.js). 콘솔의 덮어쓰기 블록을 없애고 값은 토큰 파일에서만 옵니다.
-- 내보내기 아이콘 `upload` · `download` (WDS 원본): [`iris-ds/assets/icons/`](../iris-ds/assets/icons/).
-- [`iris-ds/type-scale.md`](../iris-ds/type-scale.md): 글자 7단계 표 (새 문서).
-- [`iris-ds/token-diff.md`](../iris-ds/token-diff.md): WDS 원본과 다른 토큰 값 (새 문서).
+- 디자인 토큰 · 컴포넌트를 레포에 포함: [`iris-ds/tokens/semantic.css`](../archive/iris-ds-v0.3.14/tokens/semantic.css) · [`iris-ds/iris-bundle.js`](../archive/iris-ds-v0.3.14/iris-bundle.js). 콘솔의 덮어쓰기 블록을 없애고 값은 토큰 파일에서만 옵니다.
+- 내보내기 아이콘 `upload` · `download` (WDS 원본): [`iris-ds/assets/icons/`](../archive/iris-ds-v0.3.14/assets/icons/).
+- [`iris-ds/type-scale.md`](../archive/iris-ds-v0.3.14/type-scale.md): 글자 7단계 표 (새 문서).
+- [`iris-ds/token-diff.md`](../archive/iris-ds-v0.3.14/token-diff.md): WDS 원본과 다른 토큰 값 (새 문서).
 
 ### 변경
 - 글자 위계 재설정: 섹션 제목 18/26/700, 항목 제목 16/24/600. 17px 섹션 제목 55곳 · 15px 항목 제목 65곳을 바꿨습니다.

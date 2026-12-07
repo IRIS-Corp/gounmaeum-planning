@@ -1,5 +1,7 @@
 # 고운마음 콘솔 · 검증(Validation) · 피드백 UI 규칙
 
+> **옛 기준 (v0.3.x).** v0.4.0부터 기능 기준은 [`functional-spec.md`](functional-spec.md)(기능 정의서 v0.4.0)예요. 돈 기능 · 경조사 종류 · 역할처럼 이 문서와 다른 곳은 `functional-spec.md`와 [`decisions.md`](decisions.md) 맨 아래 'v0.4.0 결정'을 따라요.
+
 > 지금까지 콘솔(v3)에 실제로 쓴 패턴을 정리한 문서. 컴포넌트는 IRIS 기준.
 > 원칙: **입력 중에는 자리에서 알려주고, 행동 결과는 무게에 맞는 방식으로 알려준다.**
 
